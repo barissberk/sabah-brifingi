@@ -183,7 +183,8 @@ Kurallar:
 - expectations: önümüzdeki hafta için 3-5 beklenti. Takvimdeki veri açıklamaları, beklenen kararlar, düzenlemeler ve
   jeopolitik/şirket gelişmeleri hakkında yaz. Gelecek pazar doğru/yanlış denebilecek, tek cümlelik ve ölçülebilir olsun:
   "belirgin", "olumlu" gibi muğlak sözcükler yerine karşılaştırma kur ("önceki aydan yüksek gelir", "karar bu hafta
-  açıklanır"). Endeks, hisse, kur, faiz veya emtia için SEVİYE ya da YÖN TAHMİNİ YAZMA. Verilende olmayan rakam kullanma.
+  açıklanır"). Zaten takvimde yazan bir şeyi beklenti sayma: "TÜİK veriyi pazartesi açıklar" YASAK; verinin önceki döneme
+  göre nasıl geleceğini ve kısa gerekçesini yaz. Sonucu gerçekten belirsiz olan konuları seç. Endeks, hisse, kur, faiz veya emtia için SEVİYE ya da YÖN TAHMİNİ YAZMA. Verilende olmayan rakam kullanma.
 - verdicts: "onceki_beklentiler" listesindeki HER beklentiyi numarasıyla değerlendir. Yalnızca verilen verilere dayan;
   açık kanıt yoksa outcome "belirsiz" olsun. Yanlış çıkan beklentiyi yumuşatma. Liste boşsa verdicts boş olsun.
 - Dil: profesyonel, akıcı Türkçe. Yazıların sonuna uyarı ekleme (bülten altbilgisinde var)."""

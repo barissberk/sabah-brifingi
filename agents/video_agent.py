@@ -275,7 +275,6 @@ def produce_did(script: str, settings: Settings, out_dir: Path,
 
 
 # --- Gemini (Google AI Studio): TTS + bülten kartı → MP4 ---------------------
-GEMINI_INTERACTIONS_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 CARD_W, CARD_H = 1280, 720
 _FONT_CANDIDATES = {
     "regular": ["/System/Library/Fonts/Supplemental/Arial.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
@@ -287,10 +286,11 @@ _FONT_CANDIDATES = {
 
 def gemini_tts(script: str, settings: Settings) -> bytes:
     """Gemini Interactions API ile Türkçe seslendirme; 24 kHz mono 16-bit WAV döndürür."""
-    resp = requests.post(
-        GEMINI_INTERACTIONS_URL,
-        headers={"x-goog-api-key": settings.gemini_api_key, "Content-Type": "application/json"},
-        json={
+    from agents.llm import gemini_post
+
+    resp = gemini_post(
+        settings,
+        {
             "model": settings.gemini_tts_model,
             "input": [{
                 "type": "user_input",

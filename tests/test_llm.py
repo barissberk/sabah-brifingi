@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 
 import pytest
+import requests
 
 from agents import llm
 from config import Settings
@@ -123,3 +124,23 @@ def test_schema_keeps_fields_named_like_annotations():
 
     item = llm.gemini_schema(WeeklyContent)["properties"]["developments"]["items"]
     assert "title" in item["properties"] and "title" in item["required"]
+
+
+def test_transient_error_is_retried_but_quota_is_not(settings, monkeypatch):
+    waits, replies = [], [FakeResp({}, status=503), requests.ConnectionError("x"), gemini_reply("tamam")]
+    monkeypatch.setattr(llm, "RETRY_DELAYS", (10, 30, 60))
+    monkeypatch.setattr(llm._time, "sleep", waits.append)
+
+    def post(*a, **k):
+        r = replies.pop(0)
+        if isinstance(r, Exception):
+            raise r
+        return r
+    monkeypatch.setattr(llm.requests, "post", post)
+    assert llm.generate_text(settings, "s", "p") == "tamam" and waits == [10, 30]
+
+    waits.clear()
+    monkeypatch.setattr(llm.requests, "post", lambda *a, **k: FakeResp({"error": "quota"}, status=429))
+    with pytest.raises(llm.LLMError):
+        llm.generate_text(settings, "s", "p")
+    assert waits == []

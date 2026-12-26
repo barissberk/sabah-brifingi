@@ -20,6 +20,9 @@ def _no_real_llm(monkeypatch):
     """Testler gerçek yapay zekâ API'lerini asla çağırmasın (maliyet + belirsizlik)."""
     monkeypatch.setenv("LLM_PROVIDER", "none")
     monkeypatch.setenv("ANTHROPIC_API_KEY", "")
+    from agents import llm
+
+    monkeypatch.setattr(llm, "RETRY_DELAYS", (0, 0, 0))       # beklemeden dene
 
 
 @pytest.fixture(autouse=True)

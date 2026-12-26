@@ -12,6 +12,7 @@ from __future__ import annotations
 import copy
 import json
 import logging
+import time as _time
 from typing import Any, Dict, Optional, Type, TypeVar
 
 import requests
@@ -23,6 +24,8 @@ log = logging.getLogger("llm")
 
 GEMINI_INTERACTIONS_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 T = TypeVar("T", bound=BaseModel)
+RETRY_DELAYS = (10, 30, 60)          # sn; yalnızca geçici sunucu/bağlantı hatalarında
+TRANSIENT = {500, 502, 503, 504}
 
 
 class LLMError(RuntimeError):
@@ -89,12 +92,29 @@ def gemini_schema(model: Type[BaseModel]) -> Dict[str, Any]:
     return walk(raw)
 
 
+def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180) -> requests.Response:
+    """Gemini isteği (metin ve ses). Yoğunluk (503 vb.) ve kopan bağlantıda bekleyip yeniden dener."""
+    for delay in (*RETRY_DELAYS, None):
+        try:
+            resp = requests.post(GEMINI_INTERACTIONS_URL, timeout=timeout, json=body,
+                                 headers={"x-goog-api-key": settings.gemini_api_key, "Content-Type": "application/json"})
+            if resp.status_code not in TRANSIENT or delay is None:
+                return resp
+            reason = f"HTTP {resp.status_code}"
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            if delay is None:
+                raise
+            reason = type(exc).__name__
+        log.warning("Gemini geçici hata (%s); %d sn sonra yeniden denenecek", reason, delay)
+        _time.sleep(delay)
+    raise AssertionError("ulaşılamaz")
+
+
 def _gemini_call(settings: Settings, text: str, response_format: Optional[dict] = None, timeout: int = 180) -> str:
     body: Dict[str, Any] = {"model": settings.gemini_text_model, "input": text}
     if response_format:
         body["response_format"] = response_format
-    resp = requests.post(GEMINI_INTERACTIONS_URL, timeout=timeout, json=body,
-                         headers={"x-goog-api-key": settings.gemini_api_key, "Content-Type": "application/json"})
+    resp = gemini_post(settings, body, timeout)
     if resp.status_code >= 400:
         raise LLMError(f"Gemini {resp.status_code}: {resp.text[:300]}")
     data = resp.json()
