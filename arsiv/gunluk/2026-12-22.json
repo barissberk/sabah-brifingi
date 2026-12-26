@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T04:16:30+00:00",
+  "markets": [
+    {
+      "key": "bist100",
+      "label": "BIST 100",
+      "value": 11098.0,
+      "change_pct": 0.7992733878292462,
+      "unit": "",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "usdtry",
+      "label": "USD/TRY",
+      "value": 51.45709991455078,
+      "change_pct": 0.2689663097843111,
+      "unit": "",
+      "decimals": 4,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "brent",
+      "label": "Brent Petrol",
+      "value": 88.19999694824219,
+      "change_pct": -2.0217726757318206,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "gold",
+      "label": "Ons Altın",
+      "value": 3626.300048828125,
+      "change_pct": -1.4029705779307065,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    }
+  ],
+  "executive_summary": [
+    "Orta Doğu'da Hürmüz Boğazı'nda tankerlerin mayına çarpması ve İran'ın Kuveyt'teki ABD üssünü hedef almasıyla jeopolitik tansiyon hızla tırmandı.",
+    "Cumhurbaşkanı Erdoğan, Avrupa Birliği'nin hazırladığı \"Made in Europe\" düzenlemesinde Türkiye'nin dışlanması halinde karşılık verileceğini açıkladı.",
+    "ABD Kongresi'nin Çin'e çip ihracatını kısıtlayan tasarıyı onaylaması küresel teknoloji ve yarı iletken sektöründe ticaret gerilimini artırdı.",
+    "Hazine ve Maliye Bakanlığı verilerine göre merkezi yönetim borç stoku Kasım ayında 208 milyar TL artışla 16 trilyon 651 milyar liraya ulaştı."
+  ],
+  "global_developments": [
+    {
+      "headline": "Hürmüz Boğazı ve Kuveyt'te Askeri Gerilim Tırmanıyor",
+      "summary": "Hürmüz Boğazı'nda üç petrol tankerinin deniz mayınlarına çarpmasının ardından, İran Devrim Muhafızları ABD saldırısına karşılık Kuveyt'teki Ali el-Salem Hava Üssü'nü füzelerle vurduğunu açıkladı. Bölgede artan arz endişelerine karşın petrol piyasalarında talep görünümü ve güçlü dolar nedeniyle dalgalı bir seyir izleniyor.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b29d4d05623134edb2e0206/PICNEWS/tr/hurmuz-bogazi-nda-uc-petrol-tankeri-mayina-carpti-iran-dan-sert-uyari-22-12-26/",
+      "published_at": "2026-12-22T01:39:28+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "ABD Kongresi Çin'e Yarı İletken İhracatını Kısıtlayan Yasayı Onayladı",
+      "summary": "ABD Temsilciler Meclisi, Çin'in gelişmiş yapay zeka ve yarı iletken teknolojilerine erişimini kısıtlayan kapsamlı yasa paketini kabul ederek nihai onay için Beyaz Saray'a sundu. Düzenlemeye Çin sert tepki gösterirken, Avrupa Birliği de transatlantik ticarette doğabilecek olumsuzluklara işaret ederek uzlaşma çağrısında bulundu.",
+      "source": "Foreks, Bloomberg HT",
+      "url": "https://www.foreks.com/haber/detay/6b29dfac02cc4f6e734a6ac2/PICNEWS/tr/abd-kongresi-cin-e-cip-satisini-kisitlayan-yasayi-onayladi-gozler-trump-ta-22-12-26/",
+      "published_at": "2026-12-22T02:25:48+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Volkswagen'de Grev İhtimali Güçlendi, Moody's Görünümü Negatife Çekti",
+      "summary": "Alman sendikası IG Metall, ücret kesintileri ve olası fabrika kapatma planları nedeniyle Volkswagen bünyesinde Ocak ayından itibaren uyarı grevlerine gidilmesini tavsiye etti. Gelişmeler üzerine Moody's, Volkswagen Financial Services Overseas'in uzun vadeli kredi notu görünümünü durağandan negatife çevirdi.",
+      "source": "Bloomberg HT, Foreks, Dünya",
+      "url": "https://www.bloomberght.com/volkswagen-de-ocak-ayi-icin-grev-ihtimali-guclendi-3798422",
+      "published_at": "2026-12-21T15:43:24+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Euro Bölgesi'nde Tüketici Güveni Beklentileri Aştı",
+      "summary": "Avro Bölgesi tüketici güven endeksi Aralık ayında beklentilerin üzerine çıkarak eksi 16,1 seviyesine yükseldi. Sınırlı toparlanmaya karşın endeks, uzun vadeli tarihsel ortalamasının belirgin şekilde altında kalmaya devam etti.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/euro-bolgesi-nde-tuketici-guveni-beklentilerin-uzerinde-artti-3798430",
+      "published_at": "2026-12-21T17:37:29+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "DuPont Tıbbi Ambalaj Üreticisi Nelipak'ı 1,63 Milyar Dolara Satın Alıyor",
+      "summary": "ABD'li kimya ve malzeme üreticisi DuPont, tıbbi ambalaj sektöründe yer alan Nelipak'ı özel sermaye şirketi Kohlberg'den 1,625 milyar dolar nakit karşılığında satın almak üzere kesin anlaşmaya vardı.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b290c0a5623134edb2dfae1/PICNEWS/tr/dupont-tan-saglik-sektorunde-1-63-milyar-dolarlik-satin-alma-21-12-26/",
+      "published_at": "2026-12-21T11:22:50+00:00",
+      "impact": "medium"
+    }
+  ],
+  "turkey_agenda": [
+    {
+      "headline": "Cumhurbaşkanı Erdoğan'dan AB'nin \"Made in Europe\" Düzenlemesine Misilleme Uyarısı",
+      "summary": "Cumhurbaşkanı Erdoğan, Avrupa'nın ekonomik güvenlik adımlarında Türkiye'yi dışlamasını kabul etmeyeceklerini ve tasarının mevcut haliyle yasalaşması halinde mütekabiliyet gereği karşılık verileceğini bildirdi. Düzenlemeye ilişkin üye ülkeler arasındaki anlaşmazlık nedeniyle karar 2027 yılına ertelendi.",
+      "source": "Bloomberg HT, Foreks, Dünya",
+      "url": "https://www.bloomberght.com/erdogan-turkiye-yi-dislayan-bir-yaklasimi-kabul-etmeyiz-3798423",
+      "published_at": "2026-12-21T15:59:39+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Hazine'nin Borç Stoku Kasım'da 16,65 Trilyon TL Seviyesine Ulaştı",
+      "summary": "Hazine ve Maliye Bakanlığı verilerine göre merkezi yönetim borç stoku Kasım ayında bir önceki aya kıyasla 208 milyar TL artarak 16 trilyon 651 milyar lira olarak gerçekleşti.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/hazine-nin-borc-stoku-16-trilyon-651-milyar-lira-oldu-3798415",
+      "published_at": "2026-12-21T14:36:46+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Şekerbank, IFC ile Kredi Sözleşmesi İmzaladı",
+      "summary": "Şekerbank T.A.Ş., uluslararası fonlama faaliyetleri kapsamında International Finance Corporation (IFC) ile kredi sözleşmesi imzaladığını Kamuyu Aydınlatma Platformu'na duyurdu.",
+      "source": "KAP",
+      "url": "https://www.kap.org.tr/tr/Bildirim/1714605",
+      "published_at": "2026-12-21T17:44:27+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "İlaç Fiyatlandırmasında Referans Fiyat Kuralı Değiştirildi",
+      "summary": "Sağlık Bakanlığı tarafından Resmi Gazete'de yayımlanan kararla, ilaçların kaynak fiyatı tespitinde uygulanan en düşük fiyat kuralı esnetilerek listelenen beş ülkenin ortalamasının esas alınması kararlaştırıldı.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b29d7a95623134edb2e020b/PICNEWS/tr/ilac-fiyatlandirmasinda-en-dusuk-fiyat-kurali-gevsedi-bes-ulkenin-ortalamasi-esas-alinacak-22-12-26/",
+      "published_at": "2026-12-22T01:51:37+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "İhracatçılardan Döviz Kuru ve Finansman Maliyeti Çağrısı",
+      "summary": "GAİB Koordinatör Başkanı Mete Akcan, kur artışının enflasyonun gerisinde kalması ve yüksek borçlanma maliyetlerinin uluslararası rekabet gücünü zayıflattığını belirterek uzun vadeli ve uygun maliyetli finansman desteği talep etti.",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/ihracatcidan-rekabet-gucu-icin-uygun-finansman-cagrisi-3798391",
+      "published_at": "2026-12-21T13:19:43+00:00",
+      "impact": "low"
+    }
+  ],
+  "economic_calendar": [],
+  "banking_agenda": [],
+  "bank_watch": [
+    {
+      "bank": "Garanti BBVA",
+      "status": "ok",
+      "headline": "Elektrifikasyon Temalı Sendikasyon Kredisi",
+      "url": "https://www.garantibbva.com.tr/content/public-website/kurumsal-iletisim/elektrifikasyon-temali-sendikasyon-kredisi",
+      "published": "2026-12-10",
+      "summary": "Garanti BBVA, uluslararası piyasalardan 32 bankanın katılımıyla sağladığı sendikasyon kredisi kapsamında elektrifikasyon projelerinin finansmanına kaynak sağlayacak",
+      "is_new": false,
+      "page_url": "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbvadan-haberler",
+      "mentions": []
+    },
+    {
+      "bank": "Akbank",
+      "status": "ok",
+      "headline": "Akbank’tan Türk ekonomisine 2026’nın ilk dokuz ayında 3 trilyon 35 milyar TL kredi desteği",
+      "url": "https://www.akbank.com/haberler/akbanktan-turk-ekonomisine-2026nin-ilk-dokuz-ayinda-3-trilyon-35-milyar-tl-kredi-destegi",
+      "published": "2026-10-27",
+      "summary": "Akbank",
+      "is_new": false,
+      "page_url": "https://www.akbank.com/haberler",
+      "mentions": [
+        {
+          "headline": "EMEKLİ PROMOSYON 2026 ARALIK EN YÜKSEK HANGİ BANKA VERİYOR?",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbE13LXZUYUJVWk9sWVNyNTBfYTQxX2NVZkx0dlJzLW4taVo3MFJraFliLWptc1kxWDg4aDQ3MlBLNUR5Sm5YNFJkdUozR0hJRHp5RS1ZRUdvUjdqN2lNUnN2YjJGZkdNUFZabDBSbS1NRTdBMmxxdHhaMTBRWTViLThialkyQnZlZlNtd19CQ0VUZlpmRGtNdHl1TUxhSHA5WHY5eUR3cXRoX1Q4WHhQckNVTzRId0xXbmNFZ3JHcTNZb0Z6NFY5UFVremZnNDNmLW5yTy1sQ3UwRVE5LXYyY2EtajJ5UUFLRWpSTFZyNkZvb0tPSDBUOGVqbURFZ0tQNmQw?oc=5",
+          "published": "2026-12-21",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "Yapı Kredi",
+      "status": "ok",
+      "headline": "YAPI KREDİ’DEN YILIN İLK YARISINDA EKONOMİYE 3 TRİLYON TL DESTEK",
+      "url": "https://www.yapikredi.com.tr/YkbYapikredi/media/YapikrediMedia/BasinBultenleri/yk_yapi-krediden-yilin-ilk-yarisinda-ekonomiye.pdf",
+      "published": "2026-07-31",
+      "summary": "Yapı Kredi, güçlü bilançosu, uluslararası fonlama kabiliyeti ve oluşturduğu entegre finans ekosisteminin gücüyle 2026 yılının ilk yarısında Türkiye ekonomisine 3 trilyon TL kaynak sağladı. Toplam nakdi kredi hacmi yıl başından bu yana yüzde 14 artışla 2,1 trilyon TL’ye yükselirken, Banka’nın aktif büyüklüğü 4 trilyon TL’ye ulaştı. Yine aynı dönem Banka’nın toplam müşteri mevduatı 2,1 trilyon TL se",
+      "is_new": false,
+      "page_url": "https://www.yapikredi.com.tr/yapi-kredi-hakkinda/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "İhraç Tavanına İlişkin Bildirim: Yurtdışı sürdürülebilir/yeşil/sosyal borçlanma aracı ihraç limitine ilişkin SPK başvurusu",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1714531",
+          "published": "2026-12-21",
+          "category": "finansal"
+        },
+        {
+          "headline": "İhraç Tavanına İlişkin Bildirim: Yurtdışı borçlanma aracı ihraç limitine ilişkin SPK başvurusu",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1714527",
+          "published": "2026-12-21",
+          "category": "finansal"
+        },
+        {
+          "headline": "Yapı Kredi Yatırım, 1,03 milyar TL’lik finansman bonosu ihracını tamamladı",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb0tDYk54ell6MmFyN2NnREg3dWJ4a0FoOWQwa2VDZUViY2F6SkYyTEFRRDB6MU00U056MVRTUFMwcXVmVEdRZXVTczA4RnNMdDNxU3k0OG9iWERoVlpSSnFoakNqZmk3bEVIdXl3R3BYN0xQLXVyUTJFT19wa2dlM05STkd2a2NEcERYaHR4bmhER0tWNnRZVmZrVS0ydDdRejFPMDFsbHdkekpXTVJvN19GOGcycWpPTWlzNFZ1N0Y?oc=5",
+          "published": "2026-12-21",
+          "category": "finansal"
+        },
+        {
+          "headline": "EMEKLİ PROMOSYON 2026 ARALIK EN YÜKSEK HANGİ BANKA VERİYOR?",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbE13LXZUYUJVWk9sWVNyNTBfYTQxX2NVZkx0dlJzLW4taVo3MFJraFliLWptc1kxWDg4aDQ3MlBLNUR5Sm5YNFJkdUozR0hJRHp5RS1ZRUdvUjdqN2lNUnN2YjJGZkdNUFZabDBSbS1NRTdBMmxxdHhaMTBRWTViLThialkyQnZlZlNtd19CQ0VUZlpmRGtNdHl1TUxhSHA5WHY5eUR3cXRoX1Q4WHhQckNVTzRId0xXbmNFZ3JHcTNZb0Z6NFY5UFVremZnNDNmLW5yTy1sQ3UwRVE5LXYyY2EtajJ5UUFLRWpSTFZyNkZvb0tPSDBUOGVqbURFZ0tQNmQw?oc=5",
+          "published": "2026-12-21",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "QNB",
+      "status": "ok",
+      "headline": "QNB Leasing, 175 Milyon ABD Dolarını Aşan Sendikasyon Kredisi Sağladı",
+      "url": "https://www.qnb.com.tr/medium/document-file-4654.vsf",
+      "published": "2026-07-08",
+      "summary": "",
+      "is_new": false,
+      "page_url": "https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/basin-bultenleri",
+      "mentions": []
+    }
+  ],
+  "press_focus": {
+    "bank": "QNB",
+    "window_hours": 24,
+    "items": [
+      {
+        "headline": "QNB emekli promosyonu ve faiz oranları Aralık 2026",
+        "source": "Sabır Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkhib2Q0MXo5UC1BeU1od2VobXR6bVd1NFFJUXJGQ1d0QldTb3BkYy1ZT2pyYlVDajFkSEtuY0VVYzJYd25LVk1lcGM2Z3F4Y0lxZU5sMFZmNjZCeXJjWDlTUGhCcU1ZWXgwR1NBUDVBZUhXUWRnZkh3amJwR3dVOXRYYjJfYkcteDNDYVdva09oZVRraWtF?oc=5",
+        "published": "2026-12-22T04:20+03:00",
+        "also": 0,
+        "category": "promosyon"
+      },
+      {
+        "headline": "KTLEV: QNB Yatırım'dan Yüklü Alım, İş Yatırım'dan Satış",
+        "source": "Finans Hattı",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUVnY1VFQTNtbDBRbU9mOHZyYWJxb0hBSHZXVk45UnlodzVvN1ROYUpaU1FERE5OQVNoQnZuNTB6SjNjU0ljc3F3aG9WZjhUeEYwTGVCdzNodDY2RGJHd3dDbzBDYUpmNUlzV1NSdU05Z19DXzk4VEJjVG5nbjV2eWdQdzFZc1F0T0E?oc=5",
+        "published": "2026-12-21T22:45+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Türkiye sticker kartı kullanıma sundu",
+        "source": "Habertürk",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUE5wdkxTazYxeFdxOS1LMVNiRWNHY2UyWnZ4M3hGalZoNjBsdnJaVjFYTWRVcTV6UVB3NUJVU1FQLUI5b3JaMXlzZ2dJYmlfSUNWczE4YVltMmpDel9BeHZMb3lqdEU1ci1ldHlMUS1CUUVCZlhDbDZjZ1d5aWxnLU5zbkxuWlBGN1BN?oc=5",
+        "published": "2026-12-21T14:22+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB İki İlde Bireysel Saha Satış Temsilcisi Alımı Yapacak",
+        "source": "Bankacıyım",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0FZT1FyMXp2allrWjVsZlMxb2Z6R3ZJUXZ4ajVhQTBsd0lfVmpDUWxxUVBwQU1Bc1lxemZfVS0zOURfbGN3Y21GSG44NHBzak1ZMzNhVnRLM2ttS01rUFlKTVZDak9RbVdrbUd2UlgwOENoTmdULVAtR0lPYng3allTSnEzaDBSMnhpczVpYWUxQmxDajFDZnZyb0p2ZXBpVm04?oc=5",
+        "published": "2026-12-21T13:05+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sticker Kart Tanıtıldı: Telefona Yapışan Kartla 2.500 TL’ye Kadar Şifresiz Ödeme",
+        "source": "Banka Dünyası",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iakRnZjZpSGNxMThjemw1N1lWQ0l5MVNDZUVJdmk1TGc0Z0tidWtmMTlvT25yRmJTOHl5OXRHVm9oZUJ5LUNRRjJGSzJGZnltQXMxSGFDUnNnbUtweWxQREcyXzZISjRw?oc=5",
+        "published": "2026-12-21T11:34+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "EUR/USD Paritesi Yorumları / QNB Finansinvest – (21.12.2026)",
+        "source": "Para & Borsa",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVnlhdUYzZDhaeU9FZkhWMWRYY2lSTllWdHdnbHVOV0Y4MGpmYjBqMUFkWUFZbk9kb29vQnY2a2xtMXF6S1N0UVlMMVYwcFNualRRNjJyd1FEckRnb0V2NW1JMHo3amgtVjVQWFhrYXJ2UklEdHRnWDZnUFBSNng1UVJpTG5rdWFfdWdr?oc=5",
+        "published": "2026-12-21T10:44+03:00",
+        "also": 0,
+        "category": null
+      }
+    ],
+    "total": 6
+  },
+  "sources": [
+    "Bloomberg HT",
+    "Bloomberg HT, Foreks",
+    "Bloomberg HT, Foreks, Dünya",
+    "Foreks",
+    "Foreks, Bloomberg HT",
+    "KAP",
+    "Piyasa verisi"
+  ],
+  "unverified_figures": []
+}

@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T04:16:31+00:00",
+  "markets": [
+    {
+      "key": "bist100",
+      "label": "BIST 100",
+      "value": 11094.400390625,
+      "change_pct": 1.3242734289281324,
+      "unit": "",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "usdtry",
+      "label": "USD/TRY",
+      "value": 51.610801696777344,
+      "change_pct": -0.011617737417554343,
+      "unit": "",
+      "decimals": 4,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "brent",
+      "label": "Brent Petrol",
+      "value": 88.22000122070312,
+      "change_pct": -2.6806401150275336,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "gold",
+      "label": "Ons Altın",
+      "value": 3646.699951171875,
+      "change_pct": 0.776539345528265,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    }
+  ],
+  "executive_summary": [
+    "2027 yılı net asgari ücretinin 36 bin 521 TL olarak Resmi Gazete'de yayımlanması ve Bakan Şimşek'in temel vergi oranlarında artış olmayacağını duyurması, maliyet enflasyonu ve iç talep dengesi açısından kritik bir çerçeve oluşturdu.",
+    "BDDK'nın kredi kartı kullanılmayan limit azaltımı kuralını iptal ederek bankalara gelir teyit sistemleri için 1 Temmuz 2027'ye kadar süre tanıması, bireysel kredi piyasasında ani likidite daralması riskini sınırladı.",
+    "TCMB toplam rezervlerinin 1,04 milyar dolar düşüşle 143,3 milyar dolara gerilemesi ve arındırılmış döviz mevduatlarının 1,68 milyar dolar artması, yerleşiklerin döviz talebinde yıl sonu hareketliliğine işaret etti.",
+    "ABD Başkanı Trump'ın Çin'e yapay zeka çipi kısıtlamalarını içeren yasa tasarısını imzalayacağını açıklaması yarı iletken ve teknoloji hisselerinde satış baskısını tetiklerken, Tokyo enflasyonunun 1,5 yılın zirvesine ulaşması BOJ faiz artırım beklentilerini güçlendirdi."
+  ],
+  "global_developments": [
+    {
+      "headline": "Trump Çin'e Yönelik Çip İhracat Kısıtlamasını Onaylayacağını Açıkladı",
+      "summary": "ABD Başkanı Donald Trump, çekincelerine rağmen Çin'in yapay zeka çiplerine erişimini sınırlayan yasa tasarısını yakında imzalayacağını duyurdu. Karar sonrası S&P 500 ve küresel yarı iletken hisselerinde satış baskısı izlendi.",
+      "source": "Bloomberg HT, Investing.com",
+      "url": "https://www.bloomberght.com/trump-cin-e-cip-kisitlamasi-getiren-tasariyi-imzalayacak-3798789",
+      "published_at": "2026-12-24T18:12:09+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Tokyo Enflasyonu 1,5 Yılın Zirvesinde, Japonya'dan Rekor Bütçe",
+      "summary": "Tokyo'da çekirdek enflasyon aralıkta hızlanarak BOJ'un faiz artırımlarına devam edeceği beklentilerini kuvvetlendirirken, Japon hükümeti savunma harcamalarının yüzde 50 arttığı 151,7 trilyon yenlik rekor 2027 bütçesini onayladı.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b2de34f02cc4f6e734a8852/PICNEWS/tr/tokyo-da-enflasyon-1-5-yilin-zirvesinde-25-12-26/",
+      "published_at": "2026-12-25T03:30:23+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Hürmüz ve Basra Körfezi'nde Jeopolitik Tansiyon Tırmanıyor",
+      "summary": "İran, Basra Körfezi'nde ABD'ye ait bir İHA'yı elektronik harp ile düşürdüğünü iddia ederken, Hürmüz Boğazı'nda mayın kaynaklı güvenlik olayları ve Tahran yönetiminin coğrafi sınır gözetmeksizin karşılık verileceği açıklamaları tansiyonu yükseltti.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/iran-saldirilara-cografi-sinir-gozetmeden-karsilik-verecegiz-3798766",
+      "published_at": "2026-12-24T15:53:18+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Küresel Varlık Yönetiminde 80,4 Milyar Dolarlık M&A Rekoru",
+      "summary": "Artan regülasyon ve fonlama maliyetleri ile daralan kâr marjları küresel varlık yönetimi sektöründe birleşme dalgası yaratırken, sektördeki işlem hacmi rekor düzeye ulaştı.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b2d2be502cc4f6e734a8495/PICNEWS/tr/varlik-yonetiminde-dev-birlesme-dalgasi-satin-almalar-80-4-milyar-dolarla-rekor-kirdi-24-12-26/",
+      "published_at": "2026-12-24T14:27:49+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Batı Borsalarında Noel Tatili Molası ve Ilık Havayla Gerileyen Doğalgaz",
+      "summary": "Wall Street ve Avrupa borsaları Noel tatili sebebiyle seansları erken kapatırken, kış şartlarının ılıman geçmesi Avrupa vadeli doğalgaz fiyatlarını son dört ayın en düşük seviyelerine çekti.",
+      "source": "Bloomberg HT, Foreks, Dünya, Bigpara",
+      "url": "https://www.dunya.com/finans/haberler/wall-street-ve-avrupada-noel-molasi-kuresel-piyasalarin-gozu-japonya-ve-cinde-haberi-852162",
+      "published_at": "2026-12-25T03:19:00+00:00",
+      "impact": "low"
+    }
+  ],
+  "turkey_agenda": [
+    {
+      "headline": "2027 Asgari Ücret Kararı Resmi Gazete'de Yayımlandı",
+      "summary": "Asgari Ücret Tespit Komisyonu kararıyla brüt 42 bin 966 TL, net 36 bin 521 TL olarak belirlenen 2027 yılı asgari ücreti yürürlüğe girdi. Düzenlemenin şirket maliyetleri ve hanehalkı harcamaları üzerindeki yansımaları izlenecek.",
+      "source": "Bloomberg HT, Foreks, Dünya",
+      "url": "https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796",
+      "published_at": "2026-12-24T21:23:55+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Bakan Şimşek'ten Vergi Oranları, Borsa ve Kur Güvencesi",
+      "summary": "Hazine ve Maliye Bakanı Şimşek gelir, kurumlar ve KDV oranlarında artış yapılmayacağını, seçim öncesi kurda ani sıçrama beklentilerinin yersiz olduğunu ve SPK'nın fiili dolaşım oranları denetimi için haftaya harekete geçeceğini belirtti.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/simsek-gelir-vergisi-kurumlar-vergisi-ve-kdv-de-artis-olmayacak-3798794",
+      "published_at": "2026-12-24T20:02:29+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "BDDK'dan Kredi Kartı Limit Azaltımı Kuralına İptal",
+      "summary": "BDDK, kredi kartı kullanılmayan limitlerinin düşürülmesi zorunluluğunu kaldırırken, kart limitlerinin gelir teyit altyapısına uyumu için bankalara 1 Temmuz 2027'ye kadar süre tanıdı.",
+      "source": "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793",
+      "published_at": "2026-12-24T18:59:19+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "TCMB Rezervlerinde Düşüş, Döviz Mevduatlarında Artış",
+      "summary": "18 Aralık haftasında TCMB brüt rezervleri 1 milyar 41 milyon dolar azalarak 143,26 milyar dolara gerilerken, pariteden arındırılmış yurt içi döviz mevduatları 1,68 milyar dolar artış gösterdi.",
+      "source": "Bloomberg HT, Foreks, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/tcmb-rezervlerinde-iki-hafta-sonra-yine-gerileme-3798738",
+      "published_at": "2026-12-24T11:41:17+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "İkinci El Araç Ticareti ve Tüketici Hakem Heyeti Sınırlarında Revizyon",
+      "summary": "Ticaret Bakanlığı ikinci el otomotivde 6 ay bekleme şartını 4 aya indirip kilometre sınırını kaldırırken, 2027 tüketici hakem heyetlerine başvuru parasal üst sınırı 237 bin TL'ye yükseltildi.",
+      "source": "Bloomberg HT, Foreks, Dünya",
+      "url": "https://www.bloomberght.com/ikinci-el-arac-satisinda-6-ay-sarti-4-aya-indirildi-kilometre-siniri-kaldirildi-3798795",
+      "published_at": "2026-12-24T21:15:13+00:00",
+      "impact": "low"
+    }
+  ],
+  "economic_calendar": [],
+  "banking_agenda": [],
+  "bank_watch": [
+    {
+      "bank": "Garanti BBVA",
+      "status": "ok",
+      "headline": "Elektrifikasyon Temalı Sendikasyon Kredisi",
+      "url": "https://www.garantibbva.com.tr/content/public-website/kurumsal-iletisim/elektrifikasyon-temali-sendikasyon-kredisi",
+      "published": "2026-12-10",
+      "summary": "Garanti BBVA, uluslararası piyasalardan 32 bankanın katılımıyla sağladığı sendikasyon kredisi kapsamında elektrifikasyon projelerinin finansmanına kaynak sağlayacak",
+      "is_new": false,
+      "page_url": "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbvadan-haberler",
+      "mentions": [
+        {
+          "headline": "Garanti BBVA Leasing'e IFC'den 100 milyon euroluk kredi",
+          "source": "Ekonomi Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWTRUUFhSS25yRWpPSnpsdzBRdGxQVkdaLXdWRGFsUXBaZG5uYlhwcWlQczBnS0FxanM4Yk5pcWVVNWZEVlhNZTZkVlNvQkpqelRCVkFrZjVDSzNabGE4eHhDT19KeVptbERFak03cjlfRFl4M0ZKU01fVE1DdVI0LVNoWEVDV0gweUpWUWI1U2RZT0l3Q2xjLXBmb1BHYXZtVnZkbDdGYUc2RzlY?oc=5",
+          "published": "2026-12-24",
+          "category": "finansal"
+        },
+        {
+          "headline": "Garanti BBVA Leasing ile IFC arasında 250 Milyon euroluk sürdürülebilir finansman paketi",
+          "source": "Habertürk",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRjc1NGp3TFhYdEs0SGcySV9QdjByVFhGU0J1TXRmb0MzWTZWMElpMXVNUXVQaGRNUHJCNkU3ZEZuV0ZGMmloMEp5M3RlSDNyeHEyRHMyQm9GeW1oUUpSb1p2cVJaMjh6cWhOdTgzRDFaZ1JkOHEwT2xPOXI4a2RFUGk1eHg4MnAwUjZldG0yeDB3Nlh0ZXllZ0R1Rk5PRTZPdmxZTFZkMWp5QkpPeHlxZDVrcDF6NGNWS2E0Z3lzeldnZ2xodTdEUDJ3?oc=5",
+          "published": "2026-12-24",
+          "category": "finansal"
+        },
+        {
+          "headline": "Garanti BBVA, 11,85 milyar TL’lik finansman bonosu ihraç etti",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemZYWGFqU3l0WUNXSVZtNVB3bmdldFlhWXpHUGxzUUJMYkRwdkdvNTdUWTYxdTZXMDlVNkpqRUx4R3ExemNyTXdabkc0T293TGt6dzNmeUZuU2kxWEZ3WUV0X3hiSG1USEFOUnQxbjBJamwwSVlrVElHeDk0bmpBVi1MbHFLckxaak0wZll3LWd0M3ZwMzFFemlqZkZ2UHpUUXY4em1nSFl3V2xlVFhiRngzZ3IwM28?oc=5",
+          "published": "2026-12-24",
+          "category": "finansal"
+        }
+      ]
+    },
+    {
+      "bank": "Akbank",
+      "status": "ok",
+      "headline": "Akbank’tan Türk ekonomisine 2026’nın ilk dokuz ayında 3 trilyon 35 milyar TL kredi desteği",
+      "url": "https://www.akbank.com/haberler/akbanktan-turk-ekonomisine-2026nin-ilk-dokuz-ayinda-3-trilyon-35-milyar-tl-kredi-destegi",
+      "published": "2026-10-27",
+      "summary": "Akbank",
+      "is_new": false,
+      "page_url": "https://www.akbank.com/haberler",
+      "mentions": [
+        {
+          "headline": "Akbank, yurt dışında 200 milyon Euro tutarında tahvil ihraç edecek",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU0VCem5FQ1g5VEZpT3A3VjhUbFIteWhQeVJYTWlYR3h2U1AzT0RzbXFZRzZ4TW0wa1BQdEFwTlhEbExaLU9xenhmX1cxTmtRUTg4VExEODY3YVdUcmlaZUIwdHRDVUJpNTVmWDdGTndBUW14X3BYTUZqY0ZOM09sZTAyemFMT2NBUy11LUlMZl9oZmRvemtIVnlHSHl3bTdxSzRwOGFCajVpOU1NSDctd2tPQUxLYzlCeGlQaw?oc=5",
+          "published": "2026-12-23",
+          "category": "finansal"
+        },
+        {
+          "headline": "Akbank, yurt dışında 100 milyon dolar tutarında tahvil ihraç edecek",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaC1pZDBnZnRPWDB4MThaVWwxemRDR09Ja3dQY3RVSmUwU3VlVU9nUDVfOVV1aW92dTRnU2lHRzVwQWtodldiV2xpMGJnOEJTT2VwQlR3djhJT3FRaE1jVkNWZ1g4TzJ3UE84LVdCaWJleV9XZF8yNFFhakRqZlFkSWVxVDExcUdYd3g0SXpPTXJWRzc2S2V1NkNsQ1NRdlplQUluYTJZdFZIWXZPRmI5S1lwVExzcWRVbDZ1SHJR?oc=5",
+          "published": "2026-12-23",
+          "category": "finansal"
+        }
+      ]
+    },
+    {
+      "bank": "Yapı Kredi",
+      "status": "ok",
+      "headline": "YAPI KREDİ’DEN YILIN İLK YARISINDA EKONOMİYE 3 TRİLYON TL DESTEK",
+      "url": "https://www.yapikredi.com.tr/YkbYapikredi/media/YapikrediMedia/BasinBultenleri/yk_yapi-krediden-yilin-ilk-yarisinda-ekonomiye.pdf",
+      "published": "2026-07-31",
+      "summary": "Yapı Kredi, güçlü bilançosu, uluslararası fonlama kabiliyeti ve oluşturduğu entegre finans ekosisteminin gücüyle 2026 yılının ilk yarısında Türkiye ekonomisine 3 trilyon TL kaynak sağladı. Toplam nakdi kredi hacmi yıl başından bu yana yüzde 14 artışla 2,1 trilyon TL’ye yükselirken, Banka’nın aktif büyüklüğü 4 trilyon TL’ye ulaştı. Yine aynı dönem Banka’nın toplam müşteri mevduatı 2,1 trilyon TL se",
+      "is_new": false,
+      "page_url": "https://www.yapikredi.com.tr/yapi-kredi-hakkinda/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "Yapı Kredi’den (YKBNK) 6 milyar liralık tahvil ihracı",
+          "source": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYNWk2SXZueXY0a1Y0ZFNqRklrTzBJaU1SeWRxZklHSXZPaGNOdXJHWW5OVHpKNjlPT3JIbVJCVDFEUFJkM0pQVVhUaktwV3R1RzJjWFFkU1lUcnNobno4ZEpJejQxT2ZlaEZFR0NGV0ZDemRoX2NoZUhVZw?oc=5",
+          "published": "2026-12-24",
+          "category": "finansal"
+        },
+        {
+          "headline": "Özel Durum Açıklaması: Bankasürans iş birliğine ilişkin ihale sürecinin başlatılması",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1716119",
+          "published": "2026-12-23",
+          "category": "finansal"
+        }
+      ]
+    },
+    {
+      "bank": "QNB",
+      "status": "ok",
+      "headline": "QNB Leasing, 175 Milyon ABD Dolarını Aşan Sendikasyon Kredisi Sağladı",
+      "url": "https://www.qnb.com.tr/medium/document-file-4654.vsf",
+      "published": "2026-07-08",
+      "summary": "",
+      "is_new": false,
+      "page_url": "https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "Özel Durum Açıklaması: Takipteki Kredi Portföyünden Satış",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1716777",
+          "published": "2026-12-24",
+          "category": "finansal"
+        },
+        {
+          "headline": "QNB Bank, yurt dışında 25 milyon USD tutarında tahvil ihraç etti",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnRxVDB3WVdiRXlCeEZfM29nR25ZYUxzYTliaTNHclA0WkRIcVhMUHhLYVVvV2ZTY3dVNTVPOWNfajV3Z0NZQ01OYVpzTlRmaE5WSF8wMnU0cFRBVTRTdlAzd3Jlczk0bjZhaGlmdTh5aW1JdHg0SFozMHhNdlIzUVlSaHRmRVdfZHVPWVFwOXV2NFFnM1BGQVZFU1Q2U3VvSHNhanNFeV9fSkJNYU0yeXg5MFN4T3JGRnc?oc=5",
+          "published": "2026-12-24",
+          "category": "finansal"
+        },
+        {
+          "headline": "QNB Türkiye’den 52 milyon dolarlık ihraç: Türkiye’nin en büyük doğa tahvili",
+          "source": "Dünya Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXNJcno4MnRyR2lWcmNLS2p4M2dTN2h4RVA4NDNmUjVpNTduSTNJcjY1NUJfNkhEZzZ5ZVBTcW9MZjBWRDJBTnJMbUZGc0hUaWRWVEhobVRRcS0xWTdmSWdiSzg0TUpnUVJqTjJGTU5iLXBXSjFKaTJxMkRzRW1vSkI0aTNud2s5MEpNcGFoYUdZWTNvczJ6dHh1cVpTa0trYlZ3YlA1T0x2MHE3aVBlUTk3NHE0LXI5Nmc?oc=5",
+          "published": "2026-12-24",
+          "category": "finansal"
+        }
+      ]
+    }
+  ],
+  "press_focus": {
+    "bank": "QNB",
+    "window_hours": 24,
+    "items": [
+      {
+        "headline": "QNB Türkiye Doğa Tahvili ihracı gerçekleştirdi",
+        "source": "Yeşil Ekonomi",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mYkRRZk81WVBQQy1TaTM2QXhRVzRLclR1WHdjSWR6ZVFfWGJta1Aza0JBMi10MjhzM2Eya19BMmhSU3hiUUhLdEVNZGV3TXU4THM4di1HOTZiOUoyWnRXVk4wdW9LbEU0WFRabEtsTVhJTzBpN2EzTUpyUFQ?oc=5",
+        "published": "2026-12-25T06:44+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "QNB Sigorta’da CFO’luk görevine Seza Tanınmış Özgür atandı",
+        "source": "Sigorta Medya",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZEQ4bElXbXlPS3A1dEItMllMSklFUmk3MEdyUEZYcVZVUTlRTjhkVnNMRjhhWXB6OUlNWkM3M3V0c2d1TVZWUHRxNnZIWE9XRDI0aUg0Q3I4UUF0eXAwMTRSeVRfNWhBc3pNZWNmUlY4R19uak50eHA2OVBZTFlybmhmYUhpYTdiQmh0RVdB?oc=5",
+        "published": "2026-12-24T20:30+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "[Son Dakika] QNB Bank, 2,9 milyar TL’lik TGA portföyünü 6 şirkete sattı",
+        "source": "Investing.com Türkiye",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOekFyZDFQdWEyWWI4NllfbmczOXNUQUxVMGM1RHQwT19oVEFlNXZNa0ozWnN1ZVN4Y2RGWFlDQVoxSllMTmRkUkhsU05HNDZqdS01bEw0NXpWeTlXOUt2UmxScW5jMDIwUEZ2SEd2V1Z1cW9HUVhKcUFEWWZrdzdYdU90WFRITzhjdXZnVVdVMU9sNkJHN3ctaVFUQi1zOUxUcWlEbEJvcEM5eWJyd1pNYWhSSnRpUzZEYWNvWk5WTzA?oc=5",
+        "published": "2026-12-24T18:19+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sigorta'da yeni CFO belli oldu haberi",
+        "source": "Finans Gündem",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMlR0TmZtNHRCbHpQTXRRWUtUSm9jY1hrYXhhN0RyOVNIRWh1R0pSSVF4a1RNSzlNazRwOGVjM09lZ0x4OV9ENXRuXy01MVJvU0hVYzloTjZhd0Q0a0NEYTB5M3pMaUtFMHd5Y0VFdjRnY2wtSTZTdUc5R2gzVm8xNGpRbVM3QQ?oc=5",
+        "published": "2026-12-24T18:04+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Bank'ın 2,9 milyar liralık alacağı 6 şirkete geçti",
+        "source": "Ekonomim",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd1VoLUxFZjlVakFIX3JtdzIwb09KNDJWMTdvWVdZRDNwYnFEazlqZGV2UnV6cTdOeFlGZTBZQkVnSFFQWGhkQ0VJNHozVW92dS1oVGVNNFROM3FhM0k5Nlg5UHRleHR1RkhmZENDZFViUHd6MnFrUHJyTUpmbTBHUlN6VU1yVl9mLXBZZTB2UmoyUkI5cXoyWmk2RmM0Yjdp?oc=5",
+        "published": "2026-12-24T17:57+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Bank takipteki 2,93 milyar TL’lik alacağını sattı",
+        "source": "Borsa Gundem",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSzMtWDZ2cGs4RmstZkdqYlhJdHotR2tzNEJyRFBuQVdTMXl6Zm01VGlFSzU5UEdHbFpkS0hYbGd5Z093WUdLVU9yYWg2eDhaWWhCT1B2bUI5YWhmX1F0bFR3c3RjRzhIRTJWZEdpb1BIRWh5eWxtWm5xVEFsX1lESTFaQ21Qdlhhd3c?oc=5",
+        "published": "2026-12-24T17:19+03:00",
+        "also": 5,
+        "category": null
+      },
+      {
+        "headline": "QNB Bank'tan (FIN) 2,93 milyar TL'lik tahsili gecikmiş alacak satışı",
+        "source": "Borsatek",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PNTAyazdSY3IwUDQ5STZkekFCTlpQZ21oMDVxU1NxX0dUU2xOVTd0cnRpOGkxaXBfQndLMDVneWRJWUd2M1dOY05Ld2hZenhSUzVHUS12bGhudlNhSFpsSndMMHNWZEhsMkh5Vw?oc=5",
+        "published": "2026-12-24T17:13+03:00",
+        "also": 1,
+        "category": null
+      },
+      {
+        "headline": "Qnb Bank: Takipteki Kredi Portföyünden Satış",
+        "source": "KAP",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1716777",
+        "published": "2026-12-24T17:13+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "(ANALİZ- Dünya Borsaları (QNB Invest))",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ0o5VXRCZVlWaHdRLVZUTUVPX3dsTXVuZkFMbVlNN2lYMGk4dHFzZW53VkVPcWgwVjMzQ2QzQ3R0MV9pMzU1eVdqaUZHTEdsYnpzU0N2b2hPMkFHbmRFZ2xXcXpQZVZzLUpJY2hqdU1xX2p5NlRkZHRZLVd4SzNJUGZlb25jSEFjZ0NsbGt4VEFTTHkwZEZwc1p3?oc=5",
+        "published": "2026-12-24T12:58+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Türkiye’den sürdürülebilir finansmanda tarihi adım",
+        "source": "Para Analiz",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOHpVREZGajdLWm93Z3BmUEZnMEpYdFZDTVRZZlpWZEphWUhmckdWOVlKT2Z5bnhaZHEwYThsRTB3eDBpQWZOYWFhSklxdWNjNzlJblc1dDQtdVdGa20tNE91VDF4cVlCME5nbzE5QkIwQ0lkeTVkMzZfVlU0TUw1M3dBVmZ5RHFEU3pHT2dJRQ?oc=5",
+        "published": "2026-12-24T12:52+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Türkiye, FMO ile 52 milyon dolar tutarındaki Türkiye'nin en büyük doğa tahvilini ihraç etti",
+        "source": "Patronlar Dünyası",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzZNUkhwaGFoOHc3aUJwNTlGRWticXVHWVVwcVlwNVZxaWMtcERscGRqbVJZalNjVWQxdjcwSWJ0NC1RQ25IREFhQzZQQ21uLVFyNDMyMi1Ma3M4UWdMUHdNUWkxN1RyRkhTZG55SllyeUtPN0UtSTNZTFlwTzlIMnRlcXpSWWlwWkNCVHExMzJGNjJSNlNjVjM5c2dQWGhsdTRXMm90ZTJDYXBlY3FhZzVadGVDbmdpeHkzT19oT3FreFVW?oc=5",
+        "published": "2026-12-24T12:22+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "QNB Türkiye’den 52 milyon dolarlık ihraç: Türkiye’nin en büyük doğa tahvili",
+        "source": "Dünya Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXNJcno4MnRyR2lWcmNLS2p4M2dTN2h4RVA4NDNmUjVpNTduSTNJcjY1NUJfNkhEZzZ5ZVBTcW9MZjBWRDJBTnJMbUZGc0hUaWRWVEhobVRRcS0xWTdmSWdiSzg0TUpnUVJqTjJGTU5iLXBXSjFKaTJxMkRzRW1vSkI0aTNud2s5MEpNcGFoYUdZWTNvczJ6dHh1cVpTa0trYlZ3YlA1T0x2MHE3aVBlUTk3NHE0LXI5Nmc?oc=5",
+        "published": "2026-12-24T11:34+03:00",
+        "also": 4,
+        "category": "finansal"
+      }
+    ],
+    "total": 23
+  },
+  "sources": [
+    "Bloomberg HT, Foreks",
+    "Bloomberg HT, Foreks, Dünya",
+    "Bloomberg HT, Foreks, Dünya, Bigpara",
+    "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+    "Bloomberg HT, Foreks, Gazete Oksijen",
+    "Bloomberg HT, Investing.com",
+    "Foreks",
+    "Piyasa verisi"
+  ],
+  "unverified_figures": [
+    "1,68",
+    "151,7"
+  ]
+}

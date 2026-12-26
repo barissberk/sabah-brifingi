@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T04:17:03+00:00",
+  "markets": [
+    {
+      "key": "bist100",
+      "label": "BIST 100",
+      "value": 10949.400390625,
+      "change_pct": 0.18116657478482223,
+      "unit": "",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "usdtry",
+      "label": "USD/TRY",
+      "value": 51.601959228515625,
+      "change_pct": 0.225885565588575,
+      "unit": "",
+      "decimals": 4,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "brent",
+      "label": "Brent Petrol",
+      "value": 87.9800033569336,
+      "change_pct": -6.304577287268474,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "gold",
+      "label": "Ons Altın",
+      "value": 3648.5,
+      "change_pct": 1.1421270926786171,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    }
+  ],
+  "executive_summary": [
+    "ABD ile Cin arasindaki ticaret ateskesinin 6 ay uzatilmasi kuresel risk istahini destekleyerek Wall Street ve Asya borsalarinda alim getirdi.",
+    "ABDde Kasim ayi cekirdek PCE verisi beklentilere paralel gelirken 3. ceyrek buyumesinin yuzde 4,3 ile guclu kalmasi Fed uzerindeki siki durus beklentilerini koruyor.",
+    "Turkiyede 2027 net asgari ucretinin yuzde 30 artisla 36.521 TL olarak aciklanmasi ardindan SP, 2027 sonu enflasyon tahminleri uzerinde yukari yonlu risk olustugunu belirtti.",
+    "Brent petrol fiyati, ABD ticari ham petrol stoklarinin beklentilerin aksine artis gostermesinin ardindan yuzde 6nin uzerinde sert geriledi."
+  ],
+  "global_developments": [
+    {
+      "headline": "ABD ve Cin Busan Mutabakatini 6 Ay Uzatti",
+      "summary": "Washington ile Pekin, ticari gerilimi azaltmayi hedefleyen Busan mutabakatini 10 Temmuz 2027ye kadar 6 ay uzatma konusunda anlasti. Uzatma karariyla birlikte ABD ve Asya hisse senedi piyasalarinda yil sonu rallisi guclendi.",
+      "source": "Bloomberg HT, Foreks, Dünya, Investing.com",
+      "url": "https://www.bloomberght.com/abd-ile-cin-busan-mutabakati-ni-6-ay-uzatti-3798687",
+      "published_at": "2026-12-23T22:04:22+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "ABDde Cekirdek PCE Beklentiye Paralel Geldi, Buyume Yuzde 4,3 Oldu",
+      "summary": "Fedin yakindan takip ettigi cekirdek PCE Kasim ayinda aylik yuzde 0,2 artarak beklentilere paralel gerceklesirken ABD ekonomisi 3. ceyrekte yilliklandirilmis bazda yuzde 4,3 buyudu. Direncli makro veriler Fedin para politikasindaki hareket alanini sinirli tutuyor.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/fed-in-takip-ettigi-enflasyon-gostergesi-3798625",
+      "published_at": "2026-12-23T13:05:59+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Rusya ile Ukrayna Arasinda Noel Ateskesi Yururluge Girdi",
+      "summary": "ABD Baskani Donald Trumpin cagrisiyla Rusya ile Ukrayna arasinda varilan gecici Noel ateskesi 26 Aralika kadar uygulanmak uzere basladi. Ancak taraflar cephe hattinda karsilikli ihlal ve saldiri uyarilarini surduruyor.",
+      "source": "Foreks, Dünya",
+      "url": "https://www.foreks.com/haber/detay/6b2c7ff902cc4f6e734a80b8/PICNEWS/tr/trump-rusya-ile-ukrayna-arasindaki-noel-ateskesi-yururluge-girdi-24-12-26/",
+      "published_at": "2026-12-24T02:14:17+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "ABDde Ham Petrol Stoklari Beklenmedik Sekilde Yukseldi",
+      "summary": "ABD ticari ham petrol stoklari 18 Aralikta sona eren haftada dusus beklentisine karsin 828 bin varil artarak 423,3 milyon varile ulasti. Stok artisinin etkisiyle Brent petrol vadeli islemleri gunu sert kayipla tamamladi.",
+      "source": "Bloomberg HT, Foreks, Dünya",
+      "url": "https://www.bloomberght.com/abd-de-ham-petrol-stoklari-beklentinin-aksine-artti-3798671",
+      "published_at": "2026-12-23T18:11:25+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "SK Hynix Yapay Zeka ve Cip Sektorune 10 Milyar Dolar Yatiracak",
+      "summary": "Guney Koreli bellek cipi ureticisi SK Hynix, 2027 yilinda yapay zeka ve yari iletken sektorlerindeki firsatlari degerlendirmek amaciyla 10 milyar dolarlik yatirim yapacagini duyurdu. Karar kuresel yari iletken yatirim dalgasinin devam ettigine isaret ediyor.",
+      "source": "Foreks, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b2c9b9d02cc4f6e734a80e8/PICNEWS/tr/sk-hynix-ten-yapay-zeka-ve-cip-sektorune-10-milyar-dolarlik-yatirim-24-12-26/",
+      "published_at": "2026-12-24T04:12:13+00:00",
+      "impact": "medium"
+    }
+  ],
+  "turkey_agenda": [
+    {
+      "headline": "2027 Asgari Ucreti Yuzde 30 Artti; SPden Enflasyon Riski Uyarisi",
+      "summary": "Net asgari ucret yuzde 30 artisla 36 bin 521 TL olarak belirlenirken, SP Global bu artis oraninin 2027 yil sonu yuzde 20,8 olan enflasyon projeksiyonu uzerinde yukari yonlu risk olusturdugunu vurguladi.",
+      "source": "Bloomberg HT, Foreks, Dünya, Investing.com",
+      "url": "https://www.bloomberght.com/5-grafikte-2027-asgari-ucreti-3798619",
+      "published_at": "2026-12-23T12:45:47+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Imalat Sektorune 5 Puanlik SGK Prim Indirimi 2027 Sonuna Uzatildi",
+      "summary": "Imalat sanayisinde gereken kosullari saglayan isverenlere uygulanan 5 puanlik sigorta primi destegi Cumhurbaskani Karari ile 31 Aralik 2027ye kadar uzatildi. Duzenleme yeni asgari ucret seviyesinde calisan basina aylik 2.148 TLyi asan prim avantaji saglayacak.",
+      "source": "Bloomberg HT, Dünya",
+      "url": "https://www.bloomberght.com/imalatciya-5-puanlik-sgk-prim-indirimi-uzatildi-3798684",
+      "published_at": "2026-12-23T21:17:04+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Is Bankasindan 15 Milyar TL Tutarinda Pay Geri Alim Programi",
+      "summary": "Turkiye Is Bankasi, sirket paylarinin degerini desteklemek amaciyla azami 15 milyar TL tutarinda hisse geri alim programi baslatma karari aldi.",
+      "source": "Gazete Oksijen",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLXJxOXRSZVVVTGJqTVBhSDJ0NHR1NWNuaFdCNV9zbk11N3N5ZVV3empNNVhRUi04WmFGQy1mb2pNNmprdU1wbWF6TzkxS1ppemRadW1LY2toQWJrRk12SVZRWGx4d0p4aUdMU295UnludE9ETnJOeThBd09rUVZVbnNETmVKVlpqV3VPSVc1YXdNd3pr?oc=5",
+      "published_at": "2026-12-23T13:46:00+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "TAV Havalimanlari Almati Havalimaninin Tek Sahibi Oldu",
+      "summary": "TAV Havalimanlari, Kazakistandaki Almati Havalimaninin kalan yuzde 15lik hissesini 133 milyon dolar karsiliginda devralarak havalimaninin yuzde 100 hissesine sahip oldu.",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/tav-havalimanlari-almati-havalimaninin-tek-sahibi-oldu-3798626",
+      "published_at": "2026-12-23T13:11:07+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Benzine 2,30 TL Zam; Taksicilere Hasilat Esasli Yuzde 1,5 KDV Getirildi",
+      "summary": "Benzinin litre satis fiyatina 2,30 TL zam gelirken, taksi isletmeciliginde zorunlu mali cihaz kullanan mukelleflere 1 Ocak 2027den itibaren yuzde 1,5 oraninda hasilat esasli KDV uygulamasi getirildi.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/taksilerde-hasilat-esasli-vergilendirme-duzenlemesi-3798685",
+      "published_at": "2026-12-23T21:41:59+00:00",
+      "impact": "medium"
+    }
+  ],
+  "economic_calendar": [],
+  "banking_agenda": [
+    {
+      "headline": "Yapi Kredi Bankasurans Is Ortakligi Icin Ihale Sureci Baslatti",
+      "summary": "Yapi ve Kredi Bankasi, sigorta ve bireysel emeklilik alanlarinda uzun vadeli stratejik is birligi yapilacak kuruluslarin belirlenmesi amaciyla ihale sureci baslatilmasina karar verildigini KAPa bildirdi.",
+      "source": "KAP, Foreks",
+      "url": "https://www.kap.org.tr/tr/Bildirim/1716119",
+      "published_at": "2026-12-23T15:17:19+00:00",
+      "impact": "medium"
+    }
+  ],
+  "bank_watch": [
+    {
+      "bank": "Garanti BBVA",
+      "status": "ok",
+      "headline": "Elektrifikasyon Temalı Sendikasyon Kredisi",
+      "url": "https://www.garantibbva.com.tr/content/public-website/kurumsal-iletisim/elektrifikasyon-temali-sendikasyon-kredisi",
+      "published": "2026-12-10",
+      "summary": "Garanti BBVA, uluslararası piyasalardan 32 bankanın katılımıyla sağladığı sendikasyon kredisi kapsamında elektrifikasyon projelerinin finansmanına kaynak sağlayacak",
+      "is_new": false,
+      "page_url": "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbvadan-haberler",
+      "mentions": [
+        {
+          "headline": "Garanti BBVA, GMTN programı kapsamında 50 milyon Euro tahvil ihraç etti",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkZnWTZWMHR2NFhsRzdZdk5ZNk5tWmwyNm9JTDZpQjhoMzVkMXpLRWlBWEVCcXA2b0d5QlIwMTRuSjIwWHlCODI3NUY1b3JpX1ZUWWFKVWl3QWh1N1JJYTRSWXR2WGc2S1lpdi1PYl9NVnE5M2MteEpYeEprX3pWZ285cVZYRG9oNlV4bzNUNkl2VEdLaEtfajF0TWdWNHZaZExaWmVQLWdEMnA4NDZrT3RiZk9jMFVtYS05bVVKRkxQOVc1?oc=5",
+          "published": "2026-12-23",
+          "category": "finansal"
+        }
+      ]
+    },
+    {
+      "bank": "Akbank",
+      "status": "ok",
+      "headline": "Akbank’tan Türk ekonomisine 2026’nın ilk dokuz ayında 3 trilyon 35 milyar TL kredi desteği",
+      "url": "https://www.akbank.com/haberler/akbanktan-turk-ekonomisine-2026nin-ilk-dokuz-ayinda-3-trilyon-35-milyar-tl-kredi-destegi",
+      "published": "2026-10-27",
+      "summary": "Akbank",
+      "is_new": false,
+      "page_url": "https://www.akbank.com/haberler",
+      "mentions": []
+    },
+    {
+      "bank": "Yapı Kredi",
+      "status": "ok",
+      "headline": "YAPI KREDİ’DEN YILIN İLK YARISINDA EKONOMİYE 3 TRİLYON TL DESTEK",
+      "url": "https://www.yapikredi.com.tr/YkbYapikredi/media/YapikrediMedia/BasinBultenleri/yk_yapi-krediden-yilin-ilk-yarisinda-ekonomiye.pdf",
+      "published": "2026-07-31",
+      "summary": "Yapı Kredi, güçlü bilançosu, uluslararası fonlama kabiliyeti ve oluşturduğu entegre finans ekosisteminin gücüyle 2026 yılının ilk yarısında Türkiye ekonomisine 3 trilyon TL kaynak sağladı. Toplam nakdi kredi hacmi yıl başından bu yana yüzde 14 artışla 2,1 trilyon TL’ye yükselirken, Banka’nın aktif büyüklüğü 4 trilyon TL’ye ulaştı. Yine aynı dönem Banka’nın toplam müşteri mevduatı 2,1 trilyon TL se",
+      "is_new": false,
+      "page_url": "https://www.yapikredi.com.tr/yapi-kredi-hakkinda/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "Özel Durum Açıklaması: Bankasürans iş birliğine ilişkin ihale sürecinin başlatılması",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1716119",
+          "published": "2026-12-23",
+          "category": "finansal"
+        },
+        {
+          "headline": "İhraç Tavanına İlişkin Bildirim: Yurtdışı sürdürülebilir/yeşil/sosyal borçlanma aracı ihraç limitine ilişkin SPK başvurusu",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1714531",
+          "published": "2026-12-21",
+          "category": "finansal"
+        },
+        {
+          "headline": "İhraç Tavanına İlişkin Bildirim: Yurtdışı borçlanma aracı ihraç limitine ilişkin SPK başvurusu",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1714527",
+          "published": "2026-12-21",
+          "category": "finansal"
+        },
+        {
+          "headline": "EMEKLİ PROMOSYON 2026 ARALIK EN YÜKSEK HANGİ BANKA VERİYOR?",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbE13LXZUYUJVWk9sWVNyNTBfYTQxX2NVZkx0dlJzLW4taVo3MFJraFliLWptc1kxWDg4aDQ3MlBLNUR5Sm5YNFJkdUozR0hJRHp5RS1ZRUdvUjdqN2lNUnN2YjJGZkdNUFZabDBSbS1NRTdBMmxxdHhaMTBRWTViLThialkyQnZlZlNtd19CQ0VUZlpmRGtNdHl1TUxhSHA5WHY5eUR3cXRoX1Q4WHhQckNVTzRId0xXbmNFZ3JHcTNZb0Z6NFY5UFVremZnNDNmLW5yTy1sQ3UwRVE5LXYyY2EtajJ5UUFLRWpSTFZyNkZvb0tPSDBUOGVqbURFZ0tQNmQw?oc=5",
+          "published": "2026-12-21",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "QNB",
+      "status": "ok",
+      "headline": "QNB Leasing, 175 Milyon ABD Dolarını Aşan Sendikasyon Kredisi Sağladı",
+      "url": "https://www.qnb.com.tr/medium/document-file-4654.vsf",
+      "published": "2026-07-08",
+      "summary": "",
+      "is_new": false,
+      "page_url": "https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "QNB Bank, MTN programı kapsamında 15 milyon USD’lik tahvil ihraç etti",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUkwzVUN0SnVLOHY0Y0hnTmt1NEk4T0xidlRxY3BoRy01QjRqMGNfVUljamRneWI2TVVVbU5vX1pLcmxUY05jak1zOHYyZ3c0UXkwR0U0c0J6d3lzQ19vakVoWW5XSkQ4eXB0VG5QMEhrN0V0S2QwWmhvNFdlazVqTm05UlE1WTRWU1I2RDZtVkhMN1kwQnlJeEVnZXhyM2IyZDlnNWlJb3p2aHo4OEZYRXBwQzJzVk1CRjg4THR0Zmc?oc=5",
+          "published": "2026-12-23",
+          "category": "finansal"
+        },
+        {
+          "headline": "Doğru Varlık, QNB Bank’ın alacak portföyünü devraldı",
+          "source": "Borsa Gundem",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUTVmemI3STZrQjhTTDFORllESk9iUzdyU2RGS0JYUXdkZVNrbG9tRzNvX2RpaVJaRVN3LXI2WVc1QldoVURBVjlNcXFBbEl5UmRYZzdIX3RkYjB1MjQ3ZWpwd1J0emg4QTZFZmZqSldObkpUQ0kxWU90M1N1Zl9mU3BZcXVBQUMz?oc=5",
+          "published": "2026-12-23",
+          "category": "finansal"
+        },
+        {
+          "headline": "Doğru Varlık Yönetim, QNB Bank’tan 264,8 milyon TL’lik portföyü devraldı",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTFQb0lLempXVmRfOHpYeDlBWnlQbFo0UmViMGdHS2R1eU1EX3dxSC1FT0MwMVdEY2l4SWZmc29uOWF6LXlpZkd5UjZYR3hIbzRwcFpyOWtjdFlvQ3IxSkxENHcycGFrOFBieUVxUWFwUzctZmhQVkduNVdScFF1TGg5Ti1zUWhGbkU1Mjc2YTZQbk9LRFg3dlkxNW1ZUTVrWjQ3VTN6NjYxcE41VjhaQkhQdmRsT01RUW9ZelROY1JYdw?oc=5",
+          "published": "2026-12-23",
+          "category": "finansal"
+        }
+      ]
+    }
+  ],
+  "press_focus": {
+    "bank": "QNB",
+    "window_hours": 24,
+    "items": [
+      {
+        "headline": "QNB Sticker Kart İle Kredi Kartı Telefona Taşınıyor",
+        "source": "Maxi Haber",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOTNWYTZPTXJMeW1kQTBQRGF1WkFCemZlWkRUOHJ6U1pzRURKQ0ttbW9DSGw2S1BKeEFVVDdUWFNobG84MWhNVEFWTGlhRlhSQjlnSU02bjJTeHdaSkJVYWdCQ20zalBwb1drZks2bml0TmVsOHVtMWtGZUhZM0VrMGZkMng?oc=5",
+        "published": "2026-12-24T02:29+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB’den 2027 Enflasyon Tahmini: Yıl Sonu Yüzde 25, Faiz Yüzde 31",
+        "source": "Banka Dünyası",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wNWsyYzlENnRuNURlM2RlLWxWMEN5V0ZsQVBHRFNXYVA0ZVJ6eFh6dmRIR1doVG9UcFZ6TVNXN25qLVNmUi1ENENER0hlbVkwWGd4Z2RSalNIcnN5VzdmUXBNSHFocWw0OUZwSmRn?oc=5",
+        "published": "2026-12-23T22:42+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Türkiye’den 2027 tahminleri: Enflasyon yüzde 25, faiz yüzde 31, reel kredi büyümesi sıfır",
+        "source": "Para Analiz",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd09HRmZhV1ZYWnVMTFFTX0NTQlVrdEt6WHMtam5DR2R6NTZjTVlldkkta0N3Yi1tcW1uMDRHWFo0enlEbjBJRlQ1dG9tSUJTeEtfNHlGMmxzVml4RlRUQm5nQUhvSWFNSEJBQnk0VTZmbUFfUFBzR2NOSzFoaF9xb1BzRktuS2hfVUVWYlRUaXdQYWxENVp6R0lhUjRXN2RyVHVSTXN6NDR2V19mODBfZWhlVC1uU2M?oc=5",
+        "published": "2026-12-23T21:44+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Türkiye 2027 yılına ilişkin enflasyon ve faiz beklentisini açıkladı",
+        "source": "EKOTÜRK",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMEQ0bDdQVzBTUVFMOGxQS1ppVmxnS2VlczBwelRNQUJWdmxwaDl2SFN4eUl6dlB1YWdWOUl5UmpsYmlqVVNWdUtNRW5zbUR1Y2RXRXROQlVjX2htalZXZlZGRlBsS0tJa3lsR19MSXhwMXR4RmdYQTIydmxNT3dheURESUVuc1hrNnRwSjNkR2lpU1gzbE5BU1J0Q0prX05zYVNNMmN3V2lab0JVRkw2X3Zn?oc=5",
+        "published": "2026-12-23T21:14+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "GMSTR Şirket Profili ve QNB PORTFOY GUMUS KATILIM BYF Ortaklık Yapısı",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeDg2QUgySWJtcVM5bWd2UWtVNnpMZElYalBJakJHQ2R2Znp4M0RLRWd5QnFhSl9jbm04UE9aam9vbm1qeml5Q2ROc1czVHExUGNaTlAweUVobDNHWkFKWk9SZExjSUo1SW81VDYwWlF3Z0xNcTdXQThJOE5rQUVVd213RW1SQ0JxV3FjZE04S3dkMVZVR1RIZmpzS1ctZmRldmJheGM1UHlCd3M?oc=5",
+        "published": "2026-12-23T18:10+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Bank, MTN programı kapsamında 15 milyon USD’lik tahvil ihraç etti",
+        "source": "Investing.com Türkiye",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUkwzVUN0SnVLOHY0Y0hnTmt1NEk4T0xidlRxY3BoRy01QjRqMGNfVUljamRneWI2TVVVbU5vX1pLcmxUY05jak1zOHYyZ3c0UXkwR0U0c0J6d3lzQ19vakVoWW5XSkQ4eXB0VG5QMEhrN0V0S2QwWmhvNFdlazVqTm05UlE1WTRWU1I2RDZtVkhMN1kwQnlJeEVnZXhyM2IyZDlnNWlJb3p2aHo4OEZYRXBwQzJzVk1CRjg4THR0Zmc?oc=5",
+        "published": "2026-12-23T17:55+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "QNB’den Krediyi Şimdi Çek 3 Ay Sonra Ödemeye Başla",
+        "source": "Marmara Bölge",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IV3NzSjdOSkl1RTZ2OENic3ZocHNhMER2SW5DNUlQbExWMGZZUWRJdWNkYUVub3haUXdteUgzdFA0Z1dzQ1ZLYmlxN282U0ZMazdlTjktNGRWdHlYZTVLaTJNVUhoczBsQTVCUjZYZjV3dDEzVWx2ZE9MOFppYzg?oc=5",
+        "published": "2026-12-23T17:53+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "DOGVY QNB Bank’ın alacak portföyünü devraldı",
+        "source": "Hisse.net",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWkxbXFORlJsdDdkbmFEZHBMZXU4eHV3bzNLb0RVQU5xNFA2amhMbnRpYjJoUE5kSVJHaVhxSXBLS0lEN0J4NHpOUllTM3NlY2ZKVEt2QVpLWE91SUhFRFVsanVyU3BLYVd1VXl1NWpRYndDR2Y2QWZ4TmF3X1pwM0pFNkFaZ9IBiwFBVV95cUxPVE02ZkM5TlZtVUtZQVJZYzJFdTNXTEphemVNemgydk94TC13UTRqME9EUHBHNGptRHFZM21KSk1yVXh1cEVMSkZjVVAzYmstTm1PbUdETHB4OWcwOVBvSk9FNEkzdjVXcV9LX2JiM0hrbWhUQWI0S1pOQkEtVFB4NGR3eXE4WW5XM240?oc=5",
+        "published": "2026-12-23T17:37+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "Doğru Varlık Yönetim, QNB Bank’tan 264,8 milyon TL’lik portföyü devraldı",
+        "source": "Investing.com Türkiye",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTFQb0lLempXVmRfOHpYeDlBWnlQbFo0UmViMGdHS2R1eU1EX3dxSC1FT0MwMVdEY2l4SWZmc29uOWF6LXlpZkd5UjZYR3hIbzRwcFpyOWtjdFlvQ3IxSkxENHcycGFrOFBieUVxUWFwUzctZmhQVkduNVdScFF1TGg5Ti1zUWhGbkU1Mjc2YTZQbk9LRFg3dlkxNW1ZUTVrWjQ3VTN6NjYxcE41VjhaQkhQdmRsT01RUW9ZelROY1JYdw?oc=5",
+        "published": "2026-12-23T17:36+03:00",
+        "also": 1,
+        "category": null
+      },
+      {
+        "headline": "Doğru Varlık, QNB’nin 264,8 milyon TL’lik alacak portföyünü devraldı",
+        "source": "Paratic Haber",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU5lcGszalBTNHNMdUVxZUtuOXlWQ01pMFNCdTVxWlBUR0d0Q09BLWFZX0JOak1fOFRaYkdPY0hlUm45d1E2dkFJeF9ReXlrV0NvVWUtaGpZa2tKQ0RheURPSk9LcnRVVm52V1dfaUZVTGxYQjB3b1I4aUNIanpvckt0VW1CWnZFYTNLVHpLOA?oc=5",
+        "published": "2026-12-23T17:14+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "Doğru Varlık, QNB Bank’ın alacak portföyünü devraldı",
+        "source": "Borsa Gundem",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUTVmemI3STZrQjhTTDFORllESk9iUzdyU2RGS0JYUXdkZVNrbG9tRzNvX2RpaVJaRVN3LXI2WVc1QldoVURBVjlNcXFBbEl5UmRYZzdIX3RkYjB1MjQ3ZWpwd1J0emg4QTZFZmZqSldObkpUQ0kxWU90M1N1Zl9mU3BZcXVBQUMz?oc=5",
+        "published": "2026-12-23T17:09+03:00",
+        "also": 1,
+        "category": "finansal"
+      },
+      {
+        "headline": "ANALİZ- Takasbank Haftalık Fon Hareketleri (QNB Invest)",
+        "source": "Foreks.com",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNjNXX0ZHaTdSQzBGRktUWWZNVFVkbDltNGduOWJlQXdnX1JvZ1JQbDRraHAtcTlqXzVaUUgweEowdnB0ZGZ4YVJnZWZEZlFxMVVnRDhBN1VJc2FnVzZJVVdiMjNrbG1EYlg4LVREdVVZUXVNam84LThpQUZNdW1WMk44V1ExMnF6QnhGNEFWMnk3eGdScjJqUDV6TUxiVTVnNnl6WDgybU5YbXF4VTFXQllHczBnRnpLS1R6dk13TkotTEZJWnNFVlh3?oc=5",
+        "published": "2026-12-23T15:40+03:00",
+        "also": 1,
+        "category": null
+      }
+    ],
+    "total": 19
+  },
+  "sources": [
+    "Bloomberg HT",
+    "Bloomberg HT, Dünya",
+    "Bloomberg HT, Foreks",
+    "Bloomberg HT, Foreks, Dünya",
+    "Bloomberg HT, Foreks, Dünya, Investing.com",
+    "Foreks, Dünya",
+    "Foreks, Investing.com",
+    "Gazete Oksijen",
+    "KAP, Foreks",
+    "Piyasa verisi"
+  ],
+  "unverified_figures": []
+}

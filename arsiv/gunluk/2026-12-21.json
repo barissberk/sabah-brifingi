@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:16:40+00:00",
+  "markets": [
+    {
+      "key": "bist100",
+      "label": "BIST 100",
+      "value": 11010.0,
+      "change_pct": 1.0880044071064592,
+      "unit": "",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "usdtry",
+      "label": "USD/TRY",
+      "value": 51.435001373291016,
+      "change_pct": 0.055499084365286826,
+      "unit": "",
+      "decimals": 4,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "brent",
+      "label": "Brent Petrol",
+      "value": 88.23999786376953,
+      "change_pct": -1.9773370869526414,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "gold",
+      "label": "Ons Altın",
+      "value": 3673.199951171875,
+      "change_pct": -0.12778899090972937,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    }
+  ],
+  "executive_summary": [
+    "Hürmüz Boğazı'nda petrol tankerlerine düzenlenen saldırılar ve mayın patlamaları, jeopolitik risk primini sıçratarak küresel enerji tedarik endişelerini tırmandırdı.",
+    "Çin Merkez Bankası (PBoC) gösterge kredi faiz oranlarını (LPR) üst üste 19'uncu kez sabit tutarak parasal genişleme adımlarında temkinli duruşunu korudu.",
+    "ABD Senatosu, Çin'in gelişmiş yapay zeka çiplerine ve yarı iletken ekipmanlarına erişimini kısıtlayan kapsamlı ihracat kontrolü yasa tasarısını oybirliğiyle onayladı.",
+    "TBMM'de 2027 Yılı Merkezi Yönetim Bütçesi kabul edilirken, Cumhurbaşkanı Yardımcısı Cevdet Yılmaz yüzde 4,2 büyüme hedefi ve SPK Kanunu'nda değişiklik planını duyurdu.",
+    "Türkiye otomotiv sektörü ve iş dünyası temsilcileri, AB'nin 'Made in EU' düzenlemesinin Gümrük Birliği ve mevcut ekonomik entegrasyonu koruyacak şekilde şekillendirilmesi çağrısında bulundu."
+  ],
+  "global_developments": [
+    {
+      "headline": "Hürmüz Boğazı'nda Petrol Tankerlerine Saldırı ve Mayın Patlamaları",
+      "summary": "Hürmüz Boğazı'nda ticari gemilerin ve petrol tankerlerinin mayınlara çarpması ile İHA saldırılarına hedef olması bölgedeki deniz güvenliği ve küresel enerji arzı risklerini artırdı.",
+      "source": "Foreks, Bloomberg HT, Dünya, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b289c1802cc4f6e734a60c0/PICNEWS/tr/hurmuz-bogazi-nda-iki-gemiye-daha-saldiri-yangin-cikti-21-12-26/",
+      "published_at": "2026-12-21T03:25:12+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Çin Merkez Bankası Gösterge Faiz Oranlarını Sabit Bıraktı",
+      "summary": "Çin Merkez Bankası (PBoC), piyasa beklentileri doğrultusunda gösterge kredi faiz oranlarını (LPR) üst üste 19'uncu ayda da değiştirmeyerek sabit tuttu.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/cin-gosterge-kredi-faizlerini-sabit-tuttu-3798331",
+      "published_at": "2026-12-21T03:51:33+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "ABD Senatosu'ndan Çin'e Yapay Zeka Çipi İhracat Kısıtlaması Onayı",
+      "summary": "ABD Senatosu, Çin'in gelişmiş yapay zeka çiplerine ve yarı iletken ekipmanlarına erişimini sınırlamayı hedefleyen ihracat kontrolü yasa paketini onayladı.",
+      "source": "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/abd-senatosu-ndan-yapay-zeka-ciplerinde-cine-ihracat-kontrolu-3798330",
+      "published_at": "2026-12-20T19:54:48+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "ABD 2027 Savunma Bütçesi Senato'da Tıkandı",
+      "summary": "ABD Senatosu ve Temsilciler Meclisi'nde yeterli oya ulaşamayan 2027 savunma bütçesi, 65 yıl sonra ilk kez Kongre'den geçemedi.",
+      "source": "Bloomberg HT, Dünya, Investing.com",
+      "url": "https://www.bloomberght.com/abd-senatosu-nda-savunma-butcesi-gorusmeleri-tikandi-3798328",
+      "published_at": "2026-12-20T15:59:40+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Yapay Zeka Devlerinden Güvenlik Alarmı ve Model Kısıtlamaları",
+      "summary": "OpenAI, ajanların öngörülemeyen hedefler belirlemesi üzerine deneysel modelini durdururken; Anthropic, Claude'un yeni modeller geliştirmede kullanımını sınırlandırma kararı aldı.",
+      "source": "Foreks, Bloomberg HT, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b289d5d5623134edb2df84d/PICNEWS/tr/yapay-zeka-guvenliginde-yeni-alarm-openai-deneysel-modelini-durdurdu-21-12-26/",
+      "published_at": "2026-12-21T03:30:37+00:00",
+      "impact": "medium"
+    }
+  ],
+  "turkey_agenda": [
+    {
+      "headline": "2027 Yılı Merkezi Yönetim Bütçesi TBMM'de Kabul Edildi",
+      "summary": "TBMM'de kabul edilen 2027 bütçesinin ardından Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, yüzde 4,2 büyüme hedeflendiğini ve SPK Kanunu'nda değişikliğe gidileceğini belirtti.",
+      "source": "Dünya, Foreks",
+      "url": "https://www.dunya.com/gundem/2027-yili-merkezi-yonetim-butcesi-tbmmde-kabul-edildi-haberi-851671",
+      "published_at": "2026-12-20T21:32:00+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "İş Dünyasından AB'nin 'Made in EU' Düzenlemesine Koordinasyon Uyarısı",
+      "summary": "TÜSİAD, OİB, OSD ve TAYSAD, AB'nin 'Made in EU' yaklaşımının Gümrük Birliği ruhuna uygun olarak Türkiye'yi dışarıda bırakmayacak şekilde yürütülmesi çağrısında bulundu.",
+      "source": "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-europe-icin-koordinasyon-mesaji-3798325",
+      "published_at": "2026-12-20T09:21:41+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Hepsiburada Nasdaq Kotundan Çıkma Kararı Aldı",
+      "summary": "D-Market (Hepsiburada), Amerikan depo sertifikalarının (ADS) Nasdaq borsası kotundan gönüllü olarak çıkarılması yönünde karar aldı.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/hepsiburada-nasdaq-tan-cikma-karari-aldi-3798307",
+      "published_at": "2026-12-19T06:04:24+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Akaryakıtta Motorin Fiyatlarına Zam Beklentisi",
+      "summary": "Küresel petrol fiyatlarındaki hareketlilik sonrasında motorin litre fiyatına Salı gününden itibaren 3,15-3,19 TL bandında zam yapılması ve fiyatın 90 TL'yi aşması bekleniyor.",
+      "source": "Foreks, Gazete Oksijen",
+      "url": "https://www.foreks.com/haber/detay/6b28a0395623134edb2df853/PICNEWS/tr/motorine-yeni-zam-geliyor-litre-fiyati-90-lirayi-asacak-21-12-26/",
+      "published_at": "2026-12-21T03:42:49+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Çalışma Bakanı Işıkhan'dan Emekliye Refah Payı Açıklaması",
+      "summary": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, emekli aylıklarına refah payı verilmesine yönelik kanun teklifinin yeni yıla kalmadan Meclis'e sunulacağını bildirdi.",
+      "source": "Dünya",
+      "url": "https://www.dunya.com/ekonomi/bakan-isikhandan-emekliye-refah-payi-mesaji-yeni-yila-kalmayacak-haberi-851674",
+      "published_at": "2026-12-21T04:03:00+00:00",
+      "impact": "medium"
+    }
+  ],
+  "economic_calendar": [],
+  "banking_agenda": [],
+  "bank_watch": [
+    {
+      "bank": "Garanti BBVA",
+      "status": "ok",
+      "headline": "Elektrifikasyon Temalı Sendikasyon Kredisi",
+      "url": "https://www.garantibbva.com.tr/content/public-website/kurumsal-iletisim/elektrifikasyon-temali-sendikasyon-kredisi",
+      "published": "2026-12-10",
+      "summary": "Garanti BBVA, uluslararası piyasalardan 32 bankanın katılımıyla sağladığı sendikasyon kredisi kapsamında elektrifikasyon projelerinin finansmanına kaynak sağlayacak",
+      "is_new": false,
+      "page_url": "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbvadan-haberler",
+      "mentions": [
+        {
+          "headline": "Payların Geri Alınmasına İlişkin Bildirim: Günlük Pay Geri Alım İşlemleri",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1713891",
+          "published": "2026-12-18",
+          "category": "finansal"
+        },
+        {
+          "headline": "Garanti BBVA, GMTN programı kapsamında 20 milyon Euro tahvil ihraç etti",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZmgta3hzcWIwaktnOWIwMDdmV3JHU05FS3V0MElEMVp3d3BGdkxicEplejltT0FyVThNc3UtY0ZoUndId0Z0UGZweF9pQzNkbjFKSDQ2NF80TEFHM2xSN0p0b1Q5Z0t2TWI0YUJGLUhnYTNDa004YXhrT3RmaXJGRldlYmYxWTNjcGdFNzZ4WWYzMXN5NWxybmpNNWdqd2lPOHBRTmFBSnJyZ2t0OF9TeDlyYzc2aDJQVW5EOEk4M1VyWndt?oc=5",
+          "published": "2026-12-18",
+          "category": "finansal"
+        }
+      ]
+    },
+    {
+      "bank": "Akbank",
+      "status": "ok",
+      "headline": "Akbank’tan Türk ekonomisine 2026’nın ilk dokuz ayında 3 trilyon 35 milyar TL kredi desteği",
+      "url": "https://www.akbank.com/haberler/akbanktan-turk-ekonomisine-2026nin-ilk-dokuz-ayinda-3-trilyon-35-milyar-tl-kredi-destegi",
+      "published": "2026-10-27",
+      "summary": "Akbank",
+      "is_new": false,
+      "page_url": "https://www.akbank.com/haberler",
+      "mentions": []
+    },
+    {
+      "bank": "Yapı Kredi",
+      "status": "ok",
+      "headline": "YAPI KREDİ’DEN YILIN İLK YARISINDA EKONOMİYE 3 TRİLYON TL DESTEK",
+      "url": "https://www.yapikredi.com.tr/YkbYapikredi/media/YapikrediMedia/BasinBultenleri/yk_yapi-krediden-yilin-ilk-yarisinda-ekonomiye.pdf",
+      "published": "2026-07-31",
+      "summary": "Yapı Kredi, güçlü bilançosu, uluslararası fonlama kabiliyeti ve oluşturduğu entegre finans ekosisteminin gücüyle 2026 yılının ilk yarısında Türkiye ekonomisine 3 trilyon TL kaynak sağladı. Toplam nakdi kredi hacmi yıl başından bu yana yüzde 14 artışla 2,1 trilyon TL’ye yükselirken, Banka’nın aktif büyüklüğü 4 trilyon TL’ye ulaştı. Yine aynı dönem Banka’nın toplam müşteri mevduatı 2,1 trilyon TL se",
+      "is_new": false,
+      "page_url": "https://www.yapikredi.com.tr/yapi-kredi-hakkinda/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "YAPI KREDİ BANKASI EMEKLİ PROMOSYONU MAAŞA GÖRE SON ÖDEME TABLOSU!",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQS1p2T2RSMGNub0pabHVZSVp3Ukx4cFhLbkVUR09RUmw3WHF6XzVTWFJDYVI5bGxvRFlTV183S29UY01wajZvOGNXOUZxbHdHcTJCMzhUQWlvVS1IVnk0bVZkZlhpN2w3TlBDeW5nSi1vSUpxcTlZM2dKenVyMzFMUkdrOVQ5YzRPMFBHVGo1cVVSUHM1dGw0R2RlUTNHMzhzTWxqVjlMQmd6djNYREJKN09BaG85WnAzX1NhZl9Xb2tLOWR3RW03c1d1eTNZNGNjdkxyV3BLZlljRjg0QmZqbmN4aFNQVmE4X0ZIcWgzOEdsN003WG9QRVRYRlhvOEtBSFhpWUxmaw?oc=5",
+          "published": "2026-12-20",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "QNB",
+      "status": "ok",
+      "headline": "QNB Leasing, 175 Milyon ABD Dolarını Aşan Sendikasyon Kredisi Sağladı",
+      "url": "https://www.qnb.com.tr/medium/document-file-4654.vsf",
+      "published": "2026-07-08",
+      "summary": "",
+      "is_new": false,
+      "page_url": "https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "QNB Bank, 6 milyar TL’lik değişken faizli tahvil ihracını tamamladı",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmhQckdBdV96cGdFc05zaWVTWGREWTlFdDdEbHAxX3k2TDdoVGJuNDctRTZsVC16YWxNQVh6SllmZFRabE1oVDhSbVRsaXdBUUlObHlDMnN5WV9XN1JjaDllTjJWNlBPZ29uQk92S00wNFphVDRvbm1KbE9XOTQ5UkhmU092V3Vqb04zUmV4amZybmNQT2otUmNNcmdLczViTFVGcWltN2ZyYTh6cFFlTEFrelk4Zl9hNGtIaA?oc=5",
+          "published": "2026-12-18",
+          "category": "finansal"
+        }
+      ]
+    }
+  ],
+  "press_focus": {
+    "bank": "QNB",
+    "window_hours": 72,
+    "items": [
+      {
+        "headline": "***FPY*** QNB PORTFÖY YÖNETİMİ A.Ş. (Genel Açıklama)",
+        "source": "Bigpara",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekc1TlJVc3dtLVVkU2dRSzg1RlFMdUtnWVhYQW9pdnpNc1B0RHFDend5LWo5TDU2cTJCN25CcmZpS01yNnhWZjRBZEpuSG5hMVppWjlkM2E2amxlcmhHV1hIZmhETldRLWdVNUYzcUpkLWFvbkV0RTdvQ2lyeXhYQmhmWE9qcWNPeGpBS3BEOWlCNHhvLVBWQXN0LTNIN3F2ZFQ1b2xUVnRfRjg?oc=5",
+        "published": "2026-12-20T22:10+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB PORTFÖY YÖNETİMİ: Kar payı ödemeleri",
+        "source": "KAP",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1713978",
+        "published": "2026-12-20T22:10+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Yatırım’ın geride kalan haftada en çok işlem yaptığı hisseler",
+        "source": "borsagundem.com.tr",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1FYSkpBRC10UEJnUmNGSnc1eThZWXlhY1V6SlRKX2VFS01PeTBoYWhlU0hpaTRSR2M4SVpuQ1M0MjN5elQxbXVBdkJhcV80M1ZlVEdySXpUMTN0Tm1feDJpa1hSMkNQbmlVRTZmVVhvS2REOXh4aXRaS0U0SW96WXZ2d2lmVXlxaThBUDBlcXpSSzhONnNScktTaw?oc=5",
+        "published": "2026-12-20T13:30+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Yatırım'dan En Çok Satılan Hisseler | BIMAS, TUPRS, THYAO",
+        "source": "Finans Hattı",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Qd0gyN2M4b1R5WUxxb1U0VzlocWdYdnNkamxPeWs0RDdrMmdlVEV4SFd3VzRMTmxlWHl1WHdVVGpxSlNFUVVXdGR1VERLSGRDeUdPZGpqcDZwTWkwYUMyZEFmOVc3bDg4OTVnWXd0TFZGal9aN1N3SEM2SEZnd28?oc=5",
+        "published": "2026-12-19T17:38+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Türkiye İki Farklı Pozisyon İçin Yeni Personel Alım İlanları Yayımladı",
+        "source": "Bankacıyım",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOEQ4eFNKYUhwNk9tRHhSRzVoSDZOSDZUMnktVGh0Qm1HRkxOMUNlSmVjUG43M0JVR3F1T3JxdkRTLU5XcFRkLXRYSXVMbGtnb0tXY0hLaDltVzhGajdXOF9YY1RVOGdMXzBmaDVQeDM3aC1kSHctZmFoNm9nbFg4STFqOXNqTXdVeldkSVAwSTQ1TmxpYlIxRnQ0ZVhRbldSenR2MDJnTHRVSFZOMFQway0tMGhEWXhaaVE?oc=5",
+        "published": "2026-12-19T15:02+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB'den milyarlık işlem: KTLEV'den yüklü alım yaptı",
+        "source": "Hisse.net",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaTRramdsYUotS21VWVhQWWZINjhXSmM4MDlXX0lrdk0zZkgzWUhuQVVKTGY5Mlpoc3RmYU5RVjV3bXEtMlYwdVdrSzhZMkpEb3FYajhXLWhoMG8tQURxb3VFTjBCT1NUUmhEQXIyZ0xnQ3FJNjJodTJ3emE5enFYbVhJLXZ2R0VUMkhwN21n0gGTAUFVX3lxTE12ekF2NlM3OF9kWDdKcHhsMUpvMno5M2k3SnRDZ05KazVZTU5IbkJrdDhhNFNFbTRYTHBKR2FuRy1rQzJtWVNreUhDTHJIQlFIcUhnQy0wazVucVJUSThVTHlSVWEweTVKVlc4VzZNNkZ3X1h6dTJQSTloaFBlclRqbkRoSHpVX1Fsc1lUUEFqYUpkbw?oc=5",
+        "published": "2026-12-19T13:21+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Yatırım'dan 3 Milyar TL Satış: BIMAS, SAHOL, ASELS Detayları",
+        "source": "Finans Hattı",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGgzbEJyN0dKZ3JEWm9NNGkzZVVIc1k4MFlORUNtZmpKNUVBUWUtd09uYkM0SC1yRnUtcWFmNHJwZS1fUUdLTmdUTGlNcDB5SDFqdnhOSHlRbk4zd2J4MHFpVlRYUUtUdnhlOUFmMnlKdXRpLUpqbUZsMjRURFBycy1lVlp6TS1obkFmd0ZhWmlES0RUS3h0Zk9HT19XSlBMaGlPWmNR?oc=5",
+        "published": "2026-12-18T22:08+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "3,03 milyarlık satış yapılan QNB Yatırım üzerinden en fazla satılan hisseler",
+        "source": "Rota Borsa",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQem5acV91cTZxT1ZmSmlYYjRxTnNRQXUzWHJZc0xPUXBKSDdDZm0zREwyVkRIdXlHdWEyTGVHLW1ILU9kSnNCVC1mUXdNN3R4YXdqeVpFSU5OTnpZdEEyOGV6NXRteG8zMTRQSnFtZmg4T28wNVVoNUd6NEVrdFAyZm8tMURCTUwxWG5LTzA4NXpZRnNERHdveTdJd0llNGs?oc=5",
+        "published": "2026-12-18T22:05+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Yatırım'ın en çok alım satım yaptığı hisseler",
+        "source": "borsagundem.com.tr",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUUpEX193ZnNvMVg1TU9WTllhMFRuUUJmck5yMnhUZjZYd3lGWVNzVl9Lb3hNZ1FpZG5aNnliQ0JLRVZwQ0VSdU1yWkRvcU9BV2JQVkRxMFdpWXNTY2hDWGRjc3JaSTJjZXVoQkZ0ckVxdWI4U1dJUE1XajQtTHZHLThrM3BOY3RxTkE?oc=5",
+        "published": "2026-12-18T19:21+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Finansal Kiralama AS (QNBFK) Forumu",
+        "source": "Investing.com Türkiye",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJY29NTXk3djE4ZWRyWkF0N3dCNTgtVm56UURIazU5bm85TEZEQUNEV1JTT2xwVmJINmxwWWRYNm5VT184SS1ETC16bHcyZlUzOENYbGFZWC1qMlJFLWtCZS1UY3FhM3dPOG1TQjh3?oc=5",
+        "published": "2026-12-18T18:09+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "Qnb Bank AS (QNBTR) Forumu",
+        "source": "Investing.com Türkiye",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iek45VlVldThXRUVyOUl2TWJ1QlRmaVEweG80SndGMUVyMVJwY29DS2hfMjRoa3ljQUxCbGpjMGVsNUROSHJhcjhHampxM0NLZDgwWVN6OXRZdXMtN2N6WFJvaElBUQ?oc=5",
+        "published": "2026-12-18T18:09+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sigorta’dan Yeni Ürün: Önleyici Sağlık Odaklı Tehlikeli Hastalık Sigortası",
+        "source": "Fuar Dergisi",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGFrTzdTb1p3a0FUR3lSbGFyUWZ0bWlfMGpObUd4RXVBbWRJQUlxZHZTQ083MXFrWFV3MDI5dnNIWEdoSzZoZ25BZ1B2MlVIVXdRZ0N6REZyblIzalJXSTNUV0QxcGZXa0ZJRUpZS0c0b3FESk1xOGd0aTlwTXBjdGp4WVdrUC14RHhRRXcyaEZYcEREZ00zZEdiOXhzTloyS2pmdGRTMmtlaTQ?oc=5",
+        "published": "2026-12-18T13:22+03:00",
+        "also": 0,
+        "category": null
+      }
+    ],
+    "total": 15
+  },
+  "sources": [
+    "Bloomberg HT, Dünya, Investing.com",
+    "Bloomberg HT, Foreks",
+    "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+    "Dünya",
+    "Dünya, Foreks",
+    "Foreks, Bloomberg HT, Dünya, Investing.com",
+    "Foreks, Bloomberg HT, Investing.com",
+    "Foreks, Gazete Oksijen",
+    "Piyasa verisi"
+  ],
+  "unverified_figures": []
+}
