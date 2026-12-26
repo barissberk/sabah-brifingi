@@ -19,6 +19,7 @@ import argparse
 import json
 import logging
 import re
+import time as _time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional
@@ -84,13 +85,24 @@ def _cache_dir(settings: Settings) -> Path:
     return path
 
 
+RETRY_DELAYS = (5, 20, 60)   # KAP bağlantıyı zaman zaman yanıt vermeden kapatıyor; geçici hatalarda beklenir
+
+
 def fetch_raw(session: Optional[requests.Session] = None) -> List[dict]:
-    """KAP'tan günün bildirim listesini alır (tek istek)."""
+    """KAP'tan günün bildirim listesini alır; geçici bağlantı hatalarında yeniden dener."""
     http = session or requests
-    resp = http.get(KAP_LIST_URL, timeout=HTTP_TIMEOUT,
-                    headers={"User-Agent": "Mozilla/5.0 MorningBriefing/1.0", "Accept": "application/json"})
-    resp.raise_for_status()
-    data = resp.json()
+    for attempt, delay in enumerate((*RETRY_DELAYS, None), 1):
+        try:
+            resp = http.get(KAP_LIST_URL, timeout=HTTP_TIMEOUT,
+                            headers={"User-Agent": "Mozilla/5.0 MorningBriefing/1.0", "Accept": "application/json"})
+            resp.raise_for_status()
+            data = resp.json()
+            break
+        except requests.RequestException as exc:
+            if delay is None:
+                raise
+            log.warning("KAP denemesi %d başarısız (%s); %d sn sonra yeniden denenecek", attempt, exc, delay)
+            _time.sleep(delay)
     if not isinstance(data, list):
         raise ValueError(f"Beklenmeyen KAP yanıt biçimi: {type(data).__name__}")
     return data

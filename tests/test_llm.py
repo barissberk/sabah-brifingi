@@ -116,3 +116,10 @@ def test_verify_content_flags_invented_figures_and_links():
 
 def test_unverified_not_in_llm_schema():
     assert "_unverified" not in llm.gemini_schema(CuratedContent)["properties"]
+
+
+def test_schema_keeps_fields_named_like_annotations():
+    from agents.weekly import WeeklyContent
+
+    item = llm.gemini_schema(WeeklyContent)["properties"]["developments"]["items"]
+    assert "title" in item["properties"] and "title" in item["required"]

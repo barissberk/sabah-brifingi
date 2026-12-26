@@ -38,6 +38,23 @@ Depo herkese açıktır (ücretsiz Pages için); `.env` ve `output/` yüklenmez.
 yayımlanır ve 14 gün sonra silinir; ancak depo açık olduğundan `gh-pages` dalında görünürler (içerik kamuya açık
 haber özetidir). Basın taraması Google Haberler'e erişemezse Bing Haberler'e geçer. Bulut kurulduysa Mac'teki zamanlayıcıyı kaldırın (`make schedule-uninstall`).
 
+## Haftalık bülten (pazar 18:00)
+
+[agents/weekly.py](agents/weekly.py) · `templates/weekly.html`. Haftanın karnesi, hikâyesi, 5 gelişme, bankalar, önümüzdeki
+haftanın takvimi, izlenecek konular (iki yönlü senaryo), beklentiler ve 2-3 dakikalık ses.
+
+- **Beklenti Karnesi:** her sayıdaki beklentiler arşivlenir, ertesi pazar gerçekleşenle karşılaştırılır. Beklenti metnini kod
+  arşivden alır (yapay zekâ değiştiremez); kanıt yoksa "belirsiz" sayılır ve puana girmez.
+- **Takvim** ([agents/calendar_source.py](agents/calendar_source.py)): TÜİK'in resmî takvimi, `data/ppk_takvimi.json` (TCMB; **her yıl
+  aralıkta güncelleyin**), resmî tatiller, Forex Factory (küresel). Okunamayan kaynak bültende belirtilir.
+- **Arşiv:** gönderilen sayılar gh-pages dalında `arsiv/gunluk` ve `arsiv/haftalik` altında kalıcıdır (herkese açık).
+- **Elle:** iş akışında `haftalik-deneme` (e-posta ve arşiv yok) veya `haftalik`. Yerelde: `python -m agents.weekly --prepare`.
+
+## Arıza bildirimi
+
+Bir iş başarısız olursa ya da 18:30'da o iş gününün gönderim kaydı yoksa yalnızca bülten sahibine e-posta gider
+([scripts/notify.py](scripts/notify.py)); abonelere gitmez. KAP bağlantısı koparsa 3 kez yeniden denenir.
+
 ## Kişisel kurulum (Mac + Gmail)
 
 1. Google hesabında 2 adımlı doğrulamayı açın, [uygulama şifresi](https://myaccount.google.com/apppasswords) oluşturun.

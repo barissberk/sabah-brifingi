@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="supported-color-schemes" content="dark">
+<title>Haftalık Finans Bülteni</title>
+<style>
+  body { margin:0 !important; padding:0 !important; width:100% !important; }
+  a { text-decoration:none; }
+  @media only screen and (max-width: 620px) {
+    .container { width:100% !important; }
+    .px { padding-left:16px !important; padding-right:16px !important; }
+    .tile { display:inline-block !important; width:48% !important; box-sizing:border-box; margin-bottom:8px !important; }
+    .tile-gap { display:none !important; }
+    .half { display:block !important; width:100% !important; box-sizing:border-box; }
+  }
+</style>
+</head>
+{% set font = "font-family:Arial, Helvetica, sans-serif;" %}
+{% macro label(text, color) %}<div style="{{ font }} font-size:11px; letter-spacing:2px; color:{{ color or c.muted }}; font-weight:bold; padding:4px 0 10px 2px;">{{ text }}</div>{% endmacro %}
+{% macro card() %}<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ c.card }}" style="background-color:{{ c.card }}; border:1px solid {{ c.border }}; border-radius:8px; {{ font }}">{{ caller() }}</table>{% endmacro %}
+{% macro line(loop) %}{% if not loop.last %}border-bottom:1px solid {{ c.border }};{% endif %}{% endmacro %}
+<body style="margin:0; padding:0; background-color:{{ c.bg }};" bgcolor="{{ c.bg }}">
+<div style="display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; color:{{ c.bg }};">{{ w.summary[0] if w.summary else "Haftanın özeti" }}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="{{ c.bg }}"><tr><td align="center" style="padding:24px 8px;">
+<!--[if mso]><table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+<table role="presentation" class="container" width="640" cellpadding="0" cellspacing="0" border="0" style="width:640px; max-width:640px;">
+
+  <tr><td class="px" style="padding:8px 24px 20px 24px; {{ font }}">
+    <div style="font-size:11px; letter-spacing:2px; color:#F59E0B; font-weight:bold;">HAFTALIK FİNANS BÜLTENİ</div>
+    <div style="font-size:26px; line-height:32px; color:{{ c.text }}; font-weight:bold; padding-top:10px;">Haftanın hikâyesi, haftaya bakış</div>
+    <div style="font-size:13px; color:{{ c.muted }}; padding-top:6px;">{{ week }}{% if w.days_covered | length < 5 %} · {{ w.days_covered | length }} günlük bültene dayanır{% endif %}</div>
+  </td></tr>
+
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {{ label("HAFTANIN KARNESİ") }}
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+    {% for m in w.markets %}
+      <td class="tile" width="{{ (100 / (w.markets | length)) | int }}%" valign="top" bgcolor="{{ c.card }}" style="background-color:{{ c.card }}; border:1px solid {{ c.border }}; border-radius:8px; padding:12px 10px; {{ font }}">
+        <div style="font-size:11px; color:{{ c.muted }};">{{ m.label }}</div>
+        <div style="font-size:20px; line-height:26px; font-weight:bold; color:{{ m.change_pct | chg_color }}; padding-top:4px; white-space:nowrap;">{{ m.change_pct | chg or "—" }}</div>
+        <div style="font-size:12px; color:{{ c.muted }};">{% if m.unit == "$" and m.value is not none %}${% endif %}{{ m.value | num(m.decimals) }}</div>
+      </td>
+      {% if not loop.last %}<td class="tile-gap" width="6" style="font-size:0;">&nbsp;</td>{% endif %}
+    {% endfor %}
+    </tr></table>
+  </td></tr>
+
+  {% if media_box %}
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {% call card() %}<tr>
+      <td style="padding:16px 18px;"><div style="font-size:14px; color:{{ c.text }}; font-weight:bold;">Sesli haftalık brifing</div>
+        <div style="font-size:12px; color:{{ c.muted }}; padding-top:4px;">{{ media_box.speed }} hız{% if media_box.duration %} · {{ media_box.duration }}{% endif %}</div></td>
+      <td align="right" style="padding:16px 18px;">{% if media_box.audio_url %}<a href="{{ media_box.audio_url }}" target="_blank" style="display:inline-block; background-color:{{ c.accent }}; color:#ffffff; font-size:13px; font-weight:bold; padding:9px 18px; border-radius:6px; white-space:nowrap;">&#9654;&nbsp; Dinle</a>{% else %}<span style="font-size:12px; color:{{ c.muted }};">Ses dosyası ekte</span>{% endif %}</td>
+    </tr>{% endcall %}
+  </td></tr>
+  {% endif %}
+
+  {% if w.summary %}
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {% call card() %}<tr><td style="padding:18px 20px;">
+      {{ label("HAFTANIN HİKÂYESİ", c.accent) }}
+      {% for s in w.summary %}<div style="font-size:15px; line-height:23px; color:{{ c.text }}; padding-bottom:8px;">{{ s }}</div>{% endfor %}
+    </td></tr>{% endcall %}
+  </td></tr>
+  {% endif %}
+
+  {% if w.scorecard %}
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {{ label("BEKLENTİ KARNESİ" ~ (" · " ~ score if score else "")) }}
+    {% call card() %}
+      <tr><td colspan="2" style="padding:12px 16px 4px 16px; font-size:12px; line-height:18px; color:{{ c.muted }};">Geçen pazar ne demiştik, ne oldu? Kısmen tutan yarım puan sayılır; belirsiz olanlar puana girmez.</td></tr>
+      {% for s in w.scorecard %}{% set mark = outcome[s.outcome] %}
+      <tr>
+        <td width="34" valign="top" align="center" style="padding:12px 0 12px 12px; font-size:18px; font-weight:bold; color:{{ mark[1] }}; {{ line(loop) }}">{{ mark[0] }}</td>
+        <td style="padding:12px 16px 12px 8px; {{ line(loop) }}">
+          <div style="font-size:14px; line-height:20px; color:{{ c.text }};">{{ s.expectation }}</div>
+          <div style="font-size:12px; line-height:18px; color:{{ c.muted }}; padding-top:3px;"><span style="color:{{ mark[1] }}; font-weight:bold;">{{ s.outcome[0] | upper }}{{ s.outcome[1:] }}.</span> {{ s.evidence }}</div>
+        </td>
+      </tr>{% endfor %}
+    {% endcall %}
+  </td></tr>
+  {% endif %}
+
+  {% if w.developments %}
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {{ label("HAFTAYA DAMGA VURANLAR") }}
+    {% call card() %}{% for d in w.developments %}
+      <tr>
+        <td width="34" valign="top" align="center" style="padding:14px 0 14px 12px; font-size:16px; font-weight:bold; color:#F59E0B; {{ line(loop) }}">{{ loop.index }}</td>
+        <td style="padding:14px 16px 14px 8px; {{ line(loop) }}">
+          <div style="font-size:15px; line-height:21px; font-weight:bold; color:{{ c.text }};">{% if d.url %}<a href="{{ d.url }}" target="_blank" style="color:{{ c.text }};">{{ d.title }}</a>{% else %}{{ d.title }}{% endif %}</div>
+          <div style="font-size:13px; line-height:20px; color:{{ c.muted }}; padding-top:4px;">{{ d.what }}</div>
+          {% if d.why %}<div style="font-size:13px; line-height:20px; color:{{ c.text }}; padding-top:4px;">{{ d.why }}</div>{% endif %}
+          <div style="font-size:11px; color:{{ c.accent }}; padding-top:6px;">{{ d.source }}</div>
+        </td>
+      </tr>{% endfor %}{% endcall %}
+  </td></tr>
+  {% endif %}
+
+  {% if w.banks %}
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {{ label("BANKALARDA HAFTA") }}
+    {% call card() %}{% for b in w.banks %}
+      <tr><td valign="top" width="96" style="padding:12px 8px 12px 16px; font-size:13px; font-weight:bold; color:{{ c.text }}; {{ line(loop) }}">{{ b.bank }}</td>
+      <td style="padding:12px 16px 12px 8px; font-size:13px; line-height:20px; color:{{ c.muted }}; {{ line(loop) }}">{{ b.summary }}</td></tr>{% endfor %}{% endcall %}
+  </td></tr>
+  {% endif %}
+
+  <tr><td class="px" style="padding:12px 24px 14px 24px; {{ font }}">
+    <div style="border-top:2px solid #F59E0B; padding-top:16px; font-size:22px; line-height:28px; font-weight:bold; color:{{ c.text }};">Önümüzdeki hafta</div>
+    <div style="font-size:13px; color:{{ c.muted }}; padding-top:4px;">{{ next_week }}</div>
+  </td></tr>
+
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {{ label("TAKVİM (TÜRKİYE SAATİ)") }}
+    {% call card() %}
+      {% for day, rows in w.calendar | groupby("date") %}
+      <tr><td colspan="3" style="padding:12px 16px 4px 16px; font-size:12px; font-weight:bold; color:#F59E0B;">{{ day | day_label }}</td></tr>
+      {% for e in rows %}
+      <tr>
+        <td width="48" valign="top" style="padding:5px 0 5px 16px; font-size:13px; color:{{ c.text }};">{{ e.time or "—" }}</td>
+        <td style="padding:5px 8px; font-size:13px; line-height:19px; color:{{ c.text }};">{% if e.importance == "high" %}<b>{{ e.event }}</b>{% else %}{{ e.event }}{% endif %}
+          {% if e.forecast or e.previous %}<div style="font-size:11px; color:{{ c.muted }};">{% if e.forecast %}Beklenti {{ e.forecast }}{% endif %}{% if e.forecast and e.previous %} · {% endif %}{% if e.previous %}Önceki {{ e.previous }}{% endif %}</div>{% endif %}</td>
+        <td width="70" valign="top" align="right" style="padding:5px 16px 5px 0; font-size:12px; color:{{ c.muted }};">{{ e.country }}</td>
+      </tr>{% endfor %}
+      {% else %}
+      <tr><td style="padding:14px 16px; font-size:13px; color:{{ c.muted }};">Takvimde önemli veri bulunamadı.</td></tr>
+      {% endfor %}
+      <tr><td colspan="3" style="padding:8px 16px 12px 16px; font-size:11px; line-height:16px; color:{{ c.muted }};">Kalın yazılanlar yüksek önemli.{% for n in w.calendar_notes %} {{ n }}{% endfor %}</td></tr>
+    {% endcall %}
+  </td></tr>
+
+  {% if w.outlook %}
+  <tr><td class="px" style="padding:0 24px 12px 24px;">
+    {{ label("İZLENECEK " ~ (w.outlook | length) ~ " KONU") }}
+    {% for o in w.outlook %}
+    {% call card() %}<tr><td style="padding:14px 18px;">
+      <div style="font-size:15px; line-height:21px; font-weight:bold; color:{{ c.text }};">{{ o.topic }}</div>
+      <div style="font-size:13px; line-height:20px; color:{{ c.muted }}; padding:4px 0 10px 0;">{{ o.why }}</div>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+        <td class="half" width="50%" valign="top" style="padding:0 10px 6px 0; font-size:12px; line-height:18px; color:{{ c.text }};"><span style="color:{{ c.up }}; font-weight:bold;">▲ Destekler:</span> {{ o.up }}</td>
+        <td class="half" width="50%" valign="top" style="padding:0 0 6px 0; font-size:12px; line-height:18px; color:{{ c.text }};"><span style="color:{{ c.down }}; font-weight:bold;">▼ Baskılar:</span> {{ o.down }}</td>
+      </tr></table>
+    </td></tr>{% endcall %}
+    <div style="height:8px; line-height:8px; font-size:8px;">&nbsp;</div>
+    {% endfor %}
+  </td></tr>
+  {% endif %}
+
+  {% if w.expectations %}
+  <tr><td class="px" style="padding:0 24px 20px 24px;">
+    {{ label("BU HAFTANIN BEKLENTİLERİ") }}
+    {% call card() %}
+      {% for e in w.expectations %}
+      <tr><td width="34" valign="top" align="center" style="padding:11px 0 11px 12px; font-size:13px; font-weight:bold; color:{{ c.accent }}; border-bottom:1px solid {{ c.border }};">{{ loop.index }}</td>
+      <td style="padding:11px 16px 11px 8px; font-size:14px; line-height:20px; color:{{ c.text }}; border-bottom:1px solid {{ c.border }};">{{ e }}</td></tr>{% endfor %}
+      <tr><td colspan="2" style="padding:10px 16px 12px 16px; font-size:12px; color:{{ c.muted }};">Bunları gelecek pazar birlikte kontrol edeceğiz.</td></tr>
+    {% endcall %}
+  </td></tr>
+  {% endif %}
+
+  <tr><td class="px" style="padding:8px 24px 24px 24px; {{ font }} font-size:11px; line-height:17px; color:{{ c.muted }};">
+    <div style="border-top:1px solid {{ c.border }}; padding-top:14px;">
+      {% if w.ai %}Özet, senaryo ve beklentiler yapay zekâ tarafından günlük bültenlerden üretilmiştir.{% else %}Yapay zekâya bu hafta ulaşılamadı; bülten günlük sayılardan derlendi, beklenti bölümü yok.{% endif %}
+      Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir. Takvim: TÜİK, TCMB, Forex Factory.
+    </div>
+  </td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table>
+</body>
+</html>

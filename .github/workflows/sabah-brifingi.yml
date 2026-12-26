@@ -2,11 +2,15 @@
 #
 #  Tetikleme (birincil): cron-job.org dakikası dakikasına "workflow_dispatch" gönderir
 #     Hafta içi 07:15 TSİ  → mode=sabah-zamanlamasi (hazırla → sesi yayımla → 08:15'te gönder)
-#     Her gün 18:30, 23:50 → mode=kap-kopyasi
+#     Her gün 18:30, 23:50 → mode=kap-kopyasi (18:30'da ayrıca o günün bülteni gitti mi diye bakılır)
+#     Pazar 17:30          → mode=haftalik (hazırla → 18:00'de gönder)
 #  Tetikleme (yedek): aşağıdaki GitHub zamanlayıcısı. GitHub yoğunlukta işleri saatlerce geciktirebildiği için
 #     yalnızca yedektir; o gün bülten zaten gönderildiyse (gh-pages'teki durum/<tarih>.gonderildi) hiçbir şey yapmaz.
 #  Elle ("Run workflow"): hemen-gonder = beklemeden çalıştırıp gönder (test için)
 #                         deneme       = beklemeden çalıştır; e-posta GÖNDERME, ses yayımlama (kayıtları kontrol için)
+#                         haftalik-deneme = haftalık bülteni hazırla; e-posta GÖNDERME, arşivleme
+#  Arıza: herhangi bir adım başarısız olursa yalnızca bülten sahibine e-posta gider (scripts/notify.py)
+#  Arşiv: gönderilen günlük ve haftalık bültenler gh-pages dalında arsiv/ altında kalıcı saklanır
 #
 # Gerekli Secrets: GEMINI_API_KEY, SMTP_USER (Gmail adresi), SMTP_PASSWORD (Google uygulama şifresi)
 # İsteğe bağlı Secret: SUBSCRIBERS (virgülle; boşsa SMTP_USER'a gönderilir)
@@ -18,12 +22,13 @@ on:
     - cron: "15 4 * * 1-5"   # 07:15 TSİ — sabah bülteni (yedek)
     - cron: "30 15 * * *"    # 18:30 TSİ — KAP akşam kopyası (yedek)
     - cron: "50 20 * * *"    # 23:50 TSİ — KAP gece kopyası (yedek)
+    - cron: "30 14 * * 0"    # Pazar 17:30 TSİ — haftalık bülten (yedek)
   workflow_dispatch:
     inputs:
       mode:
         description: "Ne çalışsın?"
         type: choice
-        options: [hemen-gonder, deneme, sabah-zamanlamasi, kap-kopyasi]
+        options: [hemen-gonder, deneme, sabah-zamanlamasi, kap-kopyasi, haftalik, haftalik-deneme]
         default: hemen-gonder
 
 permissions:
@@ -34,6 +39,7 @@ permissions:
 concurrency:
   group: >-
     brifing-${{ (github.event.schedule == '15 4 * * 1-5' || inputs.mode == 'sabah-zamanlamasi') && 'sabah'
+    || (github.event.schedule == '30 14 * * 0' || inputs.mode == 'haftalik') && 'haftalik'
     || github.event.schedule || inputs.mode }}
   cancel-in-progress: false
 
@@ -57,8 +63,14 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then m="${{ inputs.mode }}"
           elif [ "${{ github.event.schedule }}" = "15 4 * * 1-5" ]; then m="sabah-zamanlamasi"
+          elif [ "${{ github.event.schedule }}" = "30 14 * * 0" ]; then m="haftalik"
           else m="kap-kopyasi"; fi
           echo "mode=$m" >> "$GITHUB_OUTPUT"
+          case "$m" in haftalik*) k=haftalik;; kap-kopyasi) k=kap;; *) k=gunluk;; esac
+          echo "kind=$k" >> "$GITHUB_OUTPUT"
+          # Haftalık sayının günü: iş gecikip pazartesi/salıya sarkarsa yine o pazar (agents/weekly.issue_date ile aynı)
+          u=$(date +%u); if [ "$k" = haftalik ] && [ "$u" -le 2 ]; then d=$(date -d "-$u days" +%F); else d=$(date +%F); fi
+          echo "day=$d" >> "$GITHUB_OUTPUT"
           echo "Çalışma türü: $m (tetikleyen: ${{ github.event_name }})"
 
       - uses: actions/checkout@v4
@@ -77,6 +89,7 @@ jobs:
           fi
           owner="$(echo '${{ github.repository_owner }}' | tr '[:upper:]' '[:lower:]')"
           echo "MEDIA_PUBLISH_DIR=$PWD/site" >> "$GITHUB_ENV"
+          echo "ARCHIVE_DIR=$PWD/site/arsiv" >> "$GITHUB_ENV"
           echo "MEDIA_PUBLIC_BASE_URL=https://${owner}.github.io/${{ github.event.repository.name }}" >> "$GITHUB_ENV"
 
       - name: Bugün gönderildi mi?
@@ -85,6 +98,9 @@ jobs:
           marker="site/durum/$(date +%F).gonderildi"
           if [ "${{ steps.mode.outputs.mode }}" = "sabah-zamanlamasi" ] && [ -f "$marker" ]; then
             echo "Bugünün bülteni zaten gönderilmiş ($(cat "$marker")) — bu çalışma atlanıyor."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          elif [ "${{ steps.mode.outputs.mode }}" = "haftalik" ] && [ -f "site/durum/${{ steps.mode.outputs.day }}.haftalik" ]; then
+            echo "Bu haftanın bülteni zaten gönderilmiş — bu çalışma atlanıyor."
             echo "go=false" >> "$GITHUB_OUTPUT"
           else
             echo "go=true" >> "$GITHUB_OUTPUT"
@@ -115,11 +131,11 @@ jobs:
 
       # ---------------- Bülten ----------------
       - name: Yazı tipleri (video görseli)
-        if: steps.mode.outputs.mode != 'kap-kopyasi' && steps.gate.outputs.go == 'true'
+        if: steps.mode.outputs.kind == 'gunluk' && steps.gate.outputs.go == 'true'
         run: sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
 
       - name: Hazırla (bülten, ses, video)
-        if: steps.mode.outputs.mode != 'kap-kopyasi' && steps.gate.outputs.go == 'true'
+        if: steps.mode.outputs.kind == 'gunluk' && steps.gate.outputs.go == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: >-
@@ -127,9 +143,16 @@ jobs:
           ${{ (steps.mode.outputs.mode == 'hemen-gonder' || steps.mode.outputs.mode == 'deneme') && '--no-wait' || '' }}
           ${{ steps.mode.outputs.mode == 'sabah-zamanlamasi' && '--if-business-day' || '' }}
 
+      # ---------------- Haftalık bülten ----------------
+      - name: Haftalık bülteni hazırla
+        if: steps.mode.outputs.kind == 'haftalik' && steps.gate.outputs.go == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m agents.weekly --prepare --date ${{ steps.mode.outputs.day }}
+
       - name: Sesi yayımla (GitHub Pages)
         if: >-
-          steps.mode.outputs.mode != 'kap-kopyasi' && steps.mode.outputs.mode != 'deneme'
+          steps.mode.outputs.kind != 'kap' && !endsWith(steps.mode.outputs.mode, 'deneme')
           && steps.gate.outputs.go == 'true'
         run: |
           cd site
@@ -140,7 +163,7 @@ jobs:
           git push -q origin gh-pages
 
       - name: Gönder (08:15)
-        if: steps.mode.outputs.mode != 'kap-kopyasi' && steps.gate.outputs.go == 'true'
+        if: steps.mode.outputs.kind == 'gunluk' && steps.gate.outputs.go == 'true'
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
@@ -160,7 +183,8 @@ jobs:
           if ! python -c "import json,sys; r=json.load(open('$report')); sys.exit(0 if r.get('dispatch',{}).get('sent') else 1)" 2>/dev/null; then
             echo "Gönderim yapılmadı (ör. resmi tatil) — işaret yazılmadı."; exit 0
           fi
-          mkdir -p site/durum
+          mkdir -p site/durum site/arsiv/gunluk
+          cp "output/$(date +%F)/briefing.json" "site/arsiv/gunluk/$(date +%F).json"
           echo "$(date '+%F %H:%M') · ${{ github.event_name }} · run ${{ github.run_id }}" > "site/durum/$(date +%F).gonderildi"
           find site/durum -name '*.gonderildi' -mtime +30 -delete
           cd site
@@ -168,6 +192,43 @@ jobs:
           git commit -q -m "Gönderildi: $(date +%F)"
           git pull -q --rebase origin gh-pages || true
           git push -q origin gh-pages
+
+      - name: Haftalık bülteni gönder (18:00)
+        if: steps.mode.outputs.kind == 'haftalik' && steps.gate.outputs.go == 'true'
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_FROM: Haftalık Bülten <${{ secrets.SMTP_USER }}>
+          SUBSCRIBERS: ${{ secrets.SUBSCRIBERS || secrets.SMTP_USER }}
+        run: >-
+          python -m agents.weekly --dispatch --date ${{ steps.mode.outputs.day }}
+          ${{ steps.mode.outputs.mode == 'haftalik-deneme' && '--no-wait --dry-run' || '' }}
+
+      - name: Haftalık arşiv ve gönderim işareti
+        if: success() && steps.mode.outputs.mode == 'haftalik' && steps.gate.outputs.go == 'true'
+        run: |
+          d="${{ steps.mode.outputs.day }}"
+          mkdir -p site/durum site/arsiv/haftalik
+          cp "output/$d/weekly.json" "site/arsiv/haftalik/$d.json"
+          echo "$(date '+%F %H:%M') · ${{ github.event_name }} · run ${{ github.run_id }}" > "site/durum/$d.haftalik"
+          cd site
+          git add -A
+          git commit -q -m "Haftalık bülten gönderildi: $d"
+          git pull -q --rebase origin gh-pages || true
+          git push -q origin gh-pages
+
+      # ---------------- Bekçi: 18:30 KAP işinde günün bülteni gitti mi? ----------------
+      - name: Bugünün bülteni gitti mi?
+        if: steps.mode.outputs.mode == 'kap-kopyasi'
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: |
+          h=$(date +%-H); if [ "$h" -lt 12 ] || [ "$h" -ge 21 ]; then echo "Bu saatte kontrol yok"; exit 0; fi
+          python -c "import sys; from datetime import date; from main import is_business_day; sys.exit(0 if is_business_day(date.today()) else 1)" || { echo "İş günü değil"; exit 0; }
+          git fetch -q --depth=1 origin gh-pages
+          if git cat-file -e "FETCH_HEAD:durum/$(date +%F).gonderildi" 2>/dev/null; then echo "Bugünün bülteni gönderilmiş ✓"; exit 0; fi
+          python3 scripts/notify.py "Bugünün sabah bülteni gönderilmedi" "$(date +%F) için gönderim kaydı bulunamadı. cron-job.org görevini ve GitHub Actions sayfasını kontrol edin: ${{ github.server_url }}/${{ github.repository }}/actions"
 
       # ---------------- Ortak ----------------
       - name: KAP önbelleğini kaydet
@@ -178,7 +239,7 @@ jobs:
           key: kap-${{ github.run_id }}
 
       - name: Çıktıları sakla (7 gün)
-        if: always() && steps.mode.outputs.mode != 'kap-kopyasi' && steps.gate.outputs.go == 'true'
+        if: always() && steps.mode.outputs.kind != 'kap' && steps.gate.outputs.go == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: brifing-${{ github.run_id }}
@@ -187,6 +248,8 @@ jobs:
             output/*/briefing.json
             output/*/run_report.json
             output/*/teleprompter.txt
+            output/*/weekly*
+            output/*/haftalik_metin.txt
           retention-days: 7
           if-no-files-found: ignore
 
@@ -199,3 +262,13 @@ jobs:
             git commit -q --allow-empty -m "Zamanlama canlı tutma"
             git push -q origin HEAD
           fi
+
+      # Deneme modları dışında her arıza bülten sahibine bildirilir (abonelere gitmez)
+      - name: Arıza bildirimi
+        if: failure() && !endsWith(steps.mode.outputs.mode, 'deneme')
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+        run: >-
+          python3 scripts/notify.py "Bülten işi başarısız: ${{ steps.mode.outputs.mode }}"
+          "$(date '+%F %H:%M') çalışması tamamlanamadı. Ayrıntı: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

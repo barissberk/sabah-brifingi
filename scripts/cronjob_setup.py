@@ -1,11 +1,12 @@
 """cron-job.org ile dakikası dakikasına tetikleme kurulumu.
 
-GitHub'ın kendi zamanlayıcısı yoğunlukta işleri saatlerce geciktirebiliyor. Bu betik cron-job.org'da üç görev
+GitHub'ın kendi zamanlayıcısı yoğunlukta işleri saatlerce geciktirebiliyor. Bu betik cron-job.org'da görevleri
 oluşturur; her biri belirtilen saatte GitHub iş akışını "workflow_dispatch" ile başlatır:
 
     Hafta içi 07:15  → mode=sabah-zamanlamasi  (bülten; gönderim 08:15)
     Her gün   18:30  → mode=kap-kopyasi
     Her gün   23:50  → mode=kap-kopyasi
+    Pazar     17:30  → mode=haftalik           (haftalık bülten; gönderim 18:00)
 
 Terminal'de çalıştırın (anahtarlar ekranda görünmez, sohbete yazılmaz):
     .venv/bin/python scripts/cronjob_setup.py
@@ -32,6 +33,7 @@ JOBS = [
     ("Sabah Brifingi · bülten 07:15", "sabah-zamanlamasi", 7, 15, [1, 2, 3, 4, 5]),
     ("Sabah Brifingi · KAP kopyası 18:30", "kap-kopyasi", 18, 30, [-1]),
     ("Sabah Brifingi · KAP kopyası 23:50", "kap-kopyasi", 23, 50, [-1]),
+    ("Haftalık Bülten · pazar 17:30", "haftalik", 17, 30, [0]),
 ]
 
 
@@ -55,13 +57,30 @@ def main() -> int:
     dispatch_url = f"https://api.github.com/repos/{repo}/actions/workflows/{WORKFLOW}/dispatches"
     print(f"Depo: {repo}")
 
-    gh_token = getpass.getpass("GitHub erişim anahtarı (fine-grained, görünmez): ").strip()
     cron_key = getpass.getpass("cron-job.org API anahtarı (görünmez): ").strip()
-    if not gh_token or not cron_key:
-        print("Hata: iki anahtar da gerekli.")
-        return 1
+    cron_headers = {"Authorization": f"Bearer {cron_key}", "Content-Type": "application/json"}
 
-    # 1) GitHub anahtarını gerçek bir tetiklemeyle doğrula (deneme modu: e-posta göndermez)
+    # 1) Mevcut görevler (aynı başlıklı görevler tekrar oluşturulmaz)
+    r = requests.get(f"{API}/jobs", headers=cron_headers, timeout=30)
+    if r.status_code != 200:
+        print(f"✗ cron-job.org API'sine erişilemedi (HTTP {r.status_code}). API anahtarını kontrol edin.")
+        return 3
+    ours = [j for j in r.json().get("jobs", []) if j.get("url") == dispatch_url]
+    existing = {j.get("title") for j in ours}
+    if all(title in existing for title, *_ in JOBS):
+        print("Tüm görevler zaten kurulu.")
+        return 0
+
+    # 2) GitHub anahtarı: kurulu bir görevde varsa yeniden kullanılır, yoksa sorulur
+    gh_token = ""
+    if ours:
+        d = requests.get(f"{API}/jobs/{ours[0]['jobId']}", headers=cron_headers, timeout=30)
+        saved = (d.json().get("jobDetails", {}).get("extendedData") or {}).get("headers") or {} if d.ok else {}
+        gh_token = (saved.get("Authorization") or "").replace("Bearer ", "") if isinstance(saved, dict) else ""
+    if gh_token:
+        print("GitHub anahtarı kurulu görevden alındı; yeniden girmeniz gerekmiyor.")
+    else:
+        gh_token = getpass.getpass("GitHub erişim anahtarı (fine-grained, görünmez): ").strip()
     print("GitHub anahtarı doğrulanıyor (e-posta göndermeyen bir deneme çalışması başlatılacak)…")
     r = requests.post(dispatch_url, headers=github_headers(gh_token),
                       json={"ref": "main", "inputs": {"mode": "deneme"}}, timeout=30)
@@ -70,14 +89,6 @@ def main() -> int:
         print("  Anahtarın bu depoya erişimi ve 'Actions: Read and write' izni olmalı.")
         return 2
     print("✓ GitHub anahtarı çalışıyor")
-
-    # 2) Mevcut görevleri listele (aynı başlıklı görevler tekrar oluşturulmaz)
-    cron_headers = {"Authorization": f"Bearer {cron_key}", "Content-Type": "application/json"}
-    r = requests.get(f"{API}/jobs", headers=cron_headers, timeout=30)
-    if r.status_code != 200:
-        print(f"✗ cron-job.org API'sine erişilemedi (HTTP {r.status_code}). API anahtarını kontrol edin.")
-        return 3
-    existing = {j.get("title") for j in r.json().get("jobs", [])}
 
     # 3) Görevleri oluştur
     for title, mode, hour, minute, wdays in JOBS:

@@ -79,7 +79,8 @@ def gemini_schema(model: Type[BaseModel]) -> Dict[str, Any]:
         for k, v in node.items():
             if k in ("$defs", "default", "title"):
                 continue
-            out[k] = walk(v)
+            # properties altındaki anahtarlar alan adıdır; "title"/"default" adlı alanlar atılmamalı
+            out[k] = {name: walk(sub) for name, sub in v.items()} if k == "properties" else walk(v)
         if out.get("type") == "object" and "properties" in out:
             out["required"] = list(out["properties"].keys())
             out["additionalProperties"] = False

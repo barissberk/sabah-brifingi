@@ -59,6 +59,8 @@ class Settings:
     start_time: time = field(default_factory=lambda: _parse_time(_env("PIPELINE_START_TIME", "07:30")))
     dispatch_time: time = field(default_factory=lambda: _parse_time(_env("DISPATCH_TIME", "08:15")))
     video_deadline: time = field(default_factory=lambda: _parse_time(_env("VIDEO_DEADLINE", "08:10")))
+    weekly_dispatch_time: time = field(default_factory=lambda: _parse_time(_env("WEEKLY_DISPATCH_TIME", "18:00")))
+    archive_dir: str = field(default_factory=lambda: _env("ARCHIVE_DIR") or str(BASE_DIR / "output" / "_arsiv"))
     output_dir: Path = field(default_factory=lambda: BASE_DIR / _env("OUTPUT_DIR", "output"))
     log_level: str = field(default_factory=lambda: _env("LOG_LEVEL", "INFO"))
 
