@@ -33,7 +33,7 @@ TR_TZ = timezone(timedelta(hours=3))
 
 MARKETS = [("BIST 100", "XU100.IS", "", 2), ("USD/TRY", "USDTRY=X", "", 4),
            ("Brent Petrol", "BZ=F", "$", 2), ("Ons Altın", "GC=F", "$", 2)]
-SCRIPT_MIN, SCRIPT_MAX = 250, 310
+SCRIPT_MIN, SCRIPT_MAX = 330, 400
 Outcome = Literal["gerçekleşti", "kısmen", "gerçekleşmedi", "belirsiz"]
 
 
