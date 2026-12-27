@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-27",
+ "week_start": "2026-12-21",
+ "week_end": "2026-12-25",
+ "next_start": "2026-12-28",
+ "next_end": "2027-01-03",
+ "days_covered": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "markets": [
+  {
+   "label": "BIST 100",
+   "value": 11073.5,
+   "change_pct": 0.5767484105358767,
+   "unit": "",
+   "decimals": 2
+  },
+  {
+   "label": "USD/TRY",
+   "value": 51.609798431396484,
+   "change_pct": 0.3955283722093972,
+   "unit": "",
+   "decimals": 4
+  },
+  {
+   "label": "Brent Petrol",
+   "value": 87.94000244140625,
+   "change_pct": -2.3105912899635372,
+   "unit": "$",
+   "decimals": 2
+  },
+  {
+   "label": "Ons Altın",
+   "value": 3651.5,
+   "change_pct": -0.7177982828441509,
+   "unit": "$",
+   "decimals": 2
+  }
+ ],
+ "summary": [
+  "Türkiye'de 2027 yılı net asgari ücreti yüzde 30 artışla 36 bin 521 TL olarak belirlenirken, 2027 bütçesi TBMM'de kabul edildi ve temel vergi oranlarının artırılmayacağı açıklandı.",
+  "BDDK kredi kartı limit azaltımı kuralını kaldırıp bankalara gelir teyidi için ek süre tanırken, BIST 100 haftayı yüzde 0,58 kazançla, dolar/TL 51,61 seviyesinde tamamladı.",
+  "ABD ile Çin Busan mutabakatını altı ay uzatırken, ABD Kongresi Çin'e gelişmiş yapay zeka çipi kısıtlamalarını onayladı ve Başkan Trump tasarıyı imzalayacağını duyurdu.",
+  "Hürmüz Boğazı'nda petrol tankerlerine yönelik mayın ve İHA saldırıları jeopolitik tansiyonu tırmandırırken, Brent petrol haftalık yüzde 2,31, ons altın ise yüzde 0,72 değer kaybetti."
+ ],
+ "developments": [
+  {
+   "title": "2027 Asgari Ücret Kararı Resmi Gazete'de Yayımlandı",
+   "what": "2027 yılı için net asgari ücret yüzde 30 artışla 36 bin 521 TL olarak belirlenerek Resmi Gazete'de yayımlandı. İmalat sektöründe işverenlere uygulanan 5 puanlık SGK prim desteği ise 2027 sonuna kadar uzatıldı.",
+   "why": "Ücret artışının tüketim harcamaları ve artan işveren maliyetleri kanalıyla 2027 enflasyon patikası üzerinde yukarı yönlü risk yaratması bekleniyor.",
+   "source": "Bloomberg HT, Foreks, Dünya",
+   "url": "https://www.bloomberght.com/2027-asgari-ucret-karari-resmi-gazete-de-3798796"
+  },
+  {
+   "title": "Trump Çin'e Yönelik Çip İhracat Kısıtlamasını Onaylayacağını Açıkladı",
+   "what": "ABD Kongresi'nin Çin'in gelişmiş yapay zeka ve yarı iletken ürünlerine erişimini kısıtlayan yasa paketini onaylamasının ardından, Başkan Trump çekincelerine rağmen tasarıyı imzalayacağını bildirdi.",
+   "why": "Karar küresel teknoloji ve yarı iletken değer zincirinde tedarik risklerini tırmandırarak şirket değerlemeleri üzerinde satış baskısı oluşturdu.",
+   "source": "Bloomberg HT, Investing.com",
+   "url": "https://www.bloomberght.com/trump-cin-e-cip-kisitlamasi-getiren-tasariyi-imzalayacak-3798789"
+  },
+  {
+   "title": "Hürmüz Boğazı ve Kuveyt'te Askeri Gerilim Tırmanıyor",
+   "what": "Hürmüz Boğazı'nda ticari petrol tankerlerinin mayınlara çarpması ve İHA saldırılarına hedef olmasının ardından, İran Kuveyt'teki ABD üssünü füzelerle vurduğunu açıkladı.",
+   "why": "Küresel deniz taşımacılığının en kritik darboğazındaki güvenlik riskleri küresel enerji tedarik güvenliğini doğrudan tehdit ediyor.",
+   "source": "Foreks",
+   "url": "https://www.foreks.com/haber/detay/6b29d4d05623134edb2e0206/PICNEWS/tr/hurmuz-bogazi-nda-uc-petrol-tankeri-mayina-carpti-iran-dan-sert-uyari-22-12-26/"
+  },
+  {
+   "title": "BDDK'dan Kredi Kartı Limit Azaltımı Kuralına İptal",
+   "what": "BDDK, kredi kartı kullanılmayan limitlerinin azaltılması zorunluluğunu iptal ederken kart limitlerinin gelir teyit sistemine uyumu için bankalara 1 Temmuz 2027'ye kadar süre verdi.",
+   "why": "Düzenleme bireysel kredi piyasasında ani likidite daralması riskini engelleyerek tüketici harcamaları üzerindeki acil baskıyı sınırlandırdı.",
+   "source": "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+   "url": "https://www.bloomberght.com/bddk-dan-kredi-karti-limitlerine-yeni-duzenleme-3798793"
+  },
+  {
+   "title": "Bakan Şimşek'ten Vergi Oranları, Borsa ve Kur Güvencesi",
+   "what": "Hazine ve Maliye Bakanı Mehmet Şimşek, gelir vergisi, kurumlar vergisi ve KDV oranlarında artış yapılmayacağını, kurda ani sıçrama beklentilerinin yersiz olduğunu belirtti.",
+   "why": "Maliye politikasındaki vergi oranlarının sabit kalacağının teyit edilmesi piyasadaki operasyonel belirsizlikleri azalttı.",
+   "source": "Bloomberg HT, Foreks",
+   "url": "https://www.bloomberght.com/simsek-gelir-vergisi-kurumlar-vergisi-ve-kdv-de-artis-olmayacak-3798794"
+  }
+ ],
+ "banks": [
+  {
+   "bank": "Garanti BBVA",
+   "summary": "GMTN programı kapsamında 20 milyon ve 50 milyon Euro tutarında tahvil ile yurt içinde 11,85 milyar TL finansman bonosu ihraç etti; Garanti BBVA Leasing ise IFC ile 250 milyon euroluk sürdürülebilir finansman paketi imzaladı."
+  },
+  {
+   "bank": "Akbank",
+   "summary": "Yurt dışında ihraç edilmek üzere 200 milyon Euro ve 100 milyon ABD Doları tutarında borçlanma aracı ihracı gerçekleştireceğini duyurdu."
+  },
+  {
+   "bank": "Yapı Kredi",
+   "summary": "Yurt dışı borçlanma aracı ile sürdürülebilir/yeşil borçlanma tavanı için SPK'ya başvurdu, 6 milyar TL tahvil ihracı tamamladı ve bankasürans iş birliğine ilişkin ihale süreci başlattı."
+  },
+  {
+   "bank": "QNB",
+   "summary": "Yurt dışında FMO ile 52 milyon dolarlık doğa tahvili ve 40 milyon dolarlık tahvil ihracı gerçekleştirdi, 6 milyar TL'lik değişken faizli tahvil satışı yaptı ve 2,93 milyar TL tutarındaki tahsili gecikmiş alacak portföyünün satışını tamamladı."
+  }
+ ],
+ "outlook": [
+  {
+   "topic": "Kasım Ayı İstihdam ve Dış Ticaret Verileri",
+   "why": "TÜİK'in açıklayacağı işsizlik ve dış ticaret dengesi rakamları iç talepteki dengelenmenin seyrini ve cari açığın yönünü gösterecek.",
+   "up": "Dış ticaret açığında gerileme görülmesi ve işgücü piyasasında istihdam artışının korunması.",
+   "down": "Enerji maliyeti kaynaklı dış ticaret açığında genişleme ve işsizlik oranlarında belirgin artış gerçekleşmesi."
+  },
+  {
+   "topic": "FOMC Toplantı Tutanakları ve Küresel Faiz Patikası",
+   "why": "Dirençli gelen ABD 3. çeyrek büyümesi (%4,3) ve paralel çekirdek PCE verisi sonrası Fed tutanakları 2027 faiz patikasına yönelik ipuçları sunacak.",
+   "up": "Tutanakların dezenflasyon sürecine güvenle birlikte kademeli faiz indirim döngüsünü destekleyen ifadeler içermesi.",
+   "down": "Güçlü makroekonomik görünüm sebebiyle sıkı para politikasının uzun süre korunması gerektiğini savunan şahin tonun baskın çıkması."
+  },
+  {
+   "topic": "Hürmüz Boğazı ve Basra Körfezi'ndeki Güvenlik Riskleri",
+   "why": "Tanker saldırıları ve mayın patlamaları küresel deniz taşımacılığı navlunlarını ve enerji tedarik zincirini etkilemeyi sürdürüyor.",
+   "up": "Bölgede seyrüsefer emniyetini artıracak diplomatik temasların kurulması ve askeri gerilimin durulması.",
+   "down": "Ticari gemi geçişlerinin fiilen durması veya petrol altyapılarına yönelik yeni askeri misillemelerin gerçekleşmesi."
+  }
+ ],
+ "expectations": [
+  "TÜİK tarafından yayımlanacak Kasım 2026 dış ticaret açığı, geçen yılın aynı ayında kaydedilen seviyenin altında gerçekleşir.",
+  "TÜİK Kasım ayı mevsim etkilerinden arındırılmış işsizlik oranı, ekonomik aktivitedeki ivme kaybı paralelinde önceki aydan yüksek gelir.",
+  "Aralık ayı Ekonomik Güven Endeksi, tüketici ve reel sektördeki temkinli duruş nedeniyle önceki aya kıyasla düşüş kaydeder.",
+  "Pazartesi günü toplanacak Ekonomi Koordinasyon Kurulu toplantısının ardından AB'nin 'Made in Europe' düzenlemesine karşı resmi bir eylem planı açıklanır."
+ ],
+ "scorecard": [],
+ "calendar": [
+  {
+   "date": "2026-12-28",
+   "time": "10:00",
+   "country": "Türkiye",
+   "event": "Ekonomik Güven Endeksi (Aralık 2026)",
+   "importance": "medium",
+   "forecast": null,
+   "previous": null,
+   "source": "TÜİK"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:00",
+   "country": "Türkiye",
+   "event": "Hizmet Üretici Fiyat Endeksi (Kasım 2026)",
+   "importance": "medium",
+   "forecast": null,
+   "previous": null,
+   "source": "TÜİK"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:00",
+   "country": "Türkiye",
+   "event": "İşgücü İstatistikleri (Kasım 2026)",
+   "importance": "high",
+   "forecast": null,
+   "previous": null,
+   "source": "TÜİK"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "22:00",
+   "country": "ABD",
+   "event": "FOMC Meeting Minutes",
+   "importance": "high",
+   "forecast": null,
+   "previous": null,
+   "source": "Forex Factory"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "10:00",
+   "country": "Türkiye",
+   "event": "Dış Ticaret İstatistikleri (Kasım 2026)",
+   "importance": "medium",
+   "forecast": null,
+   "previous": null,
+   "source": "TÜİK"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "",
+   "country": "Türkiye",
+   "event": "Resmî tatil: Yılbaşı (borsa kapalı)",
+   "importance": "high",
+   "forecast": null,
+   "previous": null,
+   "source": "Takvim"
+  }
+ ],
+ "calendar_notes": [],
+ "ai": true,
+ "unverified_figures": []
+}
