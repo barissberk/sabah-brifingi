@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T04:16:33+00:00",
+  "markets": [
+    {
+      "key": "bist100",
+      "label": "BIST 100",
+      "value": 11073.5,
+      "change_pct": -0.18838684281361673,
+      "unit": "",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "usdtry",
+      "label": "USD/TRY",
+      "value": 51.634700775146484,
+      "change_pct": 0.03468323263395835,
+      "unit": "",
+      "decimals": 4,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "brent",
+      "label": "Brent Petrol",
+      "value": 88.23999786376953,
+      "change_pct": -2.819388878796653,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "gold",
+      "label": "Ons Altın",
+      "value": 3600.0,
+      "change_pct": -1.2806085446341113,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    }
+  ],
+  "executive_summary": [
+    "ABD Başkanı Trump'ın Çin'e yönelik çip ihracat kısıtlamalarını içeren yasa tasarısını imzalamayacağını ancak yürürlüğe girmesine izin vereceğini duyurması, küresel yarı iletken ve teknoloji hisselerinde oynaklığı tırmandırıyor.",
+    "Fed'in enflasyonist baskılar nedeniyle 2027 yılında faiz artırımlarını sürdürebileceği yönündeki piyasa beklentileri değerli metaller üzerinde sert satış baskısı yaratırken, Trump'ın Fed'e yönelik sert söylemleri para politikası görünümündeki belirsizliği derinleştiriyor.",
+    "Hürmüz Boğazı ve Basra Körfezi'nde petrol tankerlerinin mayınlara çarpması ve uğradığı saldırılar, küresel enerji tedarik zincirinde jeopolitik risk priminin yüksek kalmasına neden oluyor.",
+    "Yurt içi sermaye piyasalarında bazı özel sektör tahvil/bono ihraçlarında ödemelerin gerçekleştirilememesi ve temerrüt vakaları, şirketlerin dış borçlanma ve refinansman koşullarındaki risk algısını güçlendiriyor."
+  ],
+  "global_developments": [
+    {
+      "headline": "Trump Çip İhracatını Kısıtlayan Yasayı İmzalamayacağını Duyurdu",
+      "summary": "ABD Başkanı Donald Trump, Çin'e yönelik çip ihracatını kısıtlayan düzenlemeyi imzalamayacağını ancak veto da etmeyerek yasalaşmasına izin vereceğini açıkladı. Karar, küresel yarı iletken sektörü ve jeopolitik ticaret dengeleri üzerinde yakından izleniyor.",
+      "source": "Bloomberg HT, Foreks, Investing.com",
+      "url": "https://www.bloomberght.com/trump-cip-ihracatini-kisitlayan-tasariyi-imzalamayacak-3799000",
+      "published_at": "2026-12-28T03:31:00+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Fed'e Yönelik Faiz Beklentileri Emtiayı Baskılarken Trump'tan Fed'e Sert Eleştiri Geldi",
+      "summary": "ABD'de enflasyonun yüksek seyrini koruması ve Fed'in faiz adımlarına devam edebileceği beklentileri altın ve değerli metallerde haftaya sert değer kayıplarıyla başlanmasına yol açtı. Eş zamanlı olarak Donald Trump, Fed yönetimini hedef alarak merkez bankasını sert ifadelerle eleştirdi.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b31dfac5623134edb2e27c2/PICNEWS/tr/altin-ve-gumus-haftaya-sert-dususle-basladi-gram-altin-6-bin-tl-nin-altinda-28-12-26/",
+      "published_at": "2026-12-28T04:03:56+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Hürmüz Boğazı'nda Tankerlerin Mayına Çarpması Enerji Risk Primini Artırdı",
+      "summary": "İran Ordusu Deniz Kuvvetleri, Hürmüz Boğazı'nda petrol tankerlerinin deniz mayınlarına çarparak alev aldığını ve bölgeden izinsiz geçişlerin risk taşıdığını bildirdi. Basra Körfezi hattındaki bu gelişmeler petrol ve LNG sevkiyatında güvenlik endişelerini tetikliyor.",
+      "source": "Foreks, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b311baa5623134edb2e2652/PICNEWS/tr/iran-hurmuz-bogazi-nda-iki-tanker-alev-aldi-izinsiz-gecisler-riskli-27-12-26/",
+      "published_at": "2026-12-27T14:07:38+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Küresel Birleşme ve Satın Alma Hacmi 5,61 Trilyon Dolarla Zirveye Yaklaştı",
+      "summary": "Yapay zeka yatırımları ve büyük ölçekli stratejik satın almaların ivmesiyle küresel M&A işlem hacmi yıllık yüzde 9 artışla 5,61 trilyon dolara yükseldi. Bu büyüklük piyasada tüm zamanların en yüksek ikinci seviyesine işaret ediyor.",
+      "source": "Bloomberg HT, Dünya, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/kuresel-birlesme-ve-satin-almalar-tarihi-zirvesine-yaklasti-3798997",
+      "published_at": "2026-12-27T13:25:34+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "SK Hynix Yeni Nesil HBM4E Yapay Zeka Bellek Çipinin Seri Üretimine Başladı",
+      "summary": "Güney Koreli çip üreticisi SK Hynix, Nvidia ve yapay zeka sistemlerine yönelik geliştirdiği 32 gigabaytlık HBM4E bellek çiplerinin seri üretimine planlanandan önce geçtiğini duyurdu. Gelişme, yapay zeka donanım tedarik zincirinde pazar payı rekabetini hızlandırıyor.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/guney-koreli-sirketten-yeni-hamle-cipte-liderlik-yarisi-kizisiyor-3798999",
+      "published_at": "2026-12-27T13:45:05+00:00",
+      "impact": "medium"
+    }
+  ],
+  "turkey_agenda": [
+    {
+      "headline": "MKK Özel Sektör Borçlanma Araçlarında Ödeme Aksaklıklarını Açıkladı",
+      "summary": "Merkezi Kayıt Kuruluşu (MKK); Bulls Yatırım, Kayatur Filo ve Uşak Seramik'in borçlanma araçlarına ilişkin anapara ve kupon ödemelerinin hesaplara aktarılmadığını; Bulls Yatırım'ın ise 737 milyon TL nominal değerli bonoda temerrüde düştüğünü bildirdi.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/uc-sirketin-borclanma-araclarinda-odemeler-gerceklestirilemedi-3798977",
+      "published_at": "2026-12-25T20:18:15+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Kartonsan Çoğunluk Paylarının Satışı İçin Sözleşme İmzalandı",
+      "summary": "Kartonsan Karton, şirket çoğunluk paylarının devrine ilişkin olarak taraflar arasında Pay Alım Satım Sözleşmesi akdedildiğini Kamuyu Aydınlatma Platformu'na duyurdu.",
+      "source": "KAP",
+      "url": "https://www.kap.org.tr/tr/Bildirim/1717509",
+      "published_at": "2026-12-25T17:36:18+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Borsa İstanbul'da Şirketlerin Hisse Geri Alımları Dört Yılın Toplamına Ulaştı",
+      "summary": "Piyasa değerlemelerinin operasyonel gerçekleri yansıtmadığını değerlendiren BIST şirketleri, hisse fiyatlarını desteklemek ve güven tazelemek amacıyla son dört yılın toplam büyüklüğüne denk gelen geri alım programları uyguladı.",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/borsada-geri-alimlar-son-dort-yilin-toplamina-ulasti-3798983",
+      "published_at": "2026-12-26T08:16:42+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Rekabet Kurulu Yiyecek ve İçecek Sektöründeki 27 Teşebbüse Soruşturma Başlattı",
+      "summary": "Rekabet Kurulu, aralarında uluslararası zincirlerin de bulunduğu yiyecek ve içecek sektöründe franchise modeliyle çalışan 27 firma hakkında merkezi fiyatlandırma ve rekabet ihlali iddialarıyla soruşturma açtı.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/yiyecek-ve-icecek-sektorune-rekabet-sorusturmasi-3798984",
+      "published_at": "2026-12-26T09:40:41+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Lojistik Sektöründeki Dijital Dönüşüme 226 Milyon TL'lik Destek Programı",
+      "summary": "Sanayi ve Teknoloji Bakanlığı, lojistik operasyonlarında verimliliği artırmak ve dijitalleşmeyi hızlandırmak amacıyla 226 milyon TL'ye kadar hibe içeren destek mekanizmasının başlatıldığını duyurdu.",
+      "source": "Foreks, Bigpara",
+      "url": "https://www.foreks.com/haber/detay/6b3122b15623134edb2e2669/PICNEWS/tr/lojistik-sektorunde-dijital-donusume-226-milyon-tl-ye-kadar-hibe-destegi-27-12-26/",
+      "published_at": "2026-12-27T14:37:37+00:00",
+      "impact": "low"
+    }
+  ],
+  "economic_calendar": [],
+  "banking_agenda": [],
+  "bank_watch": [
+    {
+      "bank": "Garanti BBVA",
+      "status": "ok",
+      "headline": "Elektrifikasyon Temalı Sendikasyon Kredisi",
+      "url": "https://www.garantibbva.com.tr/content/public-website/kurumsal-iletisim/elektrifikasyon-temali-sendikasyon-kredisi",
+      "published": "2026-12-10",
+      "summary": "Garanti BBVA, uluslararası piyasalardan 32 bankanın katılımıyla sağladığı sendikasyon kredisi kapsamında elektrifikasyon projelerinin finansmanına kaynak sağlayacak",
+      "is_new": false,
+      "page_url": "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbvadan-haberler",
+      "mentions": [
+        {
+          "headline": "Garanti BBVA Leasing ile IFC arasında 250 milyon Euro’luk sürdürülebilir finansman paketi",
+          "source": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWZyUGVHTXJsY3NkaXhzclRXTmI0ak1JTURsYkNJS1VKb1JYV2JNX1dlVU5xd0sxUzBFZl9TbUV3NHlZdHFtTFk3YnJ0SjE2ZXh6UHpGLVY4azNyc0dKUHZFLWI0TEVZV24tclJab0ZXV0p4dE9lYU5KRUhzQ0Y2TGZyNTBNNWhVREhFYnlnejltZUVWc0lGUWkxa3lhTEtOclZlMmFXRDlOcWpLak0wTUxLRVI4QzRkUW9TYWhFbWk4TjVWdTF0b1ZiQ0ZJbDdy?oc=5",
+          "published": "2026-12-25",
+          "category": "finansal"
+        },
+        {
+          "headline": "GARANTİ BBVA EMEKLİ MAAŞ BANKA PROMOSYON 2026 ARALIK KAMPANYASI: Garanti Bankası emekli promosyon…",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOX001NE1zWjAwTDZnN0NKSDdyQ2lwaDQ1eGdOSTBoZHdXWGlDRlE0OVRWVjJMLUlMenFwNTJHLWM2U1VqWGY5cnExbnl1a2JSeTlZQ3NNSmFOTWlEQ1ZET2o2LThNNTVTUExRN011d1Q3ZWc5WnpWSDhSX0RQV2VIWkRqelpqajhXYnMxVGlzSExSOTVudVc3Q1lTREJid0QxV2gxeFFNbXNZX3prbHRLckxoQjBpVm1rZGN2TDdfSzZsNVo2bTA2dEhpM2M3a3BISWpTanJBUFBkQTRQLW9VZVZyeHpCM0t4cUlSd0txTk1wOGxWaE9vdVkxelo2SEpWUTc0N19JaW9nNV8x?oc=5",
+          "published": "2026-12-26",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "Akbank",
+      "status": "ok",
+      "headline": "Akbank’tan Türk ekonomisine 2026’nın ilk dokuz ayında 3 trilyon 35 milyar TL kredi desteği",
+      "url": "https://www.akbank.com/haberler/akbanktan-turk-ekonomisine-2026nin-ilk-dokuz-ayinda-3-trilyon-35-milyar-tl-kredi-destegi",
+      "published": "2026-10-27",
+      "summary": "Akbank",
+      "is_new": false,
+      "page_url": "https://www.akbank.com/haberler",
+      "mentions": [
+        {
+          "headline": "Akbank’tan (AKBNK) 5,5 milyar TL’lik tahvil ihracı",
+          "source": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tUWx1Vm9MRVllY3BEMWNmMG80a0xJSW9hcTRaUW9jQ0FxM2VuOFhXS3JlQ2ZoMXFGM3NzOVhQdGpiY3FMa2Y0T1pjZnFjdW10dC14NEJnMUZHcFFOZVRKbGJRcktIbVBpdVhnWU9neVF0YkpfR0E?oc=5",
+          "published": "2026-12-25",
+          "category": "finansal"
+        }
+      ]
+    },
+    {
+      "bank": "Yapı Kredi",
+      "status": "ok",
+      "headline": "YAPI KREDİ’DEN YILIN İLK YARISINDA EKONOMİYE 3 TRİLYON TL DESTEK",
+      "url": "https://www.yapikredi.com.tr/YkbYapikredi/media/YapikrediMedia/BasinBultenleri/yk_yapi-krediden-yilin-ilk-yarisinda-ekonomiye.pdf",
+      "published": "2026-07-31",
+      "summary": "Yapı Kredi, güçlü bilançosu, uluslararası fonlama kabiliyeti ve oluşturduğu entegre finans ekosisteminin gücüyle 2026 yılının ilk yarısında Türkiye ekonomisine 3 trilyon TL kaynak sağladı. Toplam nakdi kredi hacmi yıl başından bu yana yüzde 14 artışla 2,1 trilyon TL’ye yükselirken, Banka’nın aktif büyüklüğü 4 trilyon TL’ye ulaştı. Yine aynı dönem Banka’nın toplam müşteri mevduatı 2,1 trilyon TL se",
+      "is_new": false,
+      "page_url": "https://www.yapikredi.com.tr/yapi-kredi-hakkinda/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "SON GÜNLER ⏳30.000 TL'LİK EMEKLİ PROMOSYONU!",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0JsS1p2NjlZbTVob042cFhINmcwQkJ4Qm9oSzlHQktOT2RBMEtGMXdiREVra09GOVdDRFJpdXRmeW1kNGZwekY2d0Z0cjRsUEdxM3dRTHJidU9ZSEVYNi1Xb3ZreHhua3NaNnNRNzZJYldHV1pYZk82aTlGZ1oyNHRWcWZJaEpCR0R6b2R1VFgzVUpsbnNkRnB2V3F0YldfbEZMY1ZwNm9uU25yTmE3OVgxbGx2NkY1?oc=5",
+          "published": "2026-12-27",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "QNB",
+      "status": "ok",
+      "headline": "QNB Leasing, 175 Milyon ABD Dolarını Aşan Sendikasyon Kredisi Sağladı",
+      "url": "https://www.qnb.com.tr/medium/document-file-4654.vsf",
+      "published": "2026-07-08",
+      "summary": "",
+      "is_new": false,
+      "page_url": "https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "QNB Bank, 3,26 milyar TL’lik değişken faizli tahvil ihracını tamamladı",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzZUczRoT0xJOTFyc3M5WlpzNXd3MUpRMlVHR09QSWVYYnVORUlCX0UydWxiOFR6ZWJQMGRyLTlIemw4bWgwUXRvd3NFQU1kV2lKU3JwS25kcWFrcTB4V3FuRlZXbEw4a1ZYdm03SXltd2NqaVZ5ZFBZRXJjTnd3ZHYtNFNUMzg0R2tGS3RBNDFmRWd3U2pROGJSSXprR1VKNFBzY1hOQ3N1aE1tc2otVGE5b2hTODBEdHh6c0llRQ?oc=5",
+          "published": "2026-12-25",
+          "category": "finansal"
+        }
+      ]
+    }
+  ],
+  "press_focus": {
+    "bank": "QNB",
+    "window_hours": 72,
+    "items": [
+      {
+        "headline": "QNB Mobil Ana Ekranı Yenilendi: Döviz Ekstresi de Geldi",
+        "source": "R10.net",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53TXVWRkRaR21kVGZ4VFNLZ0d4WXM4Ri0tTkd2ZEF6aWFOcTRlTlVnS0o2ekJSRWNWclNaS0JhaXBlQ1hFY2V3Ti1xN0t3YXVnMmxjZWRRUGhWT01jV281dzJBd2VmT2w2OUNBb2F6YWVjVTVaU0lzMjU0aw?oc=5",
+        "published": "2026-12-28T04:01+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "Seza Tanınmış Özgür, QNB Sigorta CFO’luğuna Getirildi",
+        "source": "Maxi Haber",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0U5VzBEdkYtMjdrME5ZME85M0g1WjRWdm9ERmRGRktIeTREMWZmREg2VGMzMHdtUDc0Y2RtVkdaUGxOdnptamNGR0NRelJabDB1and1VUcxYW9WVFdCTDdOdEh1Tm5Hbm1HTUZITDBvRXQ3czhkMzFTLTFBdURXblZKOWo?oc=5",
+        "published": "2026-12-28T00:05+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Mobil ana ekranı değişti, yurt dışı harcamaları için üç para birimi seçeneği geldi",
+        "source": "Teknoblog",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5adkRrZm5FWDN1SXdDVGpFSld6QzUwTzlIaTZqSURDZzhUSmMxSVJ4QzNtVTdhbllYakVvRTREZjR4djYzTUpkWmNRel9xWkkwVUdKV2tSdXo0dDZEQm1ZQVRhLWhzNWdYd3R3?oc=5",
+        "published": "2026-12-27T23:57+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "Koç, Zorlu, Doğuş ve QNB'de yapay zekâ dönemi, Türk iş dünyasının yeni güç merkezi CAIO’lar mı oluyor",
+        "source": "Patronlar Dünyası",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2lTV2xGN0Y1eUg0Nk53VzVwSkdhT1JyR1p4MFJadzRDX0h6MVlmaUluaWZjVHhtU0tNcy1XVnNWU0ltcFJPWlJIRDMtZXRXSEhGanJMU0dMTTA0NEQ5bUlPOExELWxMXzNnQ3BrdmhsOVd0UUZma3RSVi1faVhKSjEydnlBS2dRc1owN0UyelBNUFBnc0JhR25wQnpuQ0JFR3hpa3ZoNDBwNFFKU3NKb3NORlNhUWNYNFJDUnZVUENMZkItbC1Law?oc=5",
+        "published": "2026-12-26T12:16+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sigorta’nın CFO’su Seza Tanınmış Özgür Oldu",
+        "source": "Ajansgiller",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VZTBKQUo2YnFseWdxS0pla0FkRVlheEZNU2ZCdlFaVHNsRjhQUnBhUWlWRlR4bEdnZFpPNlFCQ0xnSWN1cWdKYXl3LTlRQmZ4WExxSVpkUmhvX2tWQUZ2X1JzamRJTHVZTDJPSzl4Yk9sOVdaR1lmZGhR?oc=5",
+        "published": "2026-12-26T09:06+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Bank 2,93 Milyar Liralık Takipteki Alacağı Sattı, Piyasadan Net 2 Milyar Lira Çekti",
+        "source": "Ticari Hayat",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZE0tSjh1NVh5OUswbXdMMzh4OG5IYk1wSzNHMm5ZdElNaFpaaFByQTY0MmFKVHl5Uzl6Zk1BR0d0aC1zcFlwMkktTmFlM1pkR1lNbVBQVEN5OFI3aGJXbjdIY3pZS0JVZnAwSnM1UnE1OG1nZ3lIaWlyb3RRMmJkb0lyRnpqZHI0SXJiNmNneXlvUlk2eDd1ekRXdnNqV25sOEVQZERmcEJMQjZwN1puMWxycw?oc=5",
+        "published": "2026-12-25T13:18+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Türkiye'den yeni nesil temassız ödeme çözümü \"QNB Sticker Kart\"",
+        "source": "Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHZLZGEyRzlQVU9tNldUdU5sbXFxWWJINkVsNU9DS3NyQ1NkRU9oQmlQOFpocmZVb1ZsVDhSaXlKTkt6aWdmUU1YWGRoaWRtT215QUs2TGV1SkxnN241OWNSeVJSeWVVVHZLLVZjeEFXTDAtRHNkNmFXSFE1YTVlSFY3aFlKbjhyM1B0Nm82QUh6UGRQNXE5OXFGNUw4cHp1dTNJZVlabGpxazJ1UUUwSjBRcw?oc=5",
+        "published": "2026-12-25T13:04+03:00",
+        "also": 1,
+        "category": null
+      },
+      {
+        "headline": "Etiket: QNB Türkiye Ödeme Sistemleri Genel Müdür Yardımcısı Alp Baydar",
+        "source": "Haber 1",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeHg2SzYyLTZrQXZ0MnVTWlRFRDNLOUVRNGdSUlZ3RXdmckFUUEtDQkNSOXhBT3lCNU8zVGJhVVdnRFJXcHUzanpsM0RGZGFJelpxNGFyTDBlUnZNaEE3UkFab0dkTm5Hbm45X2JwR2JpS19pLThYeVRUMko5a2xXUC1oc1NDZW1YT2sxX1pGZnBNZWhmWVFJ?oc=5",
+        "published": "2026-12-25T12:46+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sticker Kart ile telefondan temassız ödeme başladı",
+        "source": "Yeşil Afşin Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOS1BzNXd5eTV0cndiWDh5N0d3STk3UFY3ZXdJTzNDSHh2U1dfUHI2QTZYVVdpaE1CQXh6cWdCWlBjNGp3QU9nYjlfNGR3QVBmUW0yRmhZcDBNSm5qSmFvbnBubWlBWlFUekdwaDNNUlJIMmZ0YlNqNHNMZE1HQWxkUTBIYlVpdVpQ?oc=5",
+        "published": "2026-12-25T12:12+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Bank, 3,26 milyar TL’lik değişken faizli tahvil ihracını tamamladı",
+        "source": "Investing.com Türkiye",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVzZUczRoT0xJOTFyc3M5WlpzNXd3MUpRMlVHR09QSWVYYnVORUlCX0UydWxiOFR6ZWJQMGRyLTlIemw4bWgwUXRvd3NFQU1kV2lKU3JwS25kcWFrcTB4V3FuRlZXbEw4a1ZYdm03SXltd2NqaVZ5ZFBZRXJjTnd3ZHYtNFNUMzg0R2tGS3RBNDFmRWd3U2pROGJSSXprR1VKNFBzY1hOQ3N1aE1tc2otVGE5b2hTODBEdHh6c0llRQ?oc=5",
+        "published": "2026-12-25T11:16+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "Altın Yorumları / QNB Finansinvest – (25.12.2026)",
+        "source": "Para & Borsa",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhRG9jM3lfN1RzQmhCMEd0R3dvNXF6V3MyZlBfTXBOSnY3Qmt1YzZVTU90Z285MWR5NFlvMEtrMUpxcXl5OFcyNTBQdDJKU0VqU3p0T2o0N0pKS0JnOXJYLXlOUHFlYXZ2eFlxSEpMQkUtQzhxa1pRTkVZUkI?oc=5",
+        "published": "2026-12-25T10:03+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "(ANALİZ- BIST Seansı Öncesi Küresel Sektör Performansları (QNB Invest))",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcEtPQ0REMDVEdkFYNDl2NlI5clZYQmV2ekZWLXZnYUllT0JIRUkwMms1blB6UTZISlBYSmVLZFg3aXlfWVJLUWt1c21hTWFKZ1NLMTRpNjNpMGFwX2pFTXd3VUdVVzhmLXhUalpLS1VsbXVna0lKRlRZNW02Nm54MVNiaW5fSHFsbmlhRlR6Y2RtUE05b0hyMGhtTkhkQ0htdWYyX3Q2TUE?oc=5",
+        "published": "2026-12-25T09:26+03:00",
+        "also": 0,
+        "category": null
+      }
+    ],
+    "total": 13
+  },
+  "sources": [
+    "Bloomberg HT",
+    "Bloomberg HT, Dünya, Gazete Oksijen",
+    "Bloomberg HT, Foreks",
+    "Bloomberg HT, Foreks, Investing.com",
+    "Foreks",
+    "Foreks, Bigpara",
+    "Foreks, Investing.com",
+    "KAP",
+    "Piyasa verisi"
+  ],
+  "unverified_figures": []
+}
