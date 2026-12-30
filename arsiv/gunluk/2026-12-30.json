@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T04:16:43+00:00",
+  "markets": [
+    {
+      "key": "bist100",
+      "label": "BIST 100",
+      "value": 11475.900390625,
+      "change_pct": 3.9173127017150797,
+      "unit": "",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "usdtry",
+      "label": "USD/TRY",
+      "value": 51.696998596191406,
+      "change_pct": 0.0839617540879936,
+      "unit": "",
+      "decimals": 4,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "brent",
+      "label": "Brent Petrol",
+      "value": 86.30999755859375,
+      "change_pct": -4.259571716349695,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "gold",
+      "label": "Ons Altın",
+      "value": 3559.300048828125,
+      "change_pct": -1.2156212051010218,
+      "unit": "$",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    }
+  ],
+  "executive_summary": [
+    "BIST 100 endeksi yüzde 3,92 yükselişle 11.475 puana ulaşırken, SPK'nın pay sahipliği bildirim eşiğini yüzde 3'e indirmesi ve serbest fonlara BIST 100 muafiyeti getirmesi piyasa şeffaflığı ile hisse likiditesini artıracak kritik bir zemin oluşturmaktadır.",
+    "Türk bankacılık sektörünün Ocak-Kasım dönemi net kârı yıllık yüzde 14,3 artışla 963 milyar TL'ye yükselirken, kredi hacmindeki yüzde 33,96'lık büyüme yüksek faiz ortamında bilanço dayanıklılığının korunduğuna işaret etmektedir.",
+    "Hürmüz Boğazı'nda petrol tankerinin vurulması ve Husilerin Suudi Arabistan enerji tesislerini hedef alması Orta Doğu'daki jeopolitik risk primini tetikleyerek küresel enerji arzı üzerinde yeniden baskı oluşturmaktadır.",
+    "ABD tahvil faizlerindeki yükseliş ve Fed toplantı tutanakları öncesindeki bekle-gör tutumu küresel hisse senedi piyasalarında risk iştahını sınırlandırırken teknoloji ve emtia piyasalarında dalgalı seyre yol açmaktadır."
+  ],
+  "global_developments": [
+    {
+      "headline": "Hürmüz Boğazı ve Basra Körfezi'nde Petrol Tesislerine Saldırılar",
+      "summary": "Hürmüz Boğazı ve Basra Körfezi'nde tankerlere düzenlenen saldırıların yanı sıra Yemen'deki Husilerin Suudi Arabistan enerji altyapısını hedef alması, petrol piyasalarında jeopolitik arz endişelerini tırmandırdı.",
+      "source": "Bloomberg HT, Foreks, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163",
+      "published_at": "2026-12-29T13:56:49+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Rusya ve Ukrayna Arasında Yılbaşı Ateşkesi Açıklandı",
+      "summary": "ABD Başkanı Donald Trump, Rusya ile Ukrayna arasındaki yılbaşı ateşkesinin 31 Aralık'ta başlayacağını ve süreç kapsamında 1.400 savaş esirinin serbest bırakılacağını duyurdu.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b33c36b65d7c752ccbf2a83/PICNEWS/tr/trump-rusya-ukrayna-yilbasi-ateskesi-31-aralik-ta-baslayacak-29-12-26/",
+      "published_at": "2026-12-29T14:27:55+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Wall Street Fed Tutanakları Öncesinde Geriledi",
+      "summary": "ABD tahvil faizlerindeki artış ve jeopolitik belirsizlikler New York borsasında satış getirirken, piyasalar Fed'in aralık ayı toplantı tutanaklarına odaklandı.",
+      "source": "Foreks, Investing.com, Dünya",
+      "url": "https://www.dunya.com/finans/borsa/new-york-borsasi-dususle-kapandi-haberi-852602",
+      "published_at": "2026-12-29T22:09:00+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Yapay Zeka Sektöründe Dev Finansman ve Kongre Oturumu",
+      "summary": "Oracle, OpenAI çipleri için 15,7 milyar dolarlık borçlanma sağlarken; Musk, Altman ve Zuckerberg dahil önde gelen teknoloji CEO'ları güvenlik oturumu için ABD Kongresi'ne çağrıldı.",
+      "source": "Bloomberg HT, Foreks, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b3478cc8e9c854476982eff/PICNEWS/tr/oracle-dan-openai-cipleri-almak-icin-15-7-milyar-dolarlik-finansman-buldu-30-12-26/",
+      "published_at": "2026-12-30T03:21:48+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "ABD ve Küba Arasında Üst Düzey Diplomatik Görüşmeler",
+      "summary": "ABD yönetimi ile Kübalı temsilciler arasında temaslar başlarken, Başkan Trump müzakerelerin iyi ilerlediğini ve tüm seçeneklerin masada olduğunu açıkladı.",
+      "source": "Foreks, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b34788d8e9c854476982efe/PICNEWS/tr/trump-kuba-ile-gorusmeler-cok-iyi-gidiyor-tum-secenekler-masada-30-12-26/",
+      "published_at": "2026-12-30T03:20:45+00:00",
+      "impact": "medium"
+    }
+  ],
+  "turkey_agenda": [
+    {
+      "headline": "SPK'dan Pay Sahipliği Bildirimlerinde Eşik ve Fon Esnekliği Düzenlemesi",
+      "summary": "SPK, doğrudan ve dolaylı pay sahipliği açıklama sınırını yüzde 10'dan yüzde 3'e düşürürken serbest fonların hisse yoğunlaşma muafiyetini BIST 100 hisselerine genişletti ve kredili işlemlerde özkaynak esnekliğini uzattı.",
+      "source": "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/spk-pay-sahipligi-aciklamalarinda-esigi-yuzde-3-e-indirdi-3799190",
+      "published_at": "2026-12-29T19:54:41+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Bankacılık Sektörünün 11 Aylık Net Kârı 963 Milyar TL Oldu",
+      "summary": "BDDK verilerine göre sektörün net kârı Ocak-Kasım döneminde yıllık yüzde 14,3 artışla 963 milyar TL'ye ulaşırken, toplam kredi hacmi yıllık bazda yüzde 33,96 yükseldi.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/bankacilik-sektorunun-11-aylik-kri-963-milyar-tlye-ulasti-3799149",
+      "published_at": "2026-12-29T11:16:52+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "BIST 100 Endeksi Günü Yüzde 3,92 Artışla Tamamladı",
+      "summary": "Borsa İstanbul'da BIST 100 endeksi analist beklentilerini aşarak 432,58 puan artışla 11.475,90 puandan günü kapattı.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b33cd9e02cc4f6e734a9dd2/PICNEWS/tr/piyasaya-bakis-borsa-gunu-yukselisle-tamamladi-29-12-26/",
+      "published_at": "2026-12-29T15:11:26+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "SPK'dan Banka İhraçları ve GYO Birleşmelerine Onay",
+      "summary": "SPK haftalık bülteninde beş bankanın borçlanma aracı ihracını, Egeyapı Avrupa GYO'nun bedelsiz sermaye artırımını ve üç GYO'nun devralma yoluyla birleşmesini onayladı.",
+      "source": "Foreks, Dünya",
+      "url": "https://www.foreks.com/haber/detay/6b34122040c5af52fdc48b96/PICNEWS/tr/spk-dan-bankalarin-borclanma-araci-ihraclarina-onay-29-12-26/",
+      "published_at": "2026-12-29T20:03:44+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Dost ve Müttefik Ülkelere Askeri Yardım Limiti 3,5 Milyar TL'ye Çıkarıldı",
+      "summary": "Resmi Gazete'de yayımlanan karara göre, Türkiye'nin dost ve müttefik ülkelere anlaşma gerekmeksizin sağlayabileceği mal ve hizmetler için 2027 yılı tavanı 3,5 milyar TL oldu.",
+      "source": "Bloomberg HT, Foreks",
+      "url": "https://www.bloomberght.com/askeri-yardimlarda-2027-limiti-3-5-milyar-lira-oldu-3799195",
+      "published_at": "2026-12-29T22:12:39+00:00",
+      "impact": "low"
+    }
+  ],
+  "economic_calendar": [],
+  "banking_agenda": [],
+  "bank_watch": [
+    {
+      "bank": "Garanti BBVA",
+      "status": "ok",
+      "headline": "Elektrifikasyon Temalı Sendikasyon Kredisi",
+      "url": "https://www.garantibbva.com.tr/content/public-website/kurumsal-iletisim/elektrifikasyon-temali-sendikasyon-kredisi",
+      "published": "2026-12-10",
+      "summary": "Garanti BBVA, uluslararası piyasalardan 32 bankanın katılımıyla sağladığı sendikasyon kredisi kapsamında elektrifikasyon projelerinin finansmanına kaynak sağlayacak",
+      "is_new": false,
+      "page_url": "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbvadan-haberler",
+      "mentions": [
+        {
+          "headline": "Garanti BBVA 14 ilde yaklaşık 1 milyon esnaf ve sanatkarı destekliyor",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTmhkUVBqcnEzdEVjMms3Y2o4TWp4NWFMUlBNazcxRENaTjRiQ3FtdzhRSDRybW9PWkdSczU0ZTZ4RUhyUXJtaE1IZTdudlNBUnNZd0lJSVhjVV9kb1QtdVFJbVVqb2ppWmhkLVprV3o1SmZfRlljd2hZbDVEd21GSnNJUmctNC1yaXlFQUVoMS1YM2RqZm9RMzNrUXc3eWgyZHpvQW9JdzYzaU1nM3k3R29WMjlicTN2X2c?oc=5",
+          "published": "2026-12-28",
+          "category": "sponsorluk"
+        }
+      ]
+    },
+    {
+      "bank": "Akbank",
+      "status": "ok",
+      "headline": "Akbank’tan Türk ekonomisine 2026’nın ilk dokuz ayında 3 trilyon 35 milyar TL kredi desteği",
+      "url": "https://www.akbank.com/haberler/akbanktan-turk-ekonomisine-2026nin-ilk-dokuz-ayinda-3-trilyon-35-milyar-tl-kredi-destegi",
+      "published": "2026-10-27",
+      "summary": "Akbank",
+      "is_new": false,
+      "page_url": "https://www.akbank.com/haberler",
+      "mentions": [
+        {
+          "headline": "AKBANK EMEKLİ MAAŞ PROMOSYON TUTARLARI!",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSGtzVkZfYWc5M3VDU2RqYkVaZXpjTnZfdGVwWl95MEFrdHQ1VG9fTUxzMms5QW9KOEhMV1R0QTNNc0xuczJFSllmNnY1c241b29ERjhCTWxjNTlDQXE0VnEzVk9sakl2d1ZSSXFfcnlqeWZGd1VEWVB1UDdDeGlZY0ExZWxJbnBydENiV19tczRzc0tqNUpTbUNsLXpWa1RnOHhvLWNRSG5jbkRIVndPNEp3Q0pqRUJmeHBNdzRxUUN3S1J1SVBoQk5uTVN5eE5ZMUhJX0VzSUxZYklGTzFyY2kyVDRhWjd2dUJzNHpscmJpRmcxdGQtd1ZHLXpJZTF5dlpDZzVn?oc=5",
+          "published": "2026-12-29",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "Yapı Kredi",
+      "status": "ok",
+      "headline": "YAPI KREDİ’DEN YILIN İLK YARISINDA EKONOMİYE 3 TRİLYON TL DESTEK",
+      "url": "https://www.yapikredi.com.tr/YkbYapikredi/media/YapikrediMedia/BasinBultenleri/yk_yapi-krediden-yilin-ilk-yarisinda-ekonomiye.pdf",
+      "published": "2026-07-31",
+      "summary": "Yapı Kredi, güçlü bilançosu, uluslararası fonlama kabiliyeti ve oluşturduğu entegre finans ekosisteminin gücüyle 2026 yılının ilk yarısında Türkiye ekonomisine 3 trilyon TL kaynak sağladı. Toplam nakdi kredi hacmi yıl başından bu yana yüzde 14 artışla 2,1 trilyon TL’ye yükselirken, Banka’nın aktif büyüklüğü 4 trilyon TL’ye ulaştı. Yine aynı dönem Banka’nın toplam müşteri mevduatı 2,1 trilyon TL se",
+      "is_new": false,
+      "page_url": "https://www.yapikredi.com.tr/yapi-kredi-hakkinda/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "SON GÜNLER ⏳30.000 TL'LİK EMEKLİ PROMOSYONU!",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0JsS1p2NjlZbTVob042cFhINmcwQkJ4Qm9oSzlHQktOT2RBMEtGMXdiREVra09GOVdDRFJpdXRmeW1kNGZwekY2d0Z0cjRsUEdxM3dRTHJidU9ZSEVYNi1Xb3ZreHhua3NaNnNRNzZJYldHV1pYZk82aTlGZ1oyNHRWcWZJaEpCR0R6b2R1VFgzVUpsbnNkRnB2V3F0YldfbEZMY1ZwNm9uU25yTmE3OVgxbGx2NkY1?oc=5",
+          "published": "2026-12-27",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "QNB",
+      "status": "ok",
+      "headline": "QNB Leasing, 175 Milyon ABD Dolarını Aşan Sendikasyon Kredisi Sağladı",
+      "url": "https://www.qnb.com.tr/medium/document-file-4654.vsf",
+      "published": "2026-07-08",
+      "summary": "",
+      "is_new": false,
+      "page_url": "https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/basin-bultenleri",
+      "mentions": []
+    }
+  ],
+  "press_focus": {
+    "bank": "QNB",
+    "window_hours": 24,
+    "items": [
+      {
+        "headline": "QNB yöneticisi Randy S. Bimes, şirket hisselerinden 10.000 dolar değerinde alım yaptı",
+        "source": "Investing.com Türkiye",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVmJWdGtlT2w3dzRudng1NXZELUctSmttc2otWVY3emJnQzBHdzM3akxaT1Z5Zk1ZOVVDU1REQmlWYnhkRHdEbzNKSGhOMkM5T3Fmem1GQVpsZnJ2MS1pVjFoZV9URFJ1V3ozVFdRR1dIbm83cEFPUjNUbmtUVkFwMTFlNmlxbEhTRlRLQ3VaRVAtdDBfUmhlOUY1M0RHM2FtaGYtb0w2aXdkTXA1c0RMUzNVc0xic1ZCQ0hYbEZfT2RlbGtQT0ZaR2lFNEhzQUUtdGVac3lSVWlJNktG?oc=5",
+        "published": "2026-12-29T19:39+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "***FNY* *QNBIN*** QNB YATIRIM MENKUL DEĞERLER A.Ş. (Piyasa Yapıcılığı Kapsamında Gerçekleştirilen İşlemler Bildirimi)",
+        "source": "Bigpara",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTXp6V3ZGZVc5YTNMRFd4MlRDWjdxS3VoaE5zcmFQWHhQNU1FSXZCaHBRTVphUVZOWU1ua0ZMdnhNVXhxVi1NNG1GR3d1YWVZb0owekRFQ25BQWVKUThVVGJsQ1dCYWVEN0x6OXIxel9mbjNqRTdyUjMxUy00eW9RRzZQUjF4anRtRndtYkpEWlg3OFNiOWp1LWRsR0xiWm9OSkNaMTRfV21rVGc?oc=5",
+        "published": "2026-12-29T18:12+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "(ANALİZ- Dünya Borsaları (QNB Invest))",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNCbmJfVDhTbnF6Y1BjOHc4QjkyNUlnWWRheTRUcmlhc1NteE9DZzd3YzRqaXNYQXpuVElYX1FjM0tYNDViVXNjajhHM2x3U0xwYlRHeFo0Xy05VXpOM3BydmJmWG9jZW1CbUlyc0p6VHlKdndSY2JkSE55MHJIMGlJeFM3ZDd1UEgzckhJcm9BVmNKeEk2Rlpn?oc=5",
+        "published": "2026-12-29T15:29+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sigorta CFO görevine Seza Tanınmış Özgür atandı",
+        "source": "Türkiye'de İş Dünyası",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2szbmpOT2tkN1BXVllxenNDM2xXLTlYX2xORklMeHVLU1I5ZHJZcmdQT1VDZG9GQWxtS2hLbWlsdE1LRndKdThOT2ROTkN1VTdBakpVVDhUTzZuZ0xSSC1hY1pPcWJXLWh0UXZfdU1tT1BOV3NESGxwSnpwYU5NVmxRVjFzXzBPZEhCdkxIekVSd0U4S25jSUtHYw?oc=5",
+        "published": "2026-12-29T13:06+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sigorta’nın Yeni CFO’su Seza Tanınmış Özgür Oldu",
+        "source": "Önce Körfez",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNklPOHJleksyV3FWR3BfOUV0M2FYRFR4d3U4TGZUMVl4Z1hWUDJLNlZCbGpiVlo0Vnh1SkRhTVJZMUF3SGZHZHowZFJUQWlmbmNLcmVkM0lYLVpITmplY1pKbF9tWTFCNElQa1pTN0R3UW5SY2xqUDFUTi04aG5RakRVZkRmeFhFUWlUZ1hvcndQQlA3YmlsUg?oc=5",
+        "published": "2026-12-29T11:53+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Hatay Antakya Şubesi İçin OBİ Bankacılığı Portföy Yönetmeni Alımı Yapacak",
+        "source": "Bankacıyım",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQX05SSUFfeHBrR3g4bnFxRHd1TTVwcnIzU0lzUFRvdGNjSGlRMDNESmZkWlZ0dWRjQVRRQmN2NURUZk5mSWpqbWZ5X3ZGdkNIWDBuUTZaai1BcjFTYjY4NlhrTkRELUdrR0diYm5ZMG9BVVh5UDVFSlFGWldyYXhvUXNJSUVMUElFRjlneWJkbFg4ZWQ3Q05QN2NaWGh1cGg4bDlMUExsUHdfY1c4dTJEY0tTdnZVazl1M1VTLWdB?oc=5",
+        "published": "2026-12-29T11:53+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "(ANALİZ- Kurumsal Takas Değişimleri (QNB Invest))",
+        "source": "CNN Türk Finans",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdGNrMkxoMThxejlFalh3QmNlbDl3YXB1SjhEaDNBUlhaMDBiVVFKZ0hZOWMzc043NUJzUVB5TkwxUFVxdEFtMEpMcHB1YXdCb1djbVpJbThQcFQzM0xZS2pkQjNMNzBlWWVTMlMybTFMRXR6eWdEbklFTVZTQzJKMW1DVFZoTFg1NENwQXR1LTJpdw?oc=5",
+        "published": "2026-12-29T09:03+03:00",
+        "also": 1,
+        "category": null
+      },
+      {
+        "headline": "(ANALİZ- BIST Seansı Öncesi Küresel Sektör Performansları (QNB Invest))",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcW1OUXlGNy1wNGJEdDRSdFNzeGs5WEhrRnFuYU5sWURzaENfTktXTkhhVUNxZG1SN0lNTWMtdDlLZGJab2RrVlZNd0d4ajd5SWdhRjJwM25FNHNaUkN6Q2duUC1IRmhmNnh6WlZtbzNLZ0xvam53elFiYlIwcnZFTzlaa2NVS1dUaS10SUdVOXk0cEUwUjQ5eE8yVm1Bemh0VWtPbUhoc2U?oc=5",
+        "published": "2026-12-29T08:59+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "(ANALİZ- Piyasalarda Bugün (QNB Invest))",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRk44RjZJSkJIMDY2Mzc3VkJiRlBpNEo0UlFLSEFWazVjU0xZemFRQmE5UURyWWlyNDV2NGlLUTRXd2RTLVdzVnR2YTIxbFJPbzB4cjdCbXVKcHJqQUhBeWFPM2JZNkw1VHk2Mi16U3dRaVFLZE83eGdYMDVBN1ptZERlZHMwQldZMW9MMzI1STBsVHhkcGlTbV9ycWY?oc=5",
+        "published": "2026-12-29T08:22+03:00",
+        "also": 0,
+        "category": null
+      }
+    ],
+    "total": 9
+  },
+  "sources": [
+    "Bloomberg HT, Foreks",
+    "Bloomberg HT, Foreks, Dünya, Gazete Oksijen",
+    "Bloomberg HT, Foreks, Gazete Oksijen",
+    "Bloomberg HT, Foreks, Investing.com",
+    "Foreks",
+    "Foreks, Dünya",
+    "Foreks, Investing.com",
+    "Foreks, Investing.com, Dünya",
+    "Piyasa verisi"
+  ],
+  "unverified_figures": []
+}
