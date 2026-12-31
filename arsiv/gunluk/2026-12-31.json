@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T04:16:55+00:00",
+  "markets": [
+    {
+      "key": "bist100",
+      "label": "BIST 100",
+      "value": 11516.900390625,
+      "change_pct": 0.3572704415724461,
+      "unit": "",
+      "decimals": 2,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "usdtry",
+      "label": "USD/TRY",
+      "value": 51.76409912109375,
+      "change_pct": 0.1373474323291592,
+      "unit": "",
+      "decimals": 4,
+      "source": "Piyasa verisi"
+    },
+    {
+      "key": "brent",
+      "label": "Brent Petrol",
+      "value": null,
+      "change_pct": null,
+      "unit": "$",
+      "decimals": 2,
+      "source": ""
+    },
+    {
+      "key": "gold",
+      "label": "Ons Altın",
+      "value": null,
+      "change_pct": null,
+      "unit": "$",
+      "decimals": 2,
+      "source": ""
+    }
+  ],
+  "executive_summary": [
+    "Fed tutanaklarında neredeyse tüm üyelerin ek faiz artışını desteklemesi küresel piyasalarda parasal sıkılaşma baskısını yeniden artırdı.",
+    "ABD'nin Türkiye'nin S-400 kararı sonrası F-35 iş birliğinin önünün açılabileceğini duyurması jeopolitik risk algısını olumlu etkiledi.",
+    "BDDK'nın kredi ve değerleme parasal sınırlarını yükseltmesi ile Hazine tahvillerindeki stopaj indiriminin bir yıl uzatılması yurt içi finansal piyasaları destekliyor.",
+    "ABD Başkanı Trump'ın rafine bakır ithalatına yüksek gümrük tarifesi getirmesi küresel emtia fiyatlarında ani yükselişe neden oldu."
+  ],
+  "global_developments": [
+    {
+      "headline": "Fed tutanaklarında ilave faiz artışı sinyali",
+      "summary": "Aralık ayı FOMC toplantı tutanakları, enflasyonla mücadelede ilerlemenin durakladığını ve katılımcıların neredeyse tamamının ilave faiz artışlarını uygun bulduğunu ortaya koydu.",
+      "source": "Bloomberg HT, Foreks, Investing.com, Dünya",
+      "url": "https://www.bloomberght.com/fed-tutanaklari-3799276",
+      "published_at": "2026-12-30T18:56:54+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Trump'tan rafine bakır ithalatına yeni gümrük tarifesi",
+      "summary": "ABD Başkanı Trump, yerli sanayiyi korumak amacıyla bakır ithalatına 2027 yılında yüzde 15, 2028 yılında ise yüzde 30 gümrük vergisi getiren kararnameyi imzaladı.",
+      "source": "Foreks, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b35c88840c5af52fdc49665/PICNEWS/tr/trump-tan-bakir-ithalatina-yeni-vergi-2027-de-yuzde-15-2028-de-yuzde-30-31-12-26/",
+      "published_at": "2026-12-31T03:14:16+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Trump'tan yeni İran askeri operasyonu hazırlığı",
+      "summary": "ABD Başkanı Trump, İran'a yönelik muhtemel yeni askeri adımları değerlendirmek üzere ulusal güvenlik ekibiyle kritik bir toplantı gerçekleştirdi.",
+      "source": "Foreks, Investing.com",
+      "url": "https://www.foreks.com/haber/detay/6b35cef540c5af52fdc4967c/PICNEWS/tr/trump-tan-kritik-iran-toplantisi-abd-yeni-askeri-operasyonu-degerlendiriyor-31-12-26/",
+      "published_at": "2026-12-31T03:41:41+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Samsung SDI, Stellantis'in ABD batarya girişimini devralıyor",
+      "summary": "Samsung SDI, otomotiv üreticisi Stellantis ile vardığı anlaşma uyarınca StarPlus Energy ortaklığındaki yüzde 49'luk hisseyi 811,9 milyon dolar karşılığında satın alıyor.",
+      "source": "Bloomberg HT, Foreks, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/stellantis-abd-deki-batarya-girisimindeki-hissesini-samsung-sdi-ya-satiyor-3799248",
+      "published_at": "2026-12-30T11:28:41+00:00",
+      "impact": "medium"
+    },
+    {
+      "headline": "Çin imalat PMI üst üste üçüncü ay daraldı",
+      "summary": "Çin'de imalat sektörü zayıf talep ve yeni siparişlerdeki gerilemeyle aralık ayında da daralmasını sürdürürken hizmet sektöründe yeniden büyüme kaydedildi.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b35cb5e8e9c854476983878/PICNEWS/tr/cin-de-imalat-sektoru-ust-uste-ucuncu-ay-daraldi-31-12-26/",
+      "published_at": "2026-12-31T03:26:22+00:00",
+      "impact": "medium"
+    }
+  ],
+  "turkey_agenda": [
+    {
+      "headline": "ABD: Türkiye'nin S-400 kararı F-35 iş birliğinin önünü açacak",
+      "summary": "ABD Dışişleri Bakanlığı, Türkiye'nin S-400 sistemlerini devretme kararından memnuniyet duyulduğunu ve bu adımın F-35 programında yeniden iş birliği zemini oluşturacağını bildirdi.",
+      "source": "Bloomberg HT, Dünya, Foreks",
+      "url": "https://www.bloomberght.com/abd-turkiye-nin-s-400-karari-f-35-isbirliginin-onunu-acacak-3799283",
+      "published_at": "2026-12-30T20:05:28+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "BDDK bankacılık işlemlerinde parasal sınırları güncelledi",
+      "summary": "BDDK, gayrimenkul değerlemede iki ayrı rapor sınırını 30 milyon TL'ye, kredi derecelendirme notu zorunluluğu sınırını ise 2 milyar TL'ye yükselterek operasyonel kolaylık sağladı.",
+      "source": "Bloomberg HT, Dünya, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/bddk-dan-bankacilik-islemlerinde-parasal-sinir-artisi-3799273",
+      "published_at": "2026-12-30T17:58:44+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "Hazine tahvili ve bonolarda stopaj avantajı uzatıldı",
+      "summary": "Devlet tahvili, Hazine bonoları ve kira sertifikalarına uygulanan gelir vergisi stopaj indirimi 2027 sonuna kadar bir yıl süreyle uzatıldı.",
+      "source": "Foreks",
+      "url": "https://www.foreks.com/haber/detay/6b358ce040c5af52fdc495e8/PICNEWS/tr/devlet-tahvili-ve-hazine-bonolarinda-stopaj-avantaji-2027-sonuna-kadar-uzatildi-31-12-26/",
+      "published_at": "2026-12-30T22:59:44+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "EPDK elektrik tavan fiyatını yüzde 66,7 artırdı",
+      "summary": "EPDK, Gün Öncesi Piyasası tavan fiyatını 4 bin 500 TL/MWh'ten 7 bin 500 TL/MWh'e yükselterek 1 Ocak 2027 itibarıyla yürürlüğe koyacağını duyurdu.",
+      "source": "Bloomberg HT",
+      "url": "https://www.bloomberght.com/epdk-gun-oncesi-piyasasi-nda-elektrik-tavan-fiyatini-yuzde-66-7-artirdi-3799255",
+      "published_at": "2026-12-30T13:45:03+00:00",
+      "impact": "high"
+    },
+    {
+      "headline": "THY Airbus geniş gövde siparişlerini revize etti",
+      "summary": "Türk Hava Yolları, 25 adet A350-900 model siparişini A350-1000'e dönüştürürken 10 adet A350F kargo uçağı için de kesin alım kararı aldı.",
+      "source": "Bloomberg HT, Gazete Oksijen",
+      "url": "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
+      "published_at": "2026-12-30T20:31:46+00:00",
+      "impact": "medium"
+    }
+  ],
+  "economic_calendar": [],
+  "banking_agenda": [],
+  "bank_watch": [
+    {
+      "bank": "Garanti BBVA",
+      "status": "ok",
+      "headline": "Elektrifikasyon Temalı Sendikasyon Kredisi",
+      "url": "https://www.garantibbva.com.tr/content/public-website/kurumsal-iletisim/elektrifikasyon-temali-sendikasyon-kredisi",
+      "published": "2026-12-10",
+      "summary": "Garanti BBVA, uluslararası piyasalardan 32 bankanın katılımıyla sağladığı sendikasyon kredisi kapsamında elektrifikasyon projelerinin finansmanına kaynak sağlayacak",
+      "is_new": false,
+      "page_url": "https://www.garantibbva.com.tr/kurumsal-iletisim/garanti-bbvadan-haberler",
+      "mentions": [
+        {
+          "headline": "Özel Durum Açıklaması: Sentetik seküritizasyon işlemi JCR derecelendirmesi hakkında",
+          "source": "KAP",
+          "url": "https://www.kap.org.tr/tr/Bildirim/1719656",
+          "published": "2026-12-30",
+          "category": "finansal"
+        },
+        {
+          "headline": "Garanti BBVA 14 ilde yaklaşık 1 milyon esnaf ve sanatkarı destekliyor",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTmhkUVBqcnEzdEVjMms3Y2o4TWp4NWFMUlBNazcxRENaTjRiQ3FtdzhRSDRybW9PWkdSczU0ZTZ4RUhyUXJtaE1IZTdudlNBUnNZd0lJSVhjVV9kb1QtdVFJbVVqb2ppWmhkLVprV3o1SmZfRlljd2hZbDVEd21GSnNJUmctNC1yaXlFQUVoMS1YM2RqZm9RMzNrUXc3eWgyZHpvQW9JdzYzaU1nM3k3R29WMjlicTN2X2c?oc=5",
+          "published": "2026-12-28",
+          "category": "sponsorluk"
+        }
+      ]
+    },
+    {
+      "bank": "Akbank",
+      "status": "ok",
+      "headline": "Akbank’tan Türk ekonomisine 2026’nın ilk dokuz ayında 3 trilyon 35 milyar TL kredi desteği",
+      "url": "https://www.akbank.com/haberler/akbanktan-turk-ekonomisine-2026nin-ilk-dokuz-ayinda-3-trilyon-35-milyar-tl-kredi-destegi",
+      "published": "2026-10-27",
+      "summary": "Akbank",
+      "is_new": false,
+      "page_url": "https://www.akbank.com/haberler",
+      "mentions": [
+        {
+          "headline": "Akbank’tan 408 gün vadeli 6 milyar TL’lik tahvil ihracı",
+          "source": "Paratic Haber",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TVzI0MmRJUmRPbzRQdWtWZFQxT2N6cktidERnam50OW9VRklndGtKTS1oTzlqaWkta2xvQTFfRDd2RDlZNUlUak42cWpqb05oUi1oQlBWQm5Uc09ncVRheklqNHZRdjV6ODJIby1KanNLSWFpUDFiSFplcVpuY3M?oc=5",
+          "published": "2026-12-30",
+          "category": "finansal"
+        },
+        {
+          "headline": "SON GÜNLER! AKBANK 1-31 ARALIK GÜNCEL EMEKLİ MAAŞ PROMOSYON TUTARLARI!",
+          "source": "Uzmanpara",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSGtzVkZfYWc5M3VDU2RqYkVaZXpjTnZfdGVwWl95MEFrdHQ1VG9fTUxzMms5QW9KOEhMV1R0QTNNc0xuczJFSllmNnY1c241b29ERjhCTWxjNTlDQXE0VnEzVk9sakl2d1ZSSXFfcnlqeWZGd1VEWVB1UDdDeGlZY0ExZWxJbnBydENiV19tczRzc0tqNUpTbUNsLXpWa1RnOHhvLWNRSG5jbkRIVndPNEp3Q0pqRUJmeHBNdzRxUUN3S1J1SVBoQk5uTVN5eE5ZMUhJX0VzSUxZYklGTzFyY2kyVDRhWjd2dUJzNHpscmJpRmcxdGQtd1ZHLXpJZTF5dlpDZzVn?oc=5",
+          "published": "2026-12-29",
+          "category": "promosyon"
+        }
+      ]
+    },
+    {
+      "bank": "Yapı Kredi",
+      "status": "ok",
+      "headline": "YAPI KREDİ’DEN YILIN İLK YARISINDA EKONOMİYE 3 TRİLYON TL DESTEK",
+      "url": "https://www.yapikredi.com.tr/YkbYapikredi/media/YapikrediMedia/BasinBultenleri/yk_yapi-krediden-yilin-ilk-yarisinda-ekonomiye.pdf",
+      "published": "2026-07-31",
+      "summary": "Yapı Kredi, güçlü bilançosu, uluslararası fonlama kabiliyeti ve oluşturduğu entegre finans ekosisteminin gücüyle 2026 yılının ilk yarısında Türkiye ekonomisine 3 trilyon TL kaynak sağladı. Toplam nakdi kredi hacmi yıl başından bu yana yüzde 14 artışla 2,1 trilyon TL’ye yükselirken, Banka’nın aktif büyüklüğü 4 trilyon TL’ye ulaştı. Yine aynı dönem Banka’nın toplam müşteri mevduatı 2,1 trilyon TL se",
+      "is_new": false,
+      "page_url": "https://www.yapikredi.com.tr/yapi-kredi-hakkinda/basin-bultenleri",
+      "mentions": [
+        {
+          "headline": "Yapı Kredi, yurt dışında 20 milyon USD tutarında tahvil ihraç etti",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNUNnWGJkdWdIY3VTZi1QUHpDeE1ad1pEcjQ1SkhpcHFEVnEwUEp4dl9IRF8xZEVka3FpZjFPdzFILVlobGhveUN0c2tCcU14cnFxV2Y3ZDNSdEdnVUdxY0ZVamhiNTRDV2NCdC1NLUprYXdvM3pjNlhWQTJxMC11bFY5OTFrYkFqUFRKYkJIYzJzUWJUb21zRUg2b2RBM1BfcGNOM0dpU2wycG11VmJkakdWd1JsVFNPRC1J?oc=5",
+          "published": "2026-12-30",
+          "category": "finansal"
+        },
+        {
+          "headline": "Yapı Kredi, 500 milyon TL’lik değişken faizli tahvil ihraç etti",
+          "source": "Investing.com Türkiye",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzNUN1Z3R1pmcDBSM0lBeGEtR3FEM3hDVmFIdlpkRE9yTkxHcHg5dU1QVy0tVEc5UkhfeUU1RENzSzNoTEZMNFNySFJUTkZGYWlRalZCNWVPT3FLSkRrUVN5bUV2S1BsWWlzT0tHS1JidGI3T0tmalpnSUNkSDN5UEFOSkk0T1lkb2FXeTduNV8tX3dKSkY4b0Z0aV9OUUhoVFhDemtsN0NoNWRFaGtXdm81Qm9TRnRtZ2c?oc=5",
+          "published": "2026-12-28",
+          "category": "finansal"
+        }
+      ]
+    },
+    {
+      "bank": "QNB",
+      "status": "ok",
+      "headline": "QNB Leasing, 175 Milyon ABD Dolarını Aşan Sendikasyon Kredisi Sağladı",
+      "url": "https://www.qnb.com.tr/medium/document-file-4654.vsf",
+      "published": "2026-07-08",
+      "summary": "",
+      "is_new": false,
+      "page_url": "https://www.qnb.com.tr/qnbyi-taniyin/basin-odasi/basin-bultenleri",
+      "mentions": []
+    }
+  ],
+  "press_focus": {
+    "bank": "QNB",
+    "window_hours": 24,
+    "items": [
+      {
+        "headline": "QNB Türkiye Çalışanlarının 2027 Yemek Ücreti Belli Oldu",
+        "source": "Banka Dünyası",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Vb0ZZUnhVM1dJX2FUeTQxWm9LRkw0azVWNll2YUluVUpxWHVvdEhUZktwUVhLSVZ5QVdGMFo0eGJHV1BvSi1MUEZfU0gwQzF2MnBCZHVvaHlWanNaNk1kckJrSVY4SU9qTGZSRlJRdWJlNkFp?oc=5",
+        "published": "2026-12-30T20:04+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Ankara için Bireysel Satış Temsilcisi Alımı Başlattı",
+        "source": "Bankacıyım",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3NhdjJVTVBBd2V6c0JKMHhxSTd0TnFuZnFYLXN1c2RzblBqNE5oM25iai1sV0J4UEUwRlJqT3VHRmRUaDJBZ1BfWHVaQ3Q1bUd2c2otajRMTjFNUEQ0UmNaYU00MEdDWW9iSnJIdEdHb1l6c3FjVjFLWnlRT2JPWVRUMUlZMWo1Tk1RcXJrcUVQMVkyUlY5Vkctb2tQbGRYcHc?oc=5",
+        "published": "2026-12-30T14:32+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "Ömür Tan kimdir ve QNB Türkiye'de ne iş yapıyor? Nereli, evli mi?",
+        "source": "Son Mühür Haber",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZXZEVlZZSVdpRHllRndEUUxQOHVlajZnYlVDSkJsczNjY0dNVmxfX3hjYU45dFpoZmYwbTJhUm1WODBOdjRWcTc2XzZ2b2Z2SV9hdzNNUkhnZGRQODZPdVFTQ3Z5V1hnMEtjUHdQeDN0MHNMX1hzTnFPWEJ5dHJVM3h1ZDFzbWNadGgwNGpKUQ?oc=5",
+        "published": "2026-12-30T14:02+03:00",
+        "also": 1,
+        "category": null
+      },
+      {
+        "headline": "Ömür Tan kimdir? Nereli? Osman Ömür Tan'ın serveti ne kadar? QNB Finansbank'ta ne iş yapıyor? Ömür Tan'ın eşi kimdir?",
+        "source": "Konya Hakimiyet Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR2hyb1dpWGhXM1o0OE9ka1IzV2RSQ21jajVPVzczd1pwQlphRnpuSmlaNXNxd2JvSWxlbVJ4WGtseDh5ZXp1UkU5c0FIOFo1UkUzZjk3M1A3MFZadkxndlJtZzIyNy1TWlozaGdmTG9sSWhGaVZZQlZNLThJN2pyeTFXejJVcXQwaVRDWVE5UnFsWjFhNUhkUmFXeHA2Nlc4Y3RwNFlBZkpfdnpoRmVFWkZrYWZELVYtdk4xYTJzY3hKMndJMVNTM0lGSGV1N0dtQ0NINGYyOWJHTmhyU2NR?oc=5",
+        "published": "2026-12-30T12:42+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Sigorta, “İyilik Bulaştır Kermesi” ile Kız Öğrencilere Burs Desteği Sağladı",
+        "source": "Fuar Dergisi",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdDUxOVBvTlFPVzQyUURUVHdFYlVFZl9VMUpIa3hZMS1SdmJDNDA3LUQzRDFXLWNDdmxyNWhRYTBJeTZlajFhNUlRb3k2cGJ2SV9hWDV0c0tGQUp5aklHc0VWdHNJT2NaZUlOTXBnTnRacHpDSFU2aXdkcF85bkQ1OHoyNUx3d2lLWnVxZlRvRnB4bHMybHVIS2NYNTNkSTZseUJkdEpoeXowcW8?oc=5",
+        "published": "2026-12-30T11:35+03:00",
+        "also": 1,
+        "category": null
+      },
+      {
+        "headline": "(ANALİZ- Dünya Borsaları (QNB Invest))",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlN1NUNqNWd6dHFWZHhraHZQV1UyVlhfYXdmWmdPYjBPcktDR0xicEp2aU03Z1NaU3NKRXZDWkw1SWR4ZjNqbDZKLWhTb010R3VweENpdmgwcHB4VEFtbmwxU3E5NzFpWi1UbkhGX0hyWko2TFRKd0gxYW5nZDVrMDVFNDhoaE1lVk14UkpzbWVkT25La1FqVlBn?oc=5",
+        "published": "2026-12-30T11:01+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Finansinvest, TOASO hedef fiyatını düşürdü",
+        "source": "Borsatek",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uaGVGbVdRTGo3UW10RmxEQXI3UEZUTW9VUEw4NFAtVmctd3R6V0JyLWFXRkUtRFlCbEFxcm1XLVRKZHhKZ0xnaDFwdTFlQ1dNSW9mTTBoX0lnRGRQZG1nOVgwak90RnphbXlYYVdMblpMeDZJS1pWbmRHOA?oc=5",
+        "published": "2026-12-30T10:51+03:00",
+        "also": 0,
+        "category": "finansal"
+      },
+      {
+        "headline": "QNB Finansinvest cuts TOASO target price",
+        "source": "Borsatek",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KNzFuUl9feTJtYXkzTWNjZFdWbG9MaDV2YW1tcEFRNDF1TzhIX0RSTy1kY2VNNU90aHpXZWZCMVdzTXpGRGJuc25ZZU9GV1JCQXZuOExXaExGVUg2VmRBRnAtUklvMGF0aHBiQkpGbUZjbHJzaXBWYWFnSWlsY3c?oc=5",
+        "published": "2026-12-30T10:51+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "QNB Invest Tofaş için \"endeksin üzerinde getiri\" tavsiyesini korudu",
+        "source": "Foreks.com",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWm1HbVk2NDdDTjVaMjBETDV2bjJsODJjdWhVekhUSzFZMjc0VnJyNkpPdkFicDZtWDFyRkxXS3ltaDlhZHJPZHJaWGJnUXozZmh0TUxBRmx0T0tjbHpSZ1ZnamFYeWdwOEk0ZUwzbmpTWlNRQW9TSmVFN2VsQ0V1eHc4bnk2SVRzRDBmb2psQTRROXZvalZSMGhMaXJaS05mT1JES3lVbEZXWVJpZk8xX3VMQldNM3phd2cwd0x2WGhoY1pZTlZHaXJnVkFteElLbk5lQlNGUDBnUHJIVjdV?oc=5",
+        "published": "2026-12-30T09:58+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "(ANALİZ- Forex Bülteni (QNB Invest))",
+        "source": "Uzmanpara",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVZuUTNHcV9qRmo5bnBVT1dXQzdTOTBFQTZJWlVxeVhGSGZyTktLTF9TMlgtbUtjdXhfLW96a3JtYWcxRjRBMFRZU0RTUWtGU1o2V3B4YXptZmFiZDJFSXozUWxBbXRUbS13MkZxRlBFTHlkNkZSVm1PUlVfN3dqekpRQXBnUGNpVkJnOGp2UkEyZXliNGEw?oc=5",
+        "published": "2026-12-30T09:52+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "Osman Ömür Tan kimdir? Osman Ömür Tan kaç yaşında, nereli ve QNB Türkiye'deki görevleri neler?",
+        "source": "İleri Gazetesi",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0tEMnlvaW9adnhUREx4N1NnOE9Vd3p1VHl6eFNPY2M0Wk9KYWU0ejJyQnZrNTg4U2h4SlhoVlp4OWlxbWhfZ1Z0N1Q4cFJoSmtQeVZENWFkX1RZaFRILVg1ZTFIOVAweFZJN3NzblZJLWVody0zU21TRkd6SkNWWE9VUDNRQWFyM203VW00dXphZE1XR0h2aDlreGZDNC15WjZ4bzlISkdIb2V4SDlSSFIwWkI1N1psakozS09NUEo?oc=5",
+        "published": "2026-12-30T09:43+03:00",
+        "also": 0,
+        "category": null
+      },
+      {
+        "headline": "Qnb Portföy Roboti̇k Ve Blockchai̇n Teknoloji̇leri̇ Serbest Fon: Portföy Dağılım Raporu",
+        "source": "KAP",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1719056",
+        "published": "2026-12-30T09:35+03:00",
+        "also": 0,
+        "category": "finansal"
+      }
+    ],
+    "total": 18
+  },
+  "sources": [
+    "Bloomberg HT",
+    "Bloomberg HT, Dünya, Foreks",
+    "Bloomberg HT, Dünya, Gazete Oksijen",
+    "Bloomberg HT, Foreks, Gazete Oksijen",
+    "Bloomberg HT, Foreks, Investing.com, Dünya",
+    "Bloomberg HT, Gazete Oksijen",
+    "Foreks",
+    "Foreks, Investing.com",
+    "Piyasa verisi"
+  ],
+  "unverified_figures": []
+}
