@@ -24,6 +24,7 @@ def _no_real_llm(monkeypatch):
 
     monkeypatch.setattr(llm, "RETRY_DELAYS", (0, 0, 0))       # beklemeden dene
     monkeypatch.setattr(llm, "_flex_spent", 0.0)
+    monkeypatch.setattr(llm, "FLEX_UNTIL", None)
     monkeypatch.setenv("GEMINI_TIER", "standard")
 
 

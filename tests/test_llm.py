@@ -156,7 +156,7 @@ def test_flex_failure_switches_rest_of_run_to_standard(settings, monkeypatch):
             raise requests.Timeout("yavaş")
         return gemini_reply("tamam")
     monkeypatch.setattr(llm.requests, "post", post)
-    assert [llm.generate_text(settings, "s", "p") for _ in range(3)] == ["tamam"] * 3
+    assert [llm._gemini_call(settings, "p") for _ in range(3)] == ["tamam"] * 3
     assert bodies == [("flex", 240), ("flex", 240), (None, 180), (None, 180)]
 
 
@@ -165,7 +165,7 @@ def test_flex_full_is_retried_then_used(settings, monkeypatch):
     waits, replies = [], [FakeResp({}, status=503), FakeResp({}, status=503), gemini_reply("tamam")]
     monkeypatch.setattr(llm._time, "sleep", waits.append)
     monkeypatch.setattr(llm.requests, "post", lambda *a, **k: replies.pop(0))
-    assert llm.generate_text(settings, "s", "p") == "tamam" and waits == [30, 60]
+    assert llm._gemini_call(settings, "p") == "tamam" and waits == [30, 60]
 
 
 def test_flex_budget_is_bounded_for_whole_run(settings, monkeypatch):
@@ -178,5 +178,23 @@ def test_flex_budget_is_bounded_for_whole_run(settings, monkeypatch):
         return FakeResp({}, status=503) if tiers[-1] else gemini_reply("tamam")
     monkeypatch.setattr(llm.requests, "post", post)
     for _ in range(3):
-        assert llm.generate_text(settings, "s", "p") == "tamam"
+        assert llm._gemini_call(settings, "p") == "tamam"
     assert sum(waits) <= llm.FLEX_BUDGET and tiers == ["flex"] * 5 + [None] * 3
+
+
+def test_flex_is_skipped_after_cutoff(settings, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+
+    settings.gemini_tier = "flex"
+    monkeypatch.setattr(llm, "FLEX_UNTIL", datetime.now(timezone.utc) - timedelta(seconds=1))
+    tiers = []
+    monkeypatch.setattr(llm.requests, "post", lambda *a, json, **k: tiers.append(json.get("service_tier")) or gemini_reply("tamam"))
+    assert llm._gemini_call(settings, "p") == "tamam" and tiers == [None]
+
+
+def test_short_script_does_not_spend_flex_budget(settings, monkeypatch):
+    settings.gemini_tier = "flex"
+    tiers = []
+    monkeypatch.setattr(llm.requests, "post", lambda *a, json, **k: tiers.append(json.get("service_tier")) or gemini_reply("tamam"))
+    llm.generate_text(settings, "s", "p")
+    assert tiers == [None]

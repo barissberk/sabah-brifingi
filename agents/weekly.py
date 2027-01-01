@@ -314,7 +314,7 @@ def make_audio(w: Weekly, settings: Settings, out: Path):
         for _ in range(3):
             script = llm.generate_text(settings, SCRIPT_SYSTEM, prompt or data)
             n = count_words(script)
-            if SCRIPT_MIN <= n <= SCRIPT_MAX:
+            if SCRIPT_MIN - 30 <= n <= SCRIPT_MAX + 30:   # küçük sapma için yeniden yazdırma (ücretli)
                 break
             prompt = f"{data}\n\nÖnceki taslak {n} kelimeydi:\n{script}\n\n{SCRIPT_MIN}-{SCRIPT_MAX} kelimeye getir."
         (out / "haftalik_metin.txt").write_text(script, encoding="utf-8")
@@ -362,6 +362,7 @@ def prepare(settings: Settings, issue: Optional[date] = None) -> Path:
     issue = issue or issue_date()
     out = settings.output_dir / issue.isoformat()
     out.mkdir(parents=True, exist_ok=True)
+    llm.FLEX_UNTIL = datetime.combine(issue, settings.weekly_dispatch_time, tzinfo=TR_TZ) - timedelta(minutes=15)
     w = build(settings, issue)
     path = out / "weekly.json"
     path.write_text(w.model_dump_json(indent=1), encoding="utf-8")

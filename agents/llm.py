@@ -13,6 +13,7 @@ import copy
 import json
 import logging
 import time as _time
+from datetime import datetime
 from typing import Any, Dict, Optional, Type, TypeVar
 
 import requests
@@ -29,6 +30,7 @@ TRANSIENT = {500, 502, 503, 504}
 FLEX_TIMEOUT = 240                   # sn; Flex (yarı fiyat) bu sürede yanıt vermezse standarda geçilir
 FLEX_WAITS = (30, 60, 120, 180)      # sn; Flex kapasitesi doluysa (503/429) denemeler arası bekleme
 FLEX_BUDGET = 720                    # sn; bir çalışmada Flex için harcanacak en uzun süre (gönderim saatini riske atmaz)
+FLEX_UNTIL: Optional[datetime] = None  # bu saatten sonra Flex denenmez (gönderime yakın veya geciken çalışmalar)
 _flex_spent = 0.0                    # bu çalışmada başarısız Flex denemelerine ve beklemelere giden süre
 
 
@@ -105,18 +107,21 @@ def _try_flex(settings: Settings, body: Dict[str, Any]) -> Optional[requests.Res
     """Yarı fiyatlı kademe. Kapasite doluysa süre bütçesi bitene dek bekleyip dener; olmazsa None (→ standart)."""
     global _flex_spent
     for wait in (*FLEX_WAITS, None):
-        if _flex_spent >= FLEX_BUDGET:
+        left = FLEX_BUDGET - _flex_spent
+        if FLEX_UNTIL is not None:
+            left = min(left, (FLEX_UNTIL - datetime.now(FLEX_UNTIL.tzinfo)).total_seconds())
+        if left <= 0:
             return None
         started = _time.monotonic()
         try:
-            resp = _post(settings, {**body, "service_tier": "flex"}, min(FLEX_TIMEOUT, int(FLEX_BUDGET - _flex_spent) + 1))
+            resp = _post(settings, {**body, "service_tier": "flex"}, min(FLEX_TIMEOUT, int(left) + 1))
             if resp.status_code < 400:
                 return resp
             reason, full = f"HTTP {resp.status_code}", resp.status_code in (429, 503)
         except (requests.ConnectionError, requests.Timeout) as exc:
             reason, full = type(exc).__name__, False
         _flex_spent += _time.monotonic() - started
-        if not full or wait is None or _flex_spent + wait >= FLEX_BUDGET:
+        if not full or wait is None or wait >= left:
             _flex_spent = FLEX_BUDGET                # bu çalışmanın kalanı standart kademede
             log.warning("Gemini Flex kullanılamadı (%s); standart kademeye geçiliyor", reason)
             return None
@@ -126,9 +131,9 @@ def _try_flex(settings: Settings, body: Dict[str, Any]) -> Optional[requests.Res
     return None
 
 
-def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180) -> requests.Response:
+def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180, flex: bool = True) -> requests.Response:
     """Gemini isteği (metin ve ses). Yoğunluk (503 vb.) ve kopan bağlantıda bekleyip yeniden dener."""
-    resp = _try_flex(settings, body) if settings.gemini_tier == "flex" else None
+    resp = _try_flex(settings, body) if flex and settings.gemini_tier == "flex" else None
     if resp is not None:
         return resp
     for delay in (*RETRY_DELAYS, None):
@@ -147,13 +152,13 @@ def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180) ->
 
 
 def _gemini_call(settings: Settings, text: str, response_format: Optional[dict] = None, timeout: int = 180,
-                 thinking: Optional[str] = None) -> str:
+                 thinking: Optional[str] = None, flex: bool = True) -> str:
     body: Dict[str, Any] = {"model": settings.gemini_text_model, "input": text}
     if response_format:
         body["response_format"] = response_format
     if thinking:
         body["generation_config"] = {"thinking_level": thinking}
-    resp = gemini_post(settings, body, timeout)
+    resp = gemini_post(settings, body, timeout, flex)
     if resp.status_code >= 400:
         raise LLMError(f"Gemini {resp.status_code}: {resp.text[:300]}")
     data = resp.json()
@@ -222,5 +227,6 @@ def generate_text(settings: Settings, system: str, prompt: str) -> str:
         return _anthropic_text(settings, system, prompt)
     if p == "gemini":
         # Konuşma metni basit bir yeniden yazım işi: düşük düşünme yeterli (düşünme, çıktı fiyatından ücretlenir)
-        return _gemini_call(settings, _with_system(system, prompt), thinking="low")
+        # Çok ucuz olduğu için Flex'in bekleme bütçesi buna harcanmaz; haber seçimine ve sese kalır
+        return _gemini_call(settings, _with_system(system, prompt), thinking="low", flex=False)
     raise LLMError("Yapay zekâ sağlayıcısı tanımlı değil (LLM_PROVIDER / API anahtarı)")

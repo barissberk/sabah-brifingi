@@ -299,3 +299,19 @@ def test_press_focus_section_rendered(briefing_path, settings):
     assert "basında QNB haberi bulunamadı" in html_agent.render(b, settings)
     b.press_focus = None
     assert "Basında QNB" not in html_agent.render(b, settings)
+
+
+def test_prepare_deadline_follows_dispatch_time_not_start(tmp_path, monkeypatch):
+    """Yavaş (Flex) metin üretimi sesi düşürmesin: teslim saati gönderimden 5 dk öncesi, Flex sınırı 20 dk öncesi."""
+    import main as m
+    from agents import llm
+
+    s = Settings()
+    s.output_dir, s.dispatch_time = tmp_path, __import__("datetime").time(23, 59)
+    seen = {}
+
+    def runner(path, settings, deadline, provider):
+        seen["d"] = deadline
+        return video_agent.MediaResult(status="skipped")
+    m.run_pipeline(s, mock=True, wait_for_dispatch=False, video_runner=runner, prepare_only=True)
+    assert seen["d"].strftime("%H:%M") == "23:54" and llm.FLEX_UNTIL.strftime("%H:%M") == "23:39"

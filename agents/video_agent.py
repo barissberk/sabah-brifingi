@@ -102,7 +102,7 @@ def compose_script_with_llm(b: Briefing, settings: Settings, attempts: int = 3) 
     for _ in range(attempts):
         script = llm.generate_text(settings, SCRIPT_SYSTEM, prompt)
         n = count_words(script)
-        if MIN_WORDS <= n <= MAX_WORDS:
+        if MIN_WORDS - 10 <= n <= MAX_WORDS + 10:   # küçük sapma için yeniden yazdırma (ücretli)
             _warn_unverified(script, data, b)
             return script
         prompt = (f"{data}\n\nÖnceki taslak {n} kelimeydi:\n{script}\n\n"
@@ -307,6 +307,7 @@ def gemini_tts(script: str, settings: Settings) -> bytes:
     )
     if resp.status_code >= 400:
         raise RuntimeError(f"Gemini TTS {resp.status_code}: {resp.text[:300]}")
+    log.info("Gemini ses: %s", resp.json().get("service_tier") or "kademe belirtilmedi")
     audio = [c for step in resp.json().get("steps", []) if step.get("type") == "model_output"
              for c in step.get("content", []) if c.get("type") == "audio"]
     if not audio:

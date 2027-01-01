@@ -33,7 +33,7 @@ try:
 except ImportError:  # pragma: no cover
     from backports.zoneinfo import ZoneInfo  # type: ignore
 
-from agents import data_agent, dispatch_agent, html_agent, video_agent
+from agents import data_agent, llm, dispatch_agent, html_agent, video_agent
 from agents.video_agent import MediaResult
 from config import Settings, get_settings
 
@@ -138,6 +138,13 @@ def run_pipeline(settings: Optional[Settings] = None, run_date: Optional[date] =
         dispatch_at = now
         # Yapay zekâ metni (~40 sn) + seslendirme (~25 sn) için gerçekçi pay
         video_deadline = now + timedelta(seconds=180 if not mock else 15)
+
+    if prepare_only:  # gönderim ayrı aşamada, saatinde: ses gönderimden 5 dk öncesine kadar hazırlanabilir
+        planned = _at(run_date, settings.dispatch_time, tz)
+        video_deadline = max(video_deadline, planned - timedelta(minutes=5), now + timedelta(seconds=300))
+        llm.FLEX_UNTIL = planned - timedelta(minutes=20)
+    else:
+        llm.FLEX_UNTIL = now  # hemen gönderim isteniyor: yavaş (Flex) kademe kullanılmaz
 
     # --- Ajan 1 (kritik) ---
     briefing_path = _retry(lambda: data_agent.run(settings, run_date, mock=mock),

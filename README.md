@@ -53,7 +53,7 @@ haftanın takvimi, izlenecek konular (iki yönlü senaryo), beklentiler ve 2-3 d
 ## Gemini maliyeti
 
 Metin ve ses varsayılan olarak **Flex** kademesinde üretilir (standardın yarı fiyatı, aynı model). Kapasite doluysa en çok
-12 dakika aralıklarla denenir, sonra çalışmanın kalanı standart kademeye geçer. Kapatmak için `GEMINI_TIER=standard`.
+12 dakika aralıklarla denenir (sabah 07:55, pazar 17:45'ten sonra hiç denenmez), sonra çalışmanın kalanı standart kademeye geçer. Kapatmak için `GEMINI_TIER=standard`.
 
 ## Arıza bildirimi
 
