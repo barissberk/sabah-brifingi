@@ -50,6 +50,11 @@ haftanın takvimi, izlenecek konular (iki yönlü senaryo), beklentiler ve 2-3 d
 - **Arşiv:** gönderilen sayılar gh-pages dalında `arsiv/gunluk` ve `arsiv/haftalik` altında kalıcıdır (herkese açık).
 - **Elle:** iş akışında `haftalik-deneme` (e-posta ve arşiv yok) veya `haftalik`. Yerelde: `python -m agents.weekly --prepare`.
 
+## Gemini maliyeti
+
+Metin ve ses varsayılan olarak **Flex** kademesinde üretilir (standardın yarı fiyatı, aynı model). 4 dakikada yanıt gelmezse
+çalışmanın kalanı standart kademeye geçer. Kapatmak için `GEMINI_TIER=standard`.
+
 ## Arıza bildirimi
 
 Bir iş başarısız olursa ya da 18:30'da o iş gününün gönderim kaydı yoksa yalnızca bülten sahibine e-posta gider

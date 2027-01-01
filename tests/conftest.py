@@ -23,6 +23,8 @@ def _no_real_llm(monkeypatch):
     from agents import llm
 
     monkeypatch.setattr(llm, "RETRY_DELAYS", (0, 0, 0))       # beklemeden dene
+    monkeypatch.setattr(llm, "_flex_off", False)
+    monkeypatch.setenv("GEMINI_TIER", "standard")
 
 
 @pytest.fixture(autouse=True)

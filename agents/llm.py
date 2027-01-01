@@ -26,6 +26,8 @@ GEMINI_INTERACTIONS_URL = "https://generativelanguage.googleapis.com/v1beta/inte
 T = TypeVar("T", bound=BaseModel)
 RETRY_DELAYS = (10, 30, 60)          # sn; yalnızca geçici sunucu/bağlantı hatalarında
 TRANSIENT = {500, 502, 503, 504}
+FLEX_TIMEOUT = 240                   # sn; Flex (yarı fiyat) bu sürede yanıt vermezse standarda geçilir
+_flex_off = False                    # Flex bir kez başarısız olursa bu çalışmanın kalanı standart kademede yapılır
 
 
 class LLMError(RuntimeError):
@@ -92,12 +94,27 @@ def gemini_schema(model: Type[BaseModel]) -> Dict[str, Any]:
     return walk(raw)
 
 
+def _post(settings: Settings, body: Dict[str, Any], timeout: int) -> requests.Response:
+    return requests.post(GEMINI_INTERACTIONS_URL, timeout=timeout, json=body,
+                         headers={"x-goog-api-key": settings.gemini_api_key, "Content-Type": "application/json"})
+
+
 def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180) -> requests.Response:
     """Gemini isteği (metin ve ses). Yoğunluk (503 vb.) ve kopan bağlantıda bekleyip yeniden dener."""
+    global _flex_off
+    if settings.gemini_tier == "flex" and not _flex_off:
+        try:
+            resp = _post(settings, {**body, "service_tier": "flex"}, FLEX_TIMEOUT)
+            if resp.status_code < 400:
+                return resp
+            reason = f"HTTP {resp.status_code}"
+        except (requests.ConnectionError, requests.Timeout) as exc:
+            reason = type(exc).__name__
+        _flex_off = True
+        log.warning("Gemini Flex yanıt vermedi (%s); standart kademeye geçiliyor", reason)
     for delay in (*RETRY_DELAYS, None):
         try:
-            resp = requests.post(GEMINI_INTERACTIONS_URL, timeout=timeout, json=body,
-                                 headers={"x-goog-api-key": settings.gemini_api_key, "Content-Type": "application/json"})
+            resp = _post(settings, body, timeout)
             if resp.status_code not in TRANSIENT or delay is None:
                 return resp
             reason = f"HTTP {resp.status_code}"
@@ -110,10 +127,13 @@ def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180) ->
     raise AssertionError("ulaşılamaz")
 
 
-def _gemini_call(settings: Settings, text: str, response_format: Optional[dict] = None, timeout: int = 180) -> str:
+def _gemini_call(settings: Settings, text: str, response_format: Optional[dict] = None, timeout: int = 180,
+                 thinking: Optional[str] = None) -> str:
     body: Dict[str, Any] = {"model": settings.gemini_text_model, "input": text}
     if response_format:
         body["response_format"] = response_format
+    if thinking:
+        body["generation_config"] = {"thinking_level": thinking}
     resp = gemini_post(settings, body, timeout)
     if resp.status_code >= 400:
         raise LLMError(f"Gemini {resp.status_code}: {resp.text[:300]}")
@@ -123,8 +143,9 @@ def _gemini_call(settings: Settings, text: str, response_format: Optional[dict] 
     if not texts:
         raise LLMError(f"Gemini yanıtında metin yok (status={data.get('status')})")
     usage = data.get("usage", {})
-    log.info("Gemini %s: girdi %s, çıktı %s, düşünme %s token", settings.gemini_text_model,
-             usage.get("total_input_tokens"), usage.get("total_output_tokens"), usage.get("total_thought_tokens"))
+    log.info("Gemini %s: girdi %s, çıktı %s, düşünme %s token (%s)", settings.gemini_text_model,
+             usage.get("total_input_tokens"), usage.get("total_output_tokens"), usage.get("total_thought_tokens"),
+             data.get("service_tier") or "kademe belirtilmedi")
     return "".join(texts).strip()
 
 
@@ -181,5 +202,6 @@ def generate_text(settings: Settings, system: str, prompt: str) -> str:
     if p == "anthropic":
         return _anthropic_text(settings, system, prompt)
     if p == "gemini":
-        return _gemini_call(settings, _with_system(system, prompt))
+        # Konuşma metni basit bir yeniden yazım işi: düşük düşünme yeterli (düşünme, çıktı fiyatından ücretlenir)
+        return _gemini_call(settings, _with_system(system, prompt), thinking="low")
     raise LLMError("Yapay zekâ sağlayıcısı tanımlı değil (LLM_PROVIDER / API anahtarı)")

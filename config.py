@@ -88,6 +88,7 @@ class Settings:
     elevenlabs_voice_id: str = field(default_factory=lambda: _env("ELEVENLABS_VOICE_ID"))
     elevenlabs_model_id: str = field(default_factory=lambda: _env("ELEVENLABS_MODEL_ID", "eleven_multilingual_v2"))
     gemini_api_key: str = field(default_factory=lambda: _env("GEMINI_API_KEY"))
+    gemini_tier: str = field(default_factory=lambda: _env("GEMINI_TIER", "flex").lower())   # flex (yarı fiyat) | standard
     gemini_tts_model: str = field(default_factory=lambda: _env("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts"))
     gemini_voice: str = field(default_factory=lambda: _env("GEMINI_VOICE", "Kore"))
     gemini_tts_style: str = field(default_factory=lambda: _env(

@@ -144,3 +144,17 @@ def test_transient_error_is_retried_but_quota_is_not(settings, monkeypatch):
     with pytest.raises(llm.LLMError):
         llm.generate_text(settings, "s", "p")
     assert waits == []
+
+
+def test_flex_failure_switches_rest_of_run_to_standard(settings, monkeypatch):
+    settings.gemini_tier = "flex"
+    bodies = []
+
+    def post(*a, json, timeout, **k):
+        bodies.append((json.get("service_tier"), timeout))
+        if json.get("service_tier") == "flex" and len(bodies) > 1:
+            raise requests.Timeout("yavaş")
+        return gemini_reply("tamam")
+    monkeypatch.setattr(llm.requests, "post", post)
+    assert [llm.generate_text(settings, "s", "p") for _ in range(3)] == ["tamam"] * 3
+    assert bodies == [("flex", 240), ("flex", 240), (None, 180), (None, 180)]
