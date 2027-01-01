@@ -61,7 +61,7 @@ def _fetch_yfinance(symbol: str):
     """Son iki kapanıştan (değer, % değişim) döndürür."""
     import yfinance as yf
 
-    hist = yf.Ticker(symbol).history(period="5d", interval="1d")
+    hist = yf.Ticker(symbol).history(period="1mo", interval="1d")
     closes = hist["Close"].dropna()
     if len(closes) < 2:
         raise ValueError(f"{symbol} için yeterli veri yok")

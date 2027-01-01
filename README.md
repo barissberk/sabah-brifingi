@@ -52,8 +52,8 @@ haftanın takvimi, izlenecek konular (iki yönlü senaryo), beklentiler ve 2-3 d
 
 ## Gemini maliyeti
 
-Metin ve ses varsayılan olarak **Flex** kademesinde üretilir (standardın yarı fiyatı, aynı model). 4 dakikada yanıt gelmezse
-çalışmanın kalanı standart kademeye geçer. Kapatmak için `GEMINI_TIER=standard`.
+Metin ve ses varsayılan olarak **Flex** kademesinde üretilir (standardın yarı fiyatı, aynı model). Kapasite doluysa en çok
+12 dakika aralıklarla denenir, sonra çalışmanın kalanı standart kademeye geçer. Kapatmak için `GEMINI_TIER=standard`.
 
 ## Arıza bildirimi
 

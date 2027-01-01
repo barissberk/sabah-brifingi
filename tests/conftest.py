@@ -23,7 +23,7 @@ def _no_real_llm(monkeypatch):
     from agents import llm
 
     monkeypatch.setattr(llm, "RETRY_DELAYS", (0, 0, 0))       # beklemeden dene
-    monkeypatch.setattr(llm, "_flex_off", False)
+    monkeypatch.setattr(llm, "_flex_spent", 0.0)
     monkeypatch.setenv("GEMINI_TIER", "standard")
 
 

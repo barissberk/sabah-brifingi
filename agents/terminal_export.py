@@ -77,7 +77,7 @@ HIGH_IMPACT_TERMS = ("faiz kararı", "ppk", "enflasyon", "fed ", "ecb", "cds", "
 def _yf_history(symbol: str):
     import yfinance as yf
 
-    return yf.Ticker(symbol).history(period="5d", interval="1d")
+    return yf.Ticker(symbol).history(period="1mo", interval="1d")
 
 
 def fetch_tickers(history: Callable = _yf_history) -> List[dict]:

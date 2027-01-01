@@ -27,7 +27,9 @@ T = TypeVar("T", bound=BaseModel)
 RETRY_DELAYS = (10, 30, 60)          # sn; yalnızca geçici sunucu/bağlantı hatalarında
 TRANSIENT = {500, 502, 503, 504}
 FLEX_TIMEOUT = 240                   # sn; Flex (yarı fiyat) bu sürede yanıt vermezse standarda geçilir
-_flex_off = False                    # Flex bir kez başarısız olursa bu çalışmanın kalanı standart kademede yapılır
+FLEX_WAITS = (30, 60, 120, 180)      # sn; Flex kapasitesi doluysa (503/429) denemeler arası bekleme
+FLEX_BUDGET = 720                    # sn; bir çalışmada Flex için harcanacak en uzun süre (gönderim saatini riske atmaz)
+_flex_spent = 0.0                    # bu çalışmada başarısız Flex denemelerine ve beklemelere giden süre
 
 
 class LLMError(RuntimeError):
@@ -99,19 +101,36 @@ def _post(settings: Settings, body: Dict[str, Any], timeout: int) -> requests.Re
                          headers={"x-goog-api-key": settings.gemini_api_key, "Content-Type": "application/json"})
 
 
-def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180) -> requests.Response:
-    """Gemini isteği (metin ve ses). Yoğunluk (503 vb.) ve kopan bağlantıda bekleyip yeniden dener."""
-    global _flex_off
-    if settings.gemini_tier == "flex" and not _flex_off:
+def _try_flex(settings: Settings, body: Dict[str, Any]) -> Optional[requests.Response]:
+    """Yarı fiyatlı kademe. Kapasite doluysa süre bütçesi bitene dek bekleyip dener; olmazsa None (→ standart)."""
+    global _flex_spent
+    for wait in (*FLEX_WAITS, None):
+        if _flex_spent >= FLEX_BUDGET:
+            return None
+        started = _time.monotonic()
         try:
-            resp = _post(settings, {**body, "service_tier": "flex"}, FLEX_TIMEOUT)
+            resp = _post(settings, {**body, "service_tier": "flex"}, min(FLEX_TIMEOUT, int(FLEX_BUDGET - _flex_spent) + 1))
             if resp.status_code < 400:
                 return resp
-            reason = f"HTTP {resp.status_code}"
+            reason, full = f"HTTP {resp.status_code}", resp.status_code in (429, 503)
         except (requests.ConnectionError, requests.Timeout) as exc:
-            reason = type(exc).__name__
-        _flex_off = True
-        log.warning("Gemini Flex yanıt vermedi (%s); standart kademeye geçiliyor", reason)
+            reason, full = type(exc).__name__, False
+        _flex_spent += _time.monotonic() - started
+        if not full or wait is None or _flex_spent + wait >= FLEX_BUDGET:
+            _flex_spent = FLEX_BUDGET                # bu çalışmanın kalanı standart kademede
+            log.warning("Gemini Flex kullanılamadı (%s); standart kademeye geçiliyor", reason)
+            return None
+        log.info("Gemini Flex dolu (%s); %d sn sonra yeniden denenecek", reason, wait)
+        _time.sleep(wait)
+        _flex_spent += wait
+    return None
+
+
+def gemini_post(settings: Settings, body: Dict[str, Any], timeout: int = 180) -> requests.Response:
+    """Gemini isteği (metin ve ses). Yoğunluk (503 vb.) ve kopan bağlantıda bekleyip yeniden dener."""
+    resp = _try_flex(settings, body) if settings.gemini_tier == "flex" else None
+    if resp is not None:
+        return resp
     for delay in (*RETRY_DELAYS, None):
         try:
             resp = _post(settings, body, timeout)
